@@ -1,0 +1,15 @@
+Runs 240 in 113 s; classifier quality at 7.5 % flagged, E = 0, difference to S-DABT
+
+47 slots (S-DABT urgent overdue 25.7%)
+  TPR 0.075 FPR 0.075 (random (main)): urgent  -1.0 ±1.9 pp, other  -0.6 ±0.5 pp
+  TPR 0.100 FPR 0.073 (tpr 0.1): urgent  -1.7 ±1.8 pp, other  -0.4 ±0.5 pp
+  TPR 0.250 FPR 0.060 (tpr 0.25): urgent  -3.3 ±1.8 pp, other  -0.3 ±0.5 pp
+  TPR 0.500 FPR 0.040 (tpr 0.5): urgent  -7.0 ±1.4 pp, other  -0.0 ±0.5 pp
+  TPR 0.750 FPR 0.019 (tpr 0.75): urgent  -9.1 ±1.7 pp, other  +0.0 ±0.4 pp
+
+27 slots (S-DABT urgent overdue 31.0%)
+  TPR 0.075 FPR 0.075 (random (main)): urgent  -0.3 ±2.7 pp, other  -0.4 ±0.7 pp
+  TPR 0.100 FPR 0.073 (tpr 0.1): urgent  -0.7 ±2.9 pp, other  -0.9 ±0.7 pp
+  TPR 0.250 FPR 0.060 (tpr 0.25): urgent  -3.8 ±2.6 pp, other  -0.8 ±0.7 pp
+  TPR 0.500 FPR 0.040 (tpr 0.5): urgent  -7.9 ±2.3 pp, other  +0.4 ±0.8 pp
+  TPR 0.750 FPR 0.019 (tpr 0.75): urgent -13.3 ±2.1 pp, other  +0.5 ±0.7 pp

@@ -1,0 +1,3 @@
+plan,days per quarter in 2025,saving vs actual 2025 (%),people with > 1.5x their 2025 load,work given to people inactive in 2025
+optimal (alpha = 0),472,11.2,5,0
+realistic (alpha = 0.5),523,1.5,5,0

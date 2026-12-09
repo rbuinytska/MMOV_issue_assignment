@@ -1,0 +1,323 @@
+{
+ "n_issues_kept": 2025,
+ "people": [
+  "sobolevn",
+  "gpshead",
+  "serhiy-storchaka",
+  "iritkatriel",
+  "markshannon",
+  "erlend-aasland",
+  "ethanfurman",
+  "JelleZijlstra",
+  "ericsnowcurrently",
+  "kumaraditya303",
+  "rhettinger",
+  "pablogsal",
+  "colesbury",
+  "zooba",
+  "encukou"
+ ],
+ "self_assigned_share_train": 0.48264984227129337,
+ "n_edges": 33,
+ "offedge_issue_share": 0.028373266078184106,
+ "offedge_time_share": 0.1629564144081111,
+ "actual_days": 972.2853235040791,
+ "optimal_days": 686.4144843985325,
+ "saving": 0.2940194942728118,
+ "saving_v1_method": 0.38913078743398655,
+ "realism": [
+  {
+   "alpha (kept share)": 0.0,
+   "optimal days per quarter": 686.0,
+   "saving vs actual (%)": 29.4,
+   "issues moved per quarter": 32.7,
+   "moved (% of all)": 40.0
+  },
+  {
+   "alpha (kept share)": 0.25,
+   "optimal days per quarter": 758.0,
+   "saving vs actual (%)": 22.1,
+   "issues moved per quarter": 24.5,
+   "moved (% of all)": 30.0
+  },
+  {
+   "alpha (kept share)": 0.5,
+   "optimal days per quarter": 829.0,
+   "saving vs actual (%)": 14.7,
+   "issues moved per quarter": 16.4,
+   "moved (% of all)": 20.0
+  },
+  {
+   "alpha (kept share)": 0.75,
+   "optimal days per quarter": 901.0,
+   "saving vs actual (%)": 7.4,
+   "issues moved per quarter": 8.2,
+   "moved (% of all)": 10.0
+  },
+  {
+   "alpha (kept share)": 1.0,
+   "optimal days per quarter": 972.0,
+   "saving vs actual (%)": -0.0,
+   "issues moved per quarter": 0.0,
+   "moved (% of all)": 0.0
+  }
+ ],
+ "boot_expected": 0.5301385742194867,
+ "boot_realised": 0.21511938966085503,
+ "optimism": 0.3150191845586317,
+ "saving_corrected": -0.020999690285819883,
+ "robustness": [
+  {
+   "variant": "main model",
+   "rows": 951,
+   "edges": 33,
+   "actual days": 972,
+   "optimal days": 686,
+   "saving (%)": 29.4,
+   "max load vs actual": 1.0
+  },
+  {
+   "variant": "without self-assigned issues",
+   "rows": 492,
+   "edges": 21,
+   "actual days": 707,
+   "optimal days": 556,
+   "saving (%)": 21.4,
+   "max load vs actual": 1.0
+  },
+  {
+   "variant": "capacity in days (not in issues)",
+   "rows": 951,
+   "edges": 33,
+   "actual days": 972,
+   "optimal days": 307,
+   "saving (%)": 68.4,
+   "max load vs actual": 6.64
+  }
+ ],
+ "shrinkage": [
+  {
+   "k": 0,
+   "prediction error": 0.809,
+   "promised saving (%)": 52.0,
+   "delivered saving (%)": -57.0,
+   "delivered, median (%)": -43.4,
+   "delivered, 5-95 %": "-153% .. 15%",
+   "gap (pp)": 109.0
+  },
+  {
+   "k": 2,
+   "prediction error": 0.76,
+   "promised saving (%)": 42.9,
+   "delivered saving (%)": -53.9,
+   "delivered, median (%)": -39.4,
+   "delivered, 5-95 %": "-150% .. 23%",
+   "gap (pp)": 96.8
+  },
+  {
+   "k": 5,
+   "prediction error": 0.727,
+   "promised saving (%)": 36.6,
+   "delivered saving (%)": -50.1,
+   "delivered, median (%)": -35.7,
+   "delivered, 5-95 %": "-147% .. 24%",
+   "gap (pp)": 86.7
+  },
+  {
+   "k": 10,
+   "prediction error": 0.712,
+   "promised saving (%)": 30.1,
+   "delivered saving (%)": -45.2,
+   "delivered, median (%)": -30.8,
+   "delivered, 5-95 %": "-146% .. 26%",
+   "gap (pp)": 75.3
+  },
+  {
+   "k": 20,
+   "prediction error": 0.719,
+   "promised saving (%)": 22.4,
+   "delivered saving (%)": -41.5,
+   "delivered, median (%)": -23.5,
+   "delivered, 5-95 %": "-145% .. 30%",
+   "gap (pp)": 63.9
+  },
+  {
+   "k": 50,
+   "prediction error": 0.763,
+   "promised saving (%)": 12.7,
+   "delivered saving (%)": -39.7,
+   "delivered, median (%)": -22.4,
+   "delivered, 5-95 %": "-143% .. 34%",
+   "gap (pp)": 52.4
+  }
+ ],
+ "k_best": 10,
+ "saving_shrunk_promised": 0.2875113259301445,
+ "saving_shrunk_heldout": -0.452,
+ "robust_full": [
+  {
+   "level \u03b3": 0.0,
+   "promised (%)": 29.4,
+   "guaranteed (%)": 29.4,
+   "moved (%)": 40.0
+  },
+  {
+   "level \u03b3": 0.5,
+   "promised (%)": 12.9,
+   "guaranteed (%)": 6.0,
+   "moved (%)": 13.4
+  },
+  {
+   "level \u03b3": 0.8,
+   "promised (%)": 0.0,
+   "guaranteed (%)": 0.0,
+   "moved (%)": 0.0
+  },
+  {
+   "level \u03b3": 0.9,
+   "promised (%)": 0.0,
+   "guaranteed (%)": 0.0,
+   "moved (%)": 0.0
+  },
+  {
+   "level \u03b3": 0.95,
+   "promised (%)": 0.0,
+   "guaranteed (%)": 0.0,
+   "moved (%)": 0.0
+  }
+ ],
+ "robust_exam": [
+  {
+   "level \u03b3": 0.0,
+   "promised (%)": 52.7,
+   "delivered (%)": -62.3,
+   "delivered, median (%)": -47.2,
+   "delivered, 5-95 %": "-158% .. 9%",
+   "moved (%)": 38.0,
+   "not worse than \u03b3 = 0 (% of splits)": 100
+  },
+  {
+   "level \u03b3": 0.5,
+   "promised (%)": 30.1,
+   "delivered (%)": -36.2,
+   "delivered, median (%)": -19.4,
+   "delivered, 5-95 %": "-120% .. 11%",
+   "moved (%)": 17.0,
+   "not worse than \u03b3 = 0 (% of splits)": 76
+  },
+  {
+   "level \u03b3": 0.8,
+   "promised (%)": 10.3,
+   "delivered (%)": -14.5,
+   "delivered, median (%)": 0.0,
+   "delivered, 5-95 %": "-92% .. 7%",
+   "moved (%)": 4.9,
+   "not worse than \u03b3 = 0 (% of splits)": 90
+  },
+  {
+   "level \u03b3": 0.9,
+   "promised (%)": 3.9,
+   "delivered (%)": -6.6,
+   "delivered, median (%)": 0.0,
+   "delivered, 5-95 %": "-63% .. 1%",
+   "moved (%)": 1.7,
+   "not worse than \u03b3 = 0 (% of splits)": 91
+  },
+  {
+   "level \u03b3": 0.95,
+   "promised (%)": 1.7,
+   "delivered (%)": -3.3,
+   "delivered, median (%)": 0.0,
+   "delivered, 5-95 %": "-28% .. 0%",
+   "moved (%)": 0.7,
+   "not worse than \u03b3 = 0 (% of splits)": 91
+  }
+ ],
+ "robust_sim": [
+  {
+   "level \u03b3": 0.0,
+   "true saving achieved (%)": 22.8,
+   "5-95 %": "15% .. 28%",
+   "moved (%)": 37.2
+  },
+  {
+   "level \u03b3": 0.5,
+   "true saving achieved (%)": 17.3,
+   "5-95 %": "10% .. 24%",
+   "moved (%)": 21.6
+  },
+  {
+   "level \u03b3": 0.8,
+   "true saving achieved (%)": 11.9,
+   "5-95 %": "3% .. 19%",
+   "moved (%)": 10.6
+  },
+  {
+   "level \u03b3": 0.9,
+   "true saving achieved (%)": 7.3,
+   "5-95 %": "0% .. 16%",
+   "moved (%)": 5.0
+  },
+  {
+   "level \u03b3": 0.95,
+   "true saving achieved (%)": 5.0,
+   "5-95 %": "0% .. 11%",
+   "moved (%)": 3.0
+  }
+ ],
+ "sigma_log_days": 2.1296118081691824,
+ "open_share_2025": 0.16226415094339622,
+ "saving_2025_lagged": -0.013659915214319307,
+ "validation_transfer": [
+  {
+   "plan": "optimal (alpha = 0)",
+   "days per quarter in 2025": 472,
+   "saving vs actual 2025 (%)": 11.2,
+   "people with > 1.5x their 2025 load": 5,
+   "work given to people inactive in 2025": 0
+  },
+  {
+   "plan": "realistic (alpha = 0.5)",
+   "days per quarter in 2025": 523,
+   "saving vs actual 2025 (%)": 1.5,
+   "people with > 1.5x their 2025 load": 5,
+   "work given to people inactive in 2025": 0
+  }
+ ],
+ "validation_oracle": [
+  {
+   "alpha": 0.0,
+   "plan, 2022-24 speeds": 593,
+   "actual, 2022-24 speeds": 677,
+   "plan, 2025 speeds": 606,
+   "actual, 2025 speeds": 531,
+   "saving, 2025 speeds (%)": -14.1,
+   "moved (% of all)": 31.9
+  },
+  {
+   "alpha": 0.5,
+   "plan, 2022-24 speeds": 635,
+   "actual, 2022-24 speeds": 677,
+   "plan, 2025 speeds": 569,
+   "actual, 2025 speeds": 531,
+   "saving, 2025 speeds (%)": -7.0,
+   "moved (% of all)": 15.9
+  }
+ ],
+ "nlp_accuracy": 0.8018549747048904,
+ "nlp_baseline": 0.6829679595278246,
+ "nlp_cost": {
+  "keep actual assignment | perfect labels": 0.0,
+  "keep actual assignment | classifier": 0.014040591174557466,
+  "keep actual assignment | worse classifier (50 % random)": 0.04830277543355955,
+  "knows the truth | perfect labels": 0.2940194942728118,
+  "knows the truth | classifier": 0.16266009066042852,
+  "knows the truth | worse classifier (50 % random)": 0.08711077986090544,
+  "ordinary model (\u03b3 = 0) | perfect labels": 0.22323735441335668,
+  "ordinary model (\u03b3 = 0) | classifier": 0.1317170034521018,
+  "ordinary model (\u03b3 = 0) | worse classifier (50 % random)": 0.07900930345021275,
+  "robust model (\u03b3 = 0.8) | perfect labels": 0.11966678677375514,
+  "robust model (\u03b3 = 0.8) | classifier": 0.07780636760081562,
+  "robust model (\u03b3 = 0.8) | worse classifier (50 % random)": 0.05471987548565587
+ }
+}

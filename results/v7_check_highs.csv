@@ -1,0 +1,7 @@
+scenario,policy,daily problems,max rows,max cols,problems with more issues than slots,max abs diff,max rel diff
+"base: sigma 2.13, load 2",P1 S-DABT (alpha=0.5),786,7,132,0,4.440892098500626e-16,2.2054140149102883e-16
+"base: sigma 2.13, load 2","P1 S-DABT (alpha=0.0), FIFO",786,7,132,0,8.881784197001252e-16,2.162117015657727e-16
+"base: sigma 2.13, load 2","P2 beta=0.5, w=5.0",786,7,132,0,1.4210854715202004e-14,2.2453480306460377e-16
+congested: capacity 0.35,P1 S-DABT (alpha=0.5),561,72,47,349,4.440892098500626e-16,2.1239360483041695e-16
+congested: capacity 0.35,"P1 S-DABT (alpha=0.0), FIFO",560,4,47,0,4.440892098500626e-16,2.1655868910332856e-16
+congested: capacity 0.35,"P2 beta=0.5, w=5.0",545,4,47,0,7.105427357601002e-15,2.1457410736550878e-16

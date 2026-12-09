@@ -1,0 +1,29 @@
+Runs 600 in 316 s
+
+62 slots: S-DABT overdue with medians 30.1% (urgent 24.5%), with means 24.5% (urgent 22.6%); history-like 24.6%
+  A. planner with means, E = 0, difference to S-DABT with means:
+    random    urgent  -1.5 ±1.2 pp, other  -0.3 ±0.3 pp, value -0.1 %
+    zero-shot urgent  -1.6 ±1.5 pp, other  -0.2 ±0.3 pp, value -0.1 %
+    trained   urgent  -3.5 ±1.5 pp, other  -0.0 ±0.3 pp, value -0.1 %
+    perfect   urgent  -9.5 ±2.3 pp, other  +0.4 ±0.4 pp, value -0.2 %
+    all       urgent  -9.0 ±2.0 pp, other  -6.8 ±1.1 pp, value -1.9 %
+  B. classifier quality (medians, E = 0), difference to S-DABT; 7.5 % flagged:
+    TPR 0.075 FPR 0.075: urgent  -1.6 ±2.1 pp, other  -2.4 ±1.1 pp
+    TPR 0.100 FPR 0.073: urgent  -2.0 ±2.4 pp, other  -2.2 ±0.8 pp
+    TPR 0.250 FPR 0.060: urgent  -2.0 ±2.5 pp, other  -1.7 ±0.8 pp
+    TPR 0.500 FPR 0.040: urgent  -4.7 ±3.2 pp, other  -1.7 ±0.8 pp
+    TPR 0.750 FPR 0.019: urgent  -7.2 ±3.3 pp, other  -1.2 ±0.8 pp
+
+47 slots: S-DABT overdue with medians 57.0% (urgent 55.4%), with means 29.2% (urgent 27.1%); history-like 26.6%
+  A. planner with means, E = 0, difference to S-DABT with means:
+    random    urgent  +0.1 ±2.1 pp, other  -0.0 ±0.4 pp, value -0.1 %
+    zero-shot urgent  -2.0 ±2.3 pp, other  +0.1 ±0.5 pp, value -0.3 %
+    trained   urgent  -5.8 ±1.8 pp, other  -0.3 ±0.5 pp, value -0.2 %
+    perfect   urgent -13.9 ±2.5 pp, other  +0.6 ±0.6 pp, value -0.2 %
+    all       urgent -12.6 ±2.2 pp, other -11.9 ±1.2 pp, value -3.5 %
+  B. classifier quality (medians, E = 0), difference to S-DABT; 7.5 % flagged:
+    TPR 0.075 FPR 0.075: urgent  -6.9 ±3.1 pp, other  -6.8 ±1.9 pp
+    TPR 0.100 FPR 0.073: urgent  -7.2 ±3.5 pp, other  -6.8 ±1.7 pp
+    TPR 0.250 FPR 0.060: urgent -12.7 ±3.7 pp, other  -7.2 ±2.0 pp
+    TPR 0.500 FPR 0.040: urgent -22.2 ±4.2 pp, other  -6.6 ±2.0 pp
+    TPR 0.750 FPR 0.019: urgent -29.5 ±5.3 pp, other  -6.3 ±2.2 pp

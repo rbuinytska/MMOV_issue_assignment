@@ -1,0 +1,2 @@
+n,urgent,base_rate,threshold,predicted_urgent,precision,recall,f1,roc_auc,pr_auc,precision_top25,precision_top50,precision_top100
+1186,84,0.0708,0.5,36,0.25,0.1071,0.15,0.6708,0.1657,0.32,0.26,0.18

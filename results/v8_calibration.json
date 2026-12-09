@@ -1,0 +1,309 @@
+{
+ "n_days": 976,
+ "rates_per_day": {
+  "type-bug|N": 0.5153688524590164,
+  "type-bug|S": 0.060450819672131145,
+  "type-feature|N": 0.14344262295081966,
+  "type-feature|S": 0.0020491803278688526,
+  "docs|N": 0.09118852459016394,
+  "docs|S": 0.0
+ },
+ "types": [
+  "type-bug",
+  "type-feature",
+  "docs"
+ ],
+ "assignees": [
+  "sobolevn",
+  "gpshead",
+  "serhiy-storchaka",
+  "iritkatriel",
+  "markshannon",
+  "erlend-aasland",
+  "ethanfurman",
+  "JelleZijlstra",
+  "ericsnowcurrently",
+  "kumaraditya303",
+  "rhettinger",
+  "pablogsal",
+  "colesbury",
+  "zooba",
+  "encukou"
+ ],
+ "true_median_days": {
+  "sobolevn": {
+   "type-bug": 1.3151,
+   "type-feature": 5.479,
+   "docs": 3.4981
+  },
+  "gpshead": {
+   "type-bug": 8.4935,
+   "type-feature": 12.7098,
+   "docs": 5.5321
+  },
+  "serhiy-storchaka": {
+   "type-bug": 8.297,
+   "type-feature": 10.0702,
+   "docs": 4.4331
+  },
+  "iritkatriel": {
+   "type-bug": 3.1692,
+   "type-feature": 6.9921,
+   "docs": 5.0141
+  },
+  "markshannon": {
+   "type-bug": 7.3106,
+   "type-feature": 11.4231,
+   "docs": 5.5836
+  },
+  "erlend-aasland": {
+   "type-bug": 2.5602,
+   "type-feature": 12.4665,
+   "docs": 4.3957
+  },
+  "ethanfurman": {
+   "type-bug": 3.7765,
+   "type-feature": 10.597,
+   "docs": 4.9574
+  },
+  "JelleZijlstra": {
+   "type-bug": 2.5678,
+   "type-feature": 11.8778,
+   "docs": 5.4631
+  },
+  "ericsnowcurrently": {
+   "type-bug": 3.057,
+   "type-feature": 14.4456,
+   "docs": 4.1311
+  },
+  "kumaraditya303": {
+   "type-bug": 4.0862,
+   "type-feature": 8.0156,
+   "docs": 5.0141
+  },
+  "rhettinger": {
+   "type-bug": 2.6912,
+   "type-feature": 5.8869,
+   "docs": 8.1845
+  },
+  "pablogsal": {
+   "type-bug": 1.2781,
+   "type-feature": 12.5935,
+   "docs": 4.9962
+  },
+  "colesbury": {
+   "type-bug": 2.1627,
+   "type-feature": 14.294,
+   "docs": 5.9083
+  },
+  "zooba": {
+   "type-bug": 5.0859,
+   "type-feature": 10.2289,
+   "docs": 5.681
+  },
+  "encukou": {
+   "type-bug": 7.1619,
+   "type-feature": 14.8001,
+   "docs": 4.7642
+  }
+ },
+ "type_median_days": {
+  "type-bug": 3.3678,
+  "type-feature": 10.5631,
+  "docs": 5.0141
+ },
+ "sigma_log_days": 1.7704,
+ "history_counts": {
+  "sobolevn": {
+   "type-bug": 181,
+   "type-feature": 33,
+   "docs": 14
+  },
+  "gpshead": {
+   "type-bug": 34,
+   "type-feature": 10,
+   "docs": 4
+  },
+  "serhiy-storchaka": {
+   "type-bug": 45,
+   "type-feature": 7,
+   "docs": 2
+  },
+  "iritkatriel": {
+   "type-bug": 28,
+   "type-feature": 20,
+   "docs": 0
+  },
+  "markshannon": {
+   "type-bug": 42,
+   "type-feature": 3,
+   "docs": 2
+  },
+  "erlend-aasland": {
+   "type-bug": 21,
+   "type-feature": 15,
+   "docs": 15
+  },
+  "ethanfurman": {
+   "type-bug": 31,
+   "type-feature": 1,
+   "docs": 10
+  },
+  "JelleZijlstra": {
+   "type-bug": 33,
+   "type-feature": 5,
+   "docs": 6
+  },
+  "ericsnowcurrently": {
+   "type-bug": 26,
+   "type-feature": 11,
+   "docs": 3
+  },
+  "kumaraditya303": {
+   "type-bug": 33,
+   "type-feature": 9,
+   "docs": 0
+  },
+  "rhettinger": {
+   "type-bug": 11,
+   "type-feature": 4,
+   "docs": 25
+  },
+  "pablogsal": {
+   "type-bug": 31,
+   "type-feature": 1,
+   "docs": 3
+  },
+  "colesbury": {
+   "type-bug": 16,
+   "type-feature": 17,
+   "docs": 1
+  },
+  "zooba": {
+   "type-bug": 29,
+   "type-feature": 1,
+   "docs": 1
+  },
+  "encukou": {
+   "type-bug": 11,
+   "type-feature": 7,
+   "docs": 3
+  }
+ },
+ "slots": {
+  "sobolevn": 8,
+  "gpshead": 5,
+  "serhiy-storchaka": 5,
+  "iritkatriel": 2,
+  "markshannon": 5,
+  "erlend-aasland": 5,
+  "ethanfurman": 2,
+  "JelleZijlstra": 2,
+  "ericsnowcurrently": 2,
+  "kumaraditya303": 2,
+  "rhettinger": 2,
+  "pablogsal": 1,
+  "colesbury": 2,
+  "zooba": 2,
+  "encukou": 2
+ },
+ "mean_open": {
+  "sobolevn": 2.3565573770491803,
+  "gpshead": 1.0051229508196722,
+  "serhiy-storchaka": 0.9723360655737705,
+  "iritkatriel": 0.7233606557377049,
+  "markshannon": 1.0102459016393444,
+  "erlend-aasland": 0.8770491803278688,
+  "ethanfurman": 0.48770491803278687,
+  "JelleZijlstra": 0.5368852459016393,
+  "ericsnowcurrently": 0.6793032786885246,
+  "kumaraditya303": 0.4651639344262295,
+  "rhettinger": 0.6270491803278688,
+  "pablogsal": 0.3401639344262295,
+  "colesbury": 0.5860655737704918,
+  "zooba": 0.4293032786885246,
+  "encukou": 0.5081967213114754
+ },
+ "suitability_share": {
+  "sobolevn": {
+   "type-bug": 0.3324,
+   "type-feature": 0.2313,
+   "docs": 0.1591
+  },
+  "gpshead": {
+   "type-bug": 0.0562,
+   "type-feature": 0.0712,
+   "docs": 0.0455
+  },
+  "serhiy-storchaka": {
+   "type-bug": 0.0796,
+   "type-feature": 0.0463,
+   "docs": 0.0227
+  },
+  "iritkatriel": {
+   "type-bug": 0.05,
+   "type-feature": 0.1423,
+   "docs": 0.0
+  },
+  "markshannon": {
+   "type-bug": 0.0694,
+   "type-feature": 0.0178,
+   "docs": 0.0227
+  },
+  "erlend-aasland": {
+   "type-bug": 0.0389,
+   "type-feature": 0.1032,
+   "docs": 0.1705
+  },
+  "ethanfurman": {
+   "type-bug": 0.0574,
+   "type-feature": 0.0071,
+   "docs": 0.108
+  },
+  "JelleZijlstra": {
+   "type-bug": 0.0593,
+   "type-feature": 0.032,
+   "docs": 0.0682
+  },
+  "ericsnowcurrently": {
+   "type-bug": 0.0463,
+   "type-feature": 0.0783,
+   "docs": 0.0341
+  },
+  "kumaraditya303": {
+   "type-bug": 0.0546,
+   "type-feature": 0.0605,
+   "docs": 0.0
+  },
+  "rhettinger": {
+   "type-bug": 0.0194,
+   "type-feature": 0.0249,
+   "docs": 0.2841
+  },
+  "pablogsal": {
+   "type-bug": 0.037,
+   "type-feature": 0.0071,
+   "docs": 0.0284
+  },
+  "colesbury": {
+   "type-bug": 0.0296,
+   "type-feature": 0.121,
+   "docs": 0.0114
+  },
+  "zooba": {
+   "type-bug": 0.0503,
+   "type-feature": 0.0071,
+   "docs": 0.0114
+  },
+  "encukou": {
+   "type-bug": 0.0194,
+   "type-feature": 0.0498,
+   "docs": 0.0341
+  }
+ },
+ "mean_days_in_system": 14.093000078814628,
+ "overdue_days_q3": 17.16034722222222,
+ "cleaning_threshold_days": 95.71583333333334,
+ "cleaning_removed_share": 0.14822771213748656,
+ "horizon_L": 18
+}

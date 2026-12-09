@@ -1,0 +1,4 @@
+,pred type-bug,pred type-feature,pred docs
+true type-bug,744,21,45
+true type-feature,120,109,26
+true docs,16,7,98

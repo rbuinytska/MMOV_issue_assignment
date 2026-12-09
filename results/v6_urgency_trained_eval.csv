@@ -1,0 +1,6 @@
+set,n,urgent,ROC-AUC,PR-AUC,precision top 6%,recall top 6%
+"2025, 15 assignees: zero-shot",196,14,0.6456,0.1404,0.1667,0.1429
+"2025, 15 assignees: trained",196,14,0.7339,0.1909,0.0833,0.0714
+"training period (out-of-fold), 15 assignees: zero-shot",931,69,0.6777,0.1808,0.2364,0.1884
+"training period (out-of-fold), 15 assignees: trained",931,69,0.8227,0.3582,0.4364,0.3478
+"2025, all issues: trained",4319,331,0.9276,0.7264,0.8039,0.6193

@@ -1,0 +1,87 @@
+Validation (47 slots, history-like policy, per-pair empirical service) against the cleaned data
+  data      mean 14.1 d, median 4.2 d, 90th pct 42.8 d, above L 24.5%
+  simulated mean 14.7 d, median 5.2 d, 90th pct 44.2 d, above L 26.6% (30 replications)
+
+Levels of the original S-DABT and of the history-like policy
+   94 slots none     urgent overdue 18.0%, other 20.5%, mean flow 11.2 d (service 10.9, wait 0.3), utilization 0.09, value 0.8972
+   94 slots history  urgent overdue 21.3%, other 24.5%, mean flow 13.5 d (service 13.5, wait 0.0), utilization 0.12, value 0.5011
+   62 slots none     urgent overdue 24.5%, other 30.6%, mean flow 16.6 d (service 10.7, wait 5.9), utilization 0.14, value 0.9245
+   62 slots history  urgent overdue 18.8%, other 25.0%, mean flow 13.6 d (service 13.2, wait 0.3), utilization 0.17, value 0.5074
+   47 slots none     urgent overdue 55.4%, other 57.1%, mean flow 39.6 d (service 10.8, wait 28.8), utilization 0.18, value 0.9206
+   47 slots history  urgent overdue 23.1%, other 26.9%, mean flow 14.7 d (service 13.3, wait 1.4), utilization 0.23, value 0.5159
+
+RQ1  E = 0, difference to the original S-DABT (pp; value per issue), 95 % CI
+  94 slots
+    random    E=0    urgent  -0.1 ±0.3, other  -0.0 ±0.0, value -0.0001 ±0.0001 (-0.0 %)
+    random    greedy urgent  +0.0 ±0.2, other  -0.0 ±0.1, value -0.0001 ±0.0001 (-0.0 %)
+    zero-shot E=0    urgent  -0.3 ±0.3, other  -0.0 ±0.0, value -0.0001 ±0.0001 (-0.0 %)
+    zero-shot greedy urgent  -0.1 ±0.3, other  -0.0 ±0.1, value -0.0001 ±0.0001 (-0.0 %)
+    trained   E=0    urgent  -0.4 ±0.4, other  +0.0 ±0.1, value -0.0000 ±0.0001 (-0.0 %)
+    trained   greedy urgent  -0.1 ±0.3, other  +0.0 ±0.1, value -0.0000 ±0.0001 (-0.0 %)
+    perfect   E=0    urgent  -0.8 ±0.6, other  +0.0 ±0.1, value -0.0002 ±0.0003 (-0.0 %)
+    perfect   greedy urgent  -0.8 ±0.6, other  +0.0 ±0.1, value -0.0002 ±0.0003 (-0.0 %)
+    all       E=0    urgent  -0.8 ±0.6, other  -0.6 ±0.3, value -0.0014 ±0.0008 (-0.2 %)
+  62 slots
+    random    E=0    urgent  -1.6 ±2.1, other  -2.4 ±1.1, value -0.0048 ±0.0012 (-0.5 %)
+    random    greedy urgent  -1.3 ±2.1, other  -2.1 ±1.0, value -0.0051 ±0.0013 (-0.6 %)
+    zero-shot E=0    urgent  -1.7 ±2.5, other  -1.8 ±0.8, value -0.0050 ±0.0013 (-0.5 %)
+    zero-shot greedy urgent  -2.3 ±2.7, other  -1.8 ±0.9, value -0.0051 ±0.0014 (-0.6 %)
+    trained   E=0    urgent  -3.7 ±3.0, other  -1.8 ±0.8, value -0.0056 ±0.0015 (-0.6 %)
+    trained   greedy urgent  -3.3 ±2.9, other  -2.0 ±1.0, value -0.0058 ±0.0016 (-0.6 %)
+    perfect   E=0    urgent -10.1 ±3.4, other  -0.8 ±0.7, value -0.0057 ±0.0014 (-0.6 %)
+    perfect   greedy urgent -10.1 ±3.4, other  -0.7 ±0.9, value -0.0057 ±0.0014 (-0.6 %)
+    all       E=0    urgent -10.0 ±3.3, other -10.7 ±2.4, value -0.0383 ±0.0066 (-4.1 %)
+  47 slots
+    random    E=0    urgent  -6.9 ±3.1, other  -6.8 ±1.9, value -0.0139 ±0.0026 (-1.5 %)
+    random    greedy urgent  -7.5 ±4.3, other  -6.9 ±2.0, value -0.0134 ±0.0029 (-1.5 %)
+    zero-shot E=0    urgent -10.9 ±3.7, other  -7.6 ±2.2, value -0.0133 ±0.0028 (-1.4 %)
+    zero-shot greedy urgent -12.9 ±3.7, other  -5.8 ±1.9, value -0.0132 ±0.0026 (-1.4 %)
+    trained   E=0    urgent -16.9 ±4.5, other  -6.3 ±2.1, value -0.0134 ±0.0032 (-1.5 %)
+    trained   greedy urgent -18.2 ±3.7, other  -6.9 ±2.0, value -0.0136 ±0.0031 (-1.5 %)
+    perfect   E=0    urgent -39.3 ±6.9, other  -5.4 ±2.3, value -0.0159 ±0.0041 (-1.7 %)
+    perfect   greedy urgent -39.2 ±6.9, other  -4.8 ±2.4, value -0.0152 ±0.0042 (-1.7 %)
+    all       E=0    urgent -39.5 ±6.8, other -37.3 ±5.5, value -0.0778 ±0.0120 (-8.5 %)
+
+Greedy - epsilon (E = 0), paired
+   94 slots random   : urgent +0.1 ±0.3 pp, other +0.0 ±0.0 pp, value +0.0000 ±0.0000
+   94 slots zero-shot: urgent +0.1 ±0.2 pp, other +0.0 ±0.0 pp, value +0.0000 ±0.0000
+   94 slots trained  : urgent +0.2 ±0.3 pp, other +0.0 ±0.0 pp, value +0.0000 ±0.0000
+   94 slots perfect  : urgent +0.0 ±0.0 pp, other -0.0 ±0.1 pp, value +0.0000 ±0.0000
+   62 slots random   : urgent +0.3 ±1.0 pp, other +0.4 ±0.4 pp, value -0.0003 ±0.0004
+   62 slots zero-shot: urgent -0.6 ±1.5 pp, other -0.0 ±0.5 pp, value -0.0001 ±0.0005
+   62 slots trained  : urgent +0.4 ±1.0 pp, other -0.2 ±0.6 pp, value -0.0002 ±0.0005
+   62 slots perfect  : urgent -0.0 ±0.2 pp, other +0.1 ±0.7 pp, value +0.0000 ±0.0006
+   47 slots random   : urgent -0.6 ±2.4 pp, other -0.1 ±1.0 pp, value +0.0005 ±0.0010
+   47 slots zero-shot: urgent -1.9 ±2.5 pp, other +1.8 ±1.5 pp, value +0.0002 ±0.0007
+   47 slots trained  : urgent -1.2 ±2.4 pp, other -0.5 ±1.3 pp, value -0.0003 ±0.0010
+   47 slots perfect  : urgent +0.1 ±0.5 pp, other +0.6 ±1.6 pp, value +0.0007 ±0.0006
+
+RQ1  Trade-off curve (levels): E: urgent overdue / S-DABT value per issue; (dom) = dominated on the curve
+   94 random    0:17.8%/0.8972  0.5:17.8%/0.8972  1:17.9%/0.8972(dom)  2:17.9%/0.8972(dom)  4:17.9%/0.8972(dom)  8:17.9%/0.8972  inf:18.0%/0.8972
+   94 zero-shot 0:17.7%/0.8972  0.5:17.7%/0.8972  1:17.8%/0.8972(dom)  2:17.8%/0.8972(dom)  4:17.8%/0.8972(dom)  8:17.8%/0.8972  inf:18.0%/0.8972
+   94 trained   0:17.6%/0.8972  0.5:17.6%/0.8972  1:17.8%/0.8972(dom)  2:17.8%/0.8972(dom)  4:17.8%/0.8972(dom)  8:17.8%/0.8972  inf:18.0%/0.8972
+   94 perfect   0:17.1%/0.8970  0.5:17.1%/0.8970  1:17.6%/0.8972(dom)  2:17.6%/0.8972(dom)  4:17.6%/0.8972  8:17.6%/0.8972(dom)  inf:18.0%/0.8972
+   94 all E=0: urgent 17.1%, other 19.8%, value 0.8958
+   94 all E=2: urgent 17.8%, other 20.4%, value 0.8972
+   62 random    0:22.9%/0.9197  0.5:23.5%/0.9198  1:24.6%/0.9224(dom)  2:24.5%/0.9230(dom)  4:24.1%/0.9239  8:25.1%/0.9244  inf:24.5%/0.9245
+   62 zero-shot 0:22.8%/0.9195(dom)  0.5:22.8%/0.9196  1:23.8%/0.9223(dom)  2:23.7%/0.9231  4:23.7%/0.9240  8:24.6%/0.9244  inf:24.5%/0.9245
+   62 trained   0:20.8%/0.9189(dom)  0.5:20.8%/0.9192  1:22.7%/0.9220  2:23.4%/0.9229(dom)  4:23.3%/0.9239  8:24.5%/0.9245  inf:24.5%/0.9245
+   62 perfect   0:14.5%/0.9188  0.5:14.6%/0.9191  1:19.3%/0.9220  2:19.7%/0.9229  4:21.7%/0.9238  8:23.5%/0.9245  inf:24.5%/0.9245
+   62 all E=0: urgent 14.5%, other 19.9%, value 0.8863
+   62 all E=2: urgent 21.6%, other 27.1%, value 0.9178
+   47 random    0:48.6%/0.9067  0.5:48.6%/0.9066(dom)  1:48.8%/0.9105  2:51.1%/0.9117  4:51.4%/0.9139  8:56.1%/0.9164  inf:55.4%/0.9206
+   47 zero-shot 0:44.5%/0.9073  0.5:45.1%/0.9077(dom)  1:44.9%/0.9105  2:47.7%/0.9106  4:48.9%/0.9135  8:52.0%/0.9159  inf:55.4%/0.9206
+   47 trained   0:38.5%/0.9073  0.5:38.0%/0.9072  1:41.0%/0.9096  2:41.5%/0.9113  4:45.4%/0.9133  8:50.1%/0.9172  inf:55.4%/0.9206
+   47 perfect   0:16.1%/0.9047  0.5:16.5%/0.9054  1:21.6%/0.9082  2:23.5%/0.9095  4:30.0%/0.9122  8:41.0%/0.9168  inf:55.4%/0.9206
+   47 all E=0: urgent 15.9%, other 19.8%, value 0.8428
+   47 all E=2: urgent 30.3%, other 34.3%, value 0.8874
+
+RQ2  Reduction of urgent overdue at E = 0 (pp vs S-DABT): random flags = earlier start without information; information = text - random; share of the perfect-label information kept = (random - text) / (random - perfect)
+   94 slots zero-shot: random -0.1, text -0.3, perfect -0.8; information -0.2 ±0.2; share kept 21% [0%, 50%]
+   94 slots trained  : random -0.1, text -0.4, perfect -0.8; information -0.2 ±0.3; share kept 32% [0%, 74%]
+   62 slots zero-shot: random -1.6, text -1.7, perfect -10.1; information -0.1 ±1.2; share kept 1% [-14%, 12%]
+   62 slots trained  : random -1.6, text -3.7, perfect -10.1; information -2.0 ±1.8; share kept 24% [7%, 39%]
+   47 slots zero-shot: random -6.9, text -10.9, perfect -39.3; information -4.1 ±2.2; share kept 13% [6%, 18%]
+   47 slots trained  : random -6.9, text -16.9, perfect -39.3; information -10.1 ±3.3; share kept 31% [23%, 39%]
+
+Written: results/v8_main_effects.csv, v8_main_levels.csv, v8_main_information.csv, v8_main_output.txt

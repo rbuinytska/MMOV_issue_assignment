@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/data/
+*.parquet
+.cache/
+notebooks/executed/
+.DS_Store
+results/logs/
+results/*_parts/
+*.tmp

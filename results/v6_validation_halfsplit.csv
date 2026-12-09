@@ -1,0 +1,7 @@
+plan,promised,delivered_mean,delivered_median,delivered_p5,delivered_p95,urgent_median,urgent_p5,moved,not worse than v5 model (% splits)
+min time (v5 model),52.55,-57.99,-44.71,-157.99,13.17,32.04,-17.01,30.65,100.0
+risk <= 0,19.52,-19.94,-1.68,-105.32,5.3,0.0,-2.55,7.53,84.5
+risk <= 250,42.46,-41.09,-22.81,-141.87,11.39,12.56,-19.57,21.15,73.0
+"urgent reliable, risk <= 0",13.27,-14.65,-0.82,-91.61,5.28,5.39,-4.23,6.56,86.5
+"urgent reliable, risk <= 250",38.3,-34.89,-17.88,-131.61,9.61,72.3,21.52,24.98,79.0
+compromise (equal weights),36.02,-23.89,-11.25,-91.54,6.11,37.06,2.58,9.69,82.0

@@ -1,0 +1,4 @@
+variant,rows,edges,actual days,optimal days,saving (%),max load vs actual
+main model,951,33,972,686,29.4,1.0
+without self-assigned issues,492,21,707,556,21.4,1.0
+capacity in days (not in issues),951,33,972,307,68.4,6.64

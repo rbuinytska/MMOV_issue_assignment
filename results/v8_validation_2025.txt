@@ -1,0 +1,8 @@
+Arrivals per day after cleaning: training 0.812, 2025 0.488 (ratio 0.60); removed above 95.7 d: 14.8% / 9.2%
+
+Days from arrival to closing (cleaned), simulation: mean over 30 replications [2.5 %, 97.5 % of replications]
+  training 2022-05..2024-12              n    793: mean  14.1, median  4.2, p75  17.2, p90  42.8, above L 24.5%
+  test 2025                              n    178: mean  17.1, median  5.0, p75  22.5, p90  57.5, above L 30.3%
+  simulated, history-like, load 1.00     n    599: mean  15.1 [13.6; 18.2], median  5.3 [4.0; 6.1], p75  20.1 [17.1; 24.1], p90  46.5 [40.1; 58.9], above L 26.8% [24.1%; 30.6%]
+  simulated, history-like, load 0.60     n    355: mean  13.9 [12.1; 17.1], median  4.9 [3.8; 6.5], p75  18.3 [13.3; 24.8], p90  42.1 [34.8; 53.6], above L 25.1% [20.5%; 29.5%]
+  2025 data, bootstrap 95 % interval: mean [13.7; 20.5], median [3.8; 7.6], p75 [17.3; 32.3], p90 [42.4; 69.3], above L [23.6%; 37.1%]

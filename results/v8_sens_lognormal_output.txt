@@ -1,0 +1,18 @@
+Service distribution: lognormal, planner with means; runs 360 in 158 s
+
+47 slots
+  history  mean flow 11.1 d (service 10.3), overdue 18.8%, urgent overdue 12.7%
+  S-DABT   mean flow 8.3 d (service 6.9), overdue 12.9%, urgent overdue 6.5%
+  E=0 random    vs S-DABT: urgent -0.2 ±0.5 pp, normal -0.1 ±0.1 pp, value -0.0014 ±0.0004 (-0.2 %)
+  E=0 zero-shot vs S-DABT: urgent -0.7 ±0.7 pp, normal -0.1 ±0.2 pp, value -0.0015 ±0.0005 (-0.2 %)
+  E=0 trained   vs S-DABT: urgent -0.9 ±0.7 pp, normal -0.0 ±0.1 pp, value -0.0013 ±0.0005 (-0.1 %)
+  E=0 perfect   vs S-DABT: urgent -1.9 ±1.1 pp, normal +0.1 ±0.1 pp, value -0.0009 ±0.0004 (-0.1 %)
+
+27 slots
+  history  mean flow 18.1 d (service 10.3), overdue 28.7%, urgent overdue 24.0%
+  S-DABT   mean flow 14.7 d (service 7.1), overdue 26.0%, urgent overdue 23.3%
+  E=0 random    vs S-DABT: urgent -3.1 ±1.9 pp, normal -1.3 ±0.8 pp, value -0.0041 ±0.0028 (-0.5 %)
+  E=0 zero-shot vs S-DABT: urgent -4.0 ±2.0 pp, normal -0.9 ±0.7 pp, value -0.0034 ±0.0033 (-0.4 %)
+  E=0 trained   vs S-DABT: urgent -6.9 ±2.6 pp, normal -1.0 ±0.7 pp, value -0.0030 ±0.0041 (-0.3 %)
+  E=0 perfect   vs S-DABT: urgent -15.1 ±2.8 pp, normal -0.3 ±0.8 pp, value -0.0075 ±0.0030 (-0.9 %)
+

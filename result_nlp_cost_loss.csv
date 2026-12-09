@@ -1,0 +1,5 @@
+,classifier,worse classifier (50 % random)
+keep actual assignment,-1.4,-4.8
+knows the truth,13.1,20.7
+ordinary model (γ = 0),9.2,14.4
+robust model (γ = 0.8),4.2,6.5

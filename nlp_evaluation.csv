@@ -1,0 +1,1187 @@
+number,type,title,created,pred_type,pred_score,correct
+144321,type-bug,"Unexpected result with `NamedTuple(name, zip(keys, values))`",2026-01-29 12:15:22,type-bug,0.9591553807258606,True
+149609,type-feature,Schedule removal for deprecated `abc` decorators,2026-05-09 14:26:54,type-bug,0.9445957541465759,False
+129605,type-bug,traceback._compute_suggestion_error crashes on `__getattr__` raising,2025-02-03 03:42:10,type-bug,0.9829294681549072,True
+148821,type-bug,"ElementTree.parse() fails with ""not well-formed"" for declared encoding ""utf8""",2026-04-21 09:57:11,type-bug,0.9110358953475952,True
+144386,type-bug,Behavioral differences between the with-statement and `ExitStack.enter_context`,2026-02-02 04:56:05,type-bug,0.9848650693893433,True
+149571,type-bug,Element.itertext() works differently in C and Python implementations,2026-05-08 16:23:58,type-bug,0.7794690728187561,True
+115988,type-feature,ARM64 and RISCV filter is missing in lzma module,2024-02-27 13:01:44,type-feature,0.6170645356178284,True
+110704,type-bug,make clean is not enough for out-of-source builds,2023-10-11 11:31:25,type-bug,0.9411611557006836,True
+127949,type-feature,Deprecate asyncio policy system,2024-12-14 16:37:40,type-bug,0.990331768989563,False
+149981,type-feature,Improve lazy import test coverage for module level `__getattr__`,2026-05-18 11:42:00,type-bug,0.8332538604736328,False
+149219,type-feature,Add `frozendict` test in `Lib/test/test_crossinterp.py`,2026-05-01 10:34:40,type-feature,0.7162622809410095,True
+149995,type-bug,Update typing docstrings,2026-05-18 14:18:33,docs,0.9130110144615173,False
+149786,type-bug,venvs created using python3.15t.exe from Python3.15.0b1 create scripts for a GIL-enabled interpreter,2026-05-13 16:47:23,type-bug,0.8912855386734009,True
+138682,type-feature,Add symmetric_difference to Counter,2025-09-08 19:58:26,type-feature,0.8991345167160034,True
+149945,type-bug,Reading gzip headers can lead to OOM for adversarial inputs,2026-05-17 10:13:53,type-bug,0.9818803071975708,True
+148829,type-feature,Implement PEP 661 Sentinel Values,2026-04-21 13:41:21,type-feature,0.9517954587936401,True
+149763,docs,"Improve ""Availability"" docs in `select.rst`",2026-05-13 09:48:17,docs,0.6565229892730713,True
+149600,type-feature,Remove deprecated `asyncio.iscoroutinefunction` for 3.16,2026-05-09 12:41:29,docs,0.6083399057388306,False
+149720,type-feature,Remove deprecated feature: `ext` must start with `.` in `mimetypes.add_type`,2026-05-12 11:42:31,type-bug,0.6278628706932068,False
+149634,type-feature,Remove deprecated and unused `TarInfo.tarfile` attribute for 3.16,2026-05-10 11:09:03,type-bug,0.9470841288566589,False
+149598,type-feature,Remove deprecated `strm` argument handling from `logging`,2026-05-09 12:16:50,type-bug,0.842644453048706,False
+149530,type-feature,Remove `symtable.Class.get_methods` for 3.16,2026-05-08 03:56:04,type-bug,0.9862607717514038,False
+149537,type-feature,Remove kw parameters from python version of `functools.reduce`,2026-05-08 05:23:05,type-bug,0.6882137656211853,False
+149528,type-feature,Remove `ForwardRef._evaluate` for 3.16,2026-05-08 03:11:40,type-bug,0.6795268654823303,False
+145559,type-feature,Expose signal-safe way to print stacktraces,2026-03-05 17:04:42,type-bug,0.9362504482269287,False
+149403,type-bug,`Lib/test/test_capi/test_getargs.py` raises `NameError` when `_testinternalcapi` is not importable,2026-05-05 09:29:35,type-bug,0.9631580710411072,True
+149225,type-feature,Expose PyCriticalSection in Stable ABI,2026-05-01 12:19:13,docs,0.5262026190757751,False
+148093,type-bug,binascii.a2b_uu() reads past the end of empty buffer,2026-04-04 15:08:37,type-bug,0.8670970797538757,True
+143231,type-feature,unittest.assertWarnsRegex swallows warnings that do not match the regex,2025-12-27 17:57:49,type-bug,0.9736847877502441,False
+149221,type-bug,random module `binomialvariate` function returns wrong results,2026-05-01 11:22:40,type-bug,0.9926809072494507,True
+148914,type-bug,"pickle protocol 5: writable in-band PickleBuffer with empty tobytes() can memoize b'' via BYTEARRAY8, so later bytes references unpickle as bytearray",2026-04-23 13:25:30,type-bug,0.9638408422470093,True
+149244,docs,"statistics: covariance, correlation, and linear_regression do not accept iterator inputs",2026-05-01 17:17:41,type-bug,0.9110551476478577,False
+135944,docs,Add a Section to the Language Reference About Runtime Components,2025-06-25 15:42:04,docs,0.5113059878349304,True
+125862,type-feature,Improve `contextlib.ContextDecorator` support for generators and async functions,2024-10-23 00:14:48,type-feature,0.9118221998214722,True
+141473,type-bug,subprocess.Popen.communicate does not send input,2025-11-12 18:08:28,type-bug,0.9822016954421997,True
+148947,type-bug,dataclass(slots=True) fails if method has an empty `__class__` cell,2026-04-24 04:19:07,type-bug,0.9886287450790405,True
+134690,type-feature,Remove deprecated `co_lnotab` from `CodeType`,2025-05-26 06:59:24,docs,0.8547714352607727,False
+105936,type-bug,dataclasses: frozen dataclasses with slots' `__setattr__` and `__delattr__` does not work.,2023-06-20 10:06:22,type-bug,0.9924931526184082,True
+146311,type-bug,binascii base64 & base32 decode ignore excess padding bits in their input,2026-03-22 21:54:37,type-bug,0.5518016815185547,True
+140727,docs,Document new profiling package and restructure the profiler docs according to PEP 799,2025-10-28 21:50:22,type-bug,0.5263659954071045,False
+135228,type-bug,3.14 regression: slot dataclasses classes leak original class,2025-06-06 23:15:44,type-bug,0.9962767362594604,True
+119180,type-feature,Implement PEP 649 and PEP 749,2024-05-19 15:34:32,type-bug,0.5742888450622559,False
+148105,type-bug,_pyrepl: switch console refresh to structured rendered screens,2026-04-04 18:06:32,type-bug,0.967621922492981,True
+137814,type-bug,`__annotate__` functions generated by CPython for class methods have an incorrect `__qualname__`,2025-08-15 11:26:10,type-bug,0.6084771156311035,True
+147957,type-feature,popitem from UserDict in LIFO order,2026-04-01 05:38:20,type-bug,0.7131888270378113,False
+137335,type-bug,Do not use `tempfile.mktemp()` for creating named pipes on Windows,2025-08-03 06:42:31,type-bug,0.9711713790893555,True
+146313,type-bug,multiprocessing ResourceTracker can deadlock at shutdown when os.fork was used,2026-03-22 22:36:15,type-bug,0.9821524620056152,True
+146302,type-bug,`Py_IsInitialized()` can return 1 before `Py_InitializeEx()` has completed.,2026-03-22 18:04:42,type-bug,0.5369168519973755,True
+124567,type-bug,Incremental GC causes a significant slowdown for Sphinx,2024-09-26 00:02:10,type-bug,0.8461659550666809,True
+140814,docs,Sample code with multiprocessing freeze_support and set_start_method fails,2025-10-31 05:36:23,type-bug,0.9022596478462219,False
+148210,type-bug,Optimization of `_BINARY_OP_SUBSCR_DICT` is wrong.,2026-04-07 12:27:09,type-bug,0.9592527747154236,True
+148016,type-feature,"Improve ""Leading padding not allowed"" error in Base32 and Base64 decoders",2026-04-02 17:40:20,type-bug,0.9560966491699219,False
+148029,type-bug,"Fix ""Invalid base32-encoded string"" error if there are ignored characters",2026-04-03 08:30:32,type-bug,0.9902501106262207,True
+147944,type-feature,Increase range of bytes_per_sep,2026-03-31 16:46:12,type-bug,0.689127504825592,False
+146004,type-bug,recent `-X` options do not auto-propagate to multiprocessing processes,2026-03-15 23:46:26,type-bug,0.9231621026992798,True
+146041,type-bug,Free threading scaling bottleneck in `sys.intern()`,2026-03-16 20:55:39,type-bug,0.8471333980560303,True
+146175,docs,Soft-deprecate outdated C API macros,2026-03-19 15:38:04,docs,0.7650534510612488,True
+144688,type-bug,Memory leak due to trace recorder value capturing,2026-02-10 20:30:38,type-bug,0.9966156482696533,True
+110067,type-feature,Maxheap version of a heappush,2023-09-29 01:10:01,type-feature,0.7367894649505615,True
+134043,type-feature,use stackrefs in `_PyObject_GetMethod` and calling APIs,2025-05-15 10:42:00,type-feature,0.98260897397995,True
+144545,type-feature,Argument Clinic: the Py_buffer converter only accepts None as the default value,2026-02-06 14:37:39,type-bug,0.8167625069618225,False
+145035,type-feature,Allow omitting `_pyrepl` module,2026-02-20 09:51:12,type-feature,0.7989090085029602,True
+145990,docs,sort `python --help-xoptions` & `--help-env` to make them easier to visually scan,2026-03-15 20:46:36,type-feature,0.5838226079940796,False
+145968,type-bug,base64.b64decode error raised on valid input,2026-03-15 08:51:05,type-bug,0.9957934021949768,True
+125845,type-bug,`RETURN` instruction can be missing line number in `except*`,2024-10-22 15:47:54,type-bug,0.9695267081260681,True
+143493,type-bug,Behavior of generator expressions doesn't match the docs when passed a non-iterable,2026-01-06 19:42:16,type-bug,0.9465858340263367,True
+145307,type-bug,Lazily load psapi.dll in ctypes,2026-02-27 10:54:35,type-bug,0.8712583780288696,True
+115103,type-feature,Add delayed reclamation mechanism for free-threaded build (QSBR),2024-02-06 21:08:38,type-feature,0.9803612232208252,True
+144015,type-feature,Speed up bytes.hex() and related pystrhex.c users using SIMD,2026-01-18 18:58:04,type-feature,0.595698356628418,True
+144969,docs,InternalDocs: the free threading GC can change `ob_tid`,2026-02-18 18:37:21,docs,0.7180774211883545,True
+144833,type-bug,Use-after-free and type confusion in `newPySSLSocket()` when `SSL_new()` fails,2026-02-15 13:02:54,type-bug,0.986581027507782,True
+143650,type-bug,importlib race condition allows stale module ref to escape on failure,2026-01-10 10:57:32,type-bug,0.9889681935310364,True
+144278,type-bug,Allow disabling cache_tag at build,2026-01-27 15:21:05,type-feature,0.9727588891983032,False
+142306,type-feature,Improve error message for Element.remove(),2025-12-05 14:51:10,type-feature,0.5866982936859131,True
+144001,type-feature,Add the ignorechars parameter in the Base64 decoder,2026-01-18 14:41:17,type-feature,0.6027518510818481,True
+144148,docs,Soft deprecate urllib.parse.urlparse(),2026-01-22 13:07:49,docs,0.6547948122024536,True
+143962,type-feature,Suggestions: check that the name is normalized,2026-01-17 14:12:25,type-bug,0.43929553031921387,False
+144348,type-bug,Flaky test_annotationlib test due to non-deterministic set iteration ordering,2026-01-30 17:44:29,type-bug,0.9873378872871399,True
+143237,type-bug,logging.handler fails when attempting to rotate a fifo (with potential fix),2025-12-28 04:00:37,type-bug,0.9928451180458069,True
+144295,type-bug,Possible data race in `new_keys_object` in `dictobject.c`,2026-01-28 05:23:09,type-bug,0.994956374168396,True
+126014,type-bug,Ignore directories containing only `__pycache__` in `test_makefile_test_folders`,2024-10-26 18:09:21,type-bug,0.5240572690963745,True
+142037,type-feature,Improve TypeError hints for `%`-formats,2025-11-28 09:53:49,type-bug,0.8660728931427002,False
+127773,type-bug,Stale entries in MRO cache if MRO contains non-base classes,2024-12-09 20:13:51,type-bug,0.9807818531990051,True
+115765,type-feature,Upgrade to GNU Autoconf 2.72,2024-02-21 12:18:59,docs,0.7868370413780212,False
+144157,type-feature,optimize bytes.translate by letting the compiler unroll the loop more usefully,2026-01-22 16:17:02,type-bug,0.9666008949279785,False
+144030,type-bug,Python implementation of `functools.lru_cache` does not check that argument is callable,2026-01-19 11:36:46,type-bug,0.9935359358787537,True
+143706,type-bug,`sys.argv` no longer correct during main module execution using `forkserver`,2026-01-11 19:06:23,docs,0.5613200664520264,False
+102809,type-bug,What to do with `Misc/gdbinit`?,2023-03-18 12:22:25,docs,0.7711328268051147,False
+141860,type-feature,Optionally allow exceptions from multiprocessing forkserver preload imports to be raised,2025-11-22 22:32:28,type-bug,0.6427576541900635,False
+143214,type-feature,Support multiline output in binascii.b2a_base64() and base64.b64encode(),2025-12-27 11:47:36,type-feature,0.7570245862007141,True
+139707,docs,docs should mention that compression.zstd and other modules are optional,2025-10-07 17:19:37,docs,0.7581271529197693,True
+142881,type-bug,atexit.unregister() can remove wrong callback,2025-12-17 15:34:19,type-bug,0.9881304502487183,True
+143003,type-bug,Global buffer overflow in `bytearray_extend` via misleading `__length_hint__`,2025-12-20 04:13:43,type-bug,0.9565570950508118,True
+100414,type-feature,Add sqlite3 as another possible backing store for the dbm module,2022-12-21 17:49:22,type-feature,0.882428765296936,True
+109466,type-feature,Add ipv6_mapped property to IPv4Address,2023-09-15 19:25:08,type-feature,0.9917005300521851,True
+142195,type-bug,Popen.communicate loops forever under deterministic emulated time,2025-12-02 19:40:42,type-bug,0.9578091502189636,True
+118342,docs,`enum.auto` evaluation context description unclear,2024-04-27 09:13:50,docs,0.988986074924469,True
+142873,type-bug,Double check of `PyContextVar_CheckExact` in `PyContextVar_Set`,2025-12-17 12:17:51,type-bug,0.49992769956588745,True
+119786,docs,create an internals documentation folder in the cpython repo,2024-05-30 15:35:00,docs,0.8529069423675537,True
+142859,type-feature,Add `Tools/check-c-api-docs` to mypy check,2025-12-17 08:38:21,type-feature,0.9472140669822693,True
+115490,type-bug,test_interpreters fails when running tests sequentially,2024-02-14 20:47:45,type-bug,0.9632245898246765,True
+135559,type-bug,enum: dir() of IntFlag instance excludes complex binary values,2025-06-16 10:34:09,docs,0.7492994070053101,False
+140172,type-bug,Remove `test.test_json.test_tool.TestTool.test_colors` from PGO,2025-10-15 16:30:11,type-bug,0.9924472570419312,True
+142332,type-bug,argparse does not strip the outer [] in a group in color mode,2025-12-06 10:42:18,type-bug,0.5090545415878296,True
+115952,type-bug,pickle.load() out-of-memory with small file,2024-02-26 13:41:31,type-bug,0.9835389256477356,True
+116580,docs,"Update the grammar for f-strings on ""Lexical analysis"" page",2024-03-11 04:45:50,docs,0.969331681728363,True
+125926,type-bug,urljoin() undocumented behavior change in Python 3.14.,2024-10-24 16:20:28,docs,0.7563654780387878,False
+133146,type-feature,Document the public `multiprocessing.[Bounded]Semaphore.get_value` method and refactor code,2025-04-29 11:11:11,docs,0.9735389947891235,False
+134453,type-bug,Inconsistent `subprocess.Popen.communicate()` behavior between Windows and Posix on non-byte memoryview input,2025-05-21 17:38:57,type-bug,0.9431490302085876,True
+138189,docs,Document constants like `Py_tp_repr`,2025-08-27 14:05:08,docs,0.9606220722198486,True
+141907,type-bug,test_hashlib fails with SSLlibrary having only SHA3 algo but no SHAKE,2025-11-24 15:02:18,type-bug,0.9974581599235535,True
+98552,type-bug,multiprocessing forkserver does not flush output before fork (was: preloading '__main__' with forkserver has been broken for a long time),2022-10-22 18:38:24,type-bug,0.9922096729278564,True
+137109,type-bug,multi-threading + fork warning when threads are stopped before fork,2025-07-25 16:35:11,type-bug,0.7908294796943665,True
+141780,type-bug,Forcing enabling the GIL doesn't seem to work with PEP 793 initialization,2025-11-20 08:10:04,type-bug,0.65437251329422,True
+126631,type-bug,multiprocessing forkserver main contains dead main_path= handling code,2024-11-09 22:29:14,type-bug,0.9981830716133118,True
+138697,type-bug,Inferring dest from a single-dash long option,2025-09-09 09:55:49,type-bug,0.6940904259681702,True
+100242,type-bug,performance shortcut in functools.partial behaves differently in C and in Python version,2022-12-14 14:43:21,type-bug,0.9767047762870789,True
+140875,type-bug,"`html.parser(convert_charrefs=False)` silently drops ampersand (&) on invalid named entities, causing data loss",2025-11-01 04:41:37,type-bug,0.9870255589485168,True
+112215,type-bug,3.12 setrecursionlimit is ignored in connection with `@functools.cache`,2023-11-17 20:06:22,type-bug,0.8902357220649719,True
+140873,type-feature,Allow non-descriptor callables in `functools.singledispatchmethod`,2025-11-01 04:24:04,type-bug,0.913027286529541,False
+138162,type-bug,Stacked LoggerAdapters cause TypeError when inner adapter has extra=None,2025-08-26 12:15:50,type-bug,0.9924097061157227,True
+140938,type-bug,`statistics.stdev()` raises `AttributeError` when data contains infinity,2025-11-03 08:55:08,type-bug,0.9931305646896362,True
+139462,type-feature,Hard to debug subprocess crashes when using concurrent.futures.ProcessPoolExecutor,2025-09-30 22:53:58,type-bug,0.9734410643577576,False
+135801,type-feature,Improve/fix filtering SyntaxWarnings by module,2025-06-21 22:28:19,type-bug,0.9602415561676025,False
+120950,type-feature,math.log handles int but not 3rd party integer types,2024-06-24 13:32:09,type-bug,0.9072333574295044,False
+137530,type-bug,Calling help() on a dataclass shows dataclass internal names instead of type names in 3.14 or later,2025-08-07 19:35:17,docs,0.8802598118782043,False
+140793,docs,JSONEncoder with ensure_ascii=True incorrectly escapes DEL character (U+007F),2025-10-30 12:59:13,type-bug,0.9748583436012268,False
+129805,type-bug,`Tools/jit` has several `bytes` and `bytearray` mixups,2025-02-07 13:46:20,type-bug,0.9396800994873047,True
+140615,docs,Update docstrings in the fcntl module,2025-10-26 09:27:49,docs,0.8098186254501343,True
+137226,type-bug,ForwardRef.evaluate() mishandles type_params,2025-07-30 04:17:37,type-bug,0.9930529594421387,True
+137836,type-bug,Support other RAWTEXT and PLAINTEXT elements in HTMLParser,2025-08-15 20:04:32,docs,0.415047824382782,False
+139951,type-bug,Potentially serious regression in garbage collector performance in Python 3.14,2025-10-11 10:11:47,type-bug,0.665945291519165,True
+139783,type-bug,`inspect.BlockFinder` handles `tokenize.NEWLINE` too strictly,2025-10-08 14:51:47,type-bug,0.6087912917137146,True
+124694,type-feature,Add concurrent.futures.InterpreterPoolExecutor,2024-09-27 18:19:25,type-feature,0.9930365681648254,True
+138857,type-feature,Improve syntax error message for `case 1:` statement,2025-09-12 22:22:20,type-feature,0.5741187334060669,True
+138859,type-bug,Old-style generic `ParamSpec(default=...)` fails if not provided as a type argument and not in the last position of a type list when passing type arguments,2025-09-12 23:30:04,type-bug,0.958031177520752,True
+133601,type-feature,Remove deprecated `typing.no_type_check_decorator`,2025-05-07 19:08:24,docs,0.6753004789352417,False
+140138,type-bug,"TSAN failure with free-threaded build, test_daemon_threads_fatal_error",2025-10-14 23:32:50,type-bug,0.9790645241737366,True
+131788,type-bug,intermittent ResourceTracker called reentrantly for resource cleanup in tests,2025-03-27 08:10:36,type-bug,0.9864415526390076,True
+140120,type-bug,Memory leak in `hmac` module with HACL* backend detected by AddressSanitizer,2025-10-14 15:25:07,type-bug,0.988021969795227,True
+140137,type-bug,Cannot create or construct a pstats.SampledStats object,2025-10-14 23:27:45,type-bug,0.9651511311531067,True
+139970,type-bug,test_profiling.test_gil_mode_integration_behavior() fails randomly on Windows,2025-10-11 18:59:50,type-bug,0.9931580424308777,True
+137956,type-feature,Guard against non-free-threaded extensions in free-threaded builds,2025-08-19 13:29:57,type-feature,0.5382288098335266,True
+139640,type-bug,Syntax warnings can be swallowed in import,2025-10-06 06:52:18,type-bug,0.9932907819747925,True
+139065,type-bug,textwrap can leave a trailing space before long word,2025-09-17 16:02:53,type-bug,0.550700306892395,True
+130080,type-feature,Implement PEP 765,2025-02-13 13:22:46,type-bug,0.7642489075660706,False
+132742,type-feature,Rewrite the fcntl module,2025-04-20 07:36:54,type-bug,0.9016451835632324,False
+133210,type-bug,Some tests fail when python is compiled with `--without-doc-strings`,2025-04-30 15:19:39,type-bug,0.9879076480865479,True
+138729,type-feature,`inspect.formatannotationrelativeto` is not tested,2025-09-10 07:33:03,docs,0.9137808084487915,False
+101911,type-bug,`zipfile` may raise `EOFError` too early,2023-02-14 16:55:57,type-bug,0.9841418266296387,True
+118803,type-feature,Remove `ByteString` from `typing` and `collections.abc`,2024-05-08 21:49:49,type-bug,0.9546517133712769,False
+138970,type-feature,Add general metadata system to the peg generator,2025-09-16 10:16:59,type-feature,0.9477977156639099,True
+139076,type-bug,pydoc does not show many functions implemented in C,2025-09-17 18:48:59,docs,0.8805335760116577,False
+138712,type-feature,Add os.NODEV,2025-09-09 18:53:07,type-feature,0.506088376045227,True
+137583,type-bug,Regression in ssl module between 3.13.5 and 3.13.6: reading from a TLS-encrypted connection blocks,2025-08-09 08:01:59,type-bug,0.9958004355430603,True
+138886,type-feature,Remove deprecated `PySys_ResetWarnOptions` C-API function,2025-09-14 10:09:12,type-bug,0.526354193687439,False
+134716,type-feature,Support regular expressions in `-W` and `PYTHONWARNINGS`,2025-05-26 14:20:28,type-bug,0.8025456666946411,False
+138779,type-bug,Use the dev_t converter for st_rdev,2025-09-11 08:03:44,type-bug,0.5867857933044434,True
+137044,type-bug,"resource library (getrlimit, setrlimit) interprets resource limits as signed integers instead of unsigned",2025-07-23 14:12:08,type-bug,0.8899602890014648,True
+136355,type-feature,Deprecate `-b` and `-bb` CLI flags,2025-07-07 08:41:47,type-bug,0.899359405040741,False
+138716,type-feature,`assert a := 1` produces unclear error message,2025-09-09 20:57:07,type-bug,0.8656828999519348,False
+136616,type-feature,`assert` does not have `=` -> `==` suggestion,2025-07-13 09:40:01,type-bug,0.548629105091095,False
+118981,type-bug,"`multiprocessing.popen_spawn_posix` does not close child fds after spawn, can hang",2024-05-13 07:31:56,type-bug,0.99097740650177,True
+111788,type-bug,Robots.txt parsing fails when one rule line is invalid,2023-11-06 16:44:52,type-bug,0.7502664923667908,True
+138143,type-feature,"Allow anonymous unions in public headers, with `_Py_ANONYMOUS`",2025-08-25 15:56:53,type-feature,0.8387902975082397,True
+137986,docs,Fix and improve the csv docstrings,2025-08-20 11:56:18,docs,0.7583932280540466,True
+136021,type-feature,Decide the fate of `type_params` in `_eval_type` and `_evaluate`,2025-06-27 08:40:39,type-bug,0.9633985161781311,False
+137477,type-bug,`inspect.getsourcelines()` mishandles multi-line generator expressions,2025-08-06 16:53:14,type-bug,0.9543687105178833,True
+132775,type-feature,Improvements to test.support.interpreters.Interpreter,2025-04-21 16:08:49,type-feature,0.868416428565979,True
+137729,type-feature,Support locales with @-modifiers,2025-08-13 18:31:12,type-bug,0.8490539789199829,False
+137288,type-bug,Python implicit boolean conversion in logical operations bypasses try/except on 3.14.0rc1,2025-07-31 20:41:26,type-bug,0.9759460091590881,True
+116127,type-feature,Implement PEP 705 (TypedDict: Read-only items),2024-02-29 15:13:37,type-feature,0.4754946827888489,True
+130104,type-bug,Inconsistent behavior of ternary pow() for Python classes and C extension types,2025-02-14 03:04:37,type-bug,0.9746218919754028,True
+137191,type-bug,`TypeError` when omitting a `Protocol` type argument with default,2025-07-29 00:00:05,type-bug,0.9615979790687561,True
+135151,type-bug,Python 3.13.4 C-extension builds link against python313t.lib on non-threaded Python,2025-06-04 22:48:24,type-bug,0.9944973587989807,True
+136870,type-bug,data races in instrumentation when running coverage under TSAN,2025-07-20 12:56:24,type-bug,0.930962324142456,True
+135913,docs,"Document ob_refcnt, ob_type, ob_size",2025-06-25 08:05:31,docs,0.9760012626647949,True
+105499,type-feature,Merge `typing.Union` and `types.UnionType`,2023-06-08 14:07:57,type-feature,0.8972012996673584,True
+133875,type-feature,Remove deprecated `is_reserved` from `pathlib`,2025-05-11 08:35:56,docs,0.6966355443000793,False
+136603,type-bug,InterpreterPoolExecutor does not work as replacement of ThreadPoolExecutor.,2025-07-13 02:13:47,type-bug,0.9834967851638794,True
+136434,type-bug,`./python.exe -OO -m test test_concurrent_futures` fails,2025-07-08 17:46:51,type-bug,0.9077816605567932,True
+104235,type-bug,`enum.Enum.__dir__` docs do not mention enum members in return value,2023-05-06 13:13:15,type-bug,0.7079747319221497,True
+136209,docs,No Sphinx markup for PyExc_*,2025-07-02 15:35:50,docs,0.9643431305885315,True
+107538,type-bug,Inverted enum.Flag,2023-08-01 13:54:59,type-bug,0.990037739276886,True
+136285,type-bug,`test_interpreters` misses tests with all `pickle` protocols,2025-07-04 12:48:44,type-bug,0.951599657535553,True
+98347,docs,Give python-isal a mention in the zlib/gzip documentation,2022-10-17 05:45:12,docs,0.8151746392250061,True
+136289,type-bug,test_sqlite3 fails on ZFS,2025-07-04 14:20:37,type-bug,0.9708133935928345,True
+136193,type-feature,Improve error message when comparing two `types.SimpleNamespace` objects,2025-07-02 07:35:49,type-bug,0.8101958632469177,False
+136203,type-feature,Improve error message when comparing two `mappingproxy` objects,2025-07-02 12:17:17,type-bug,0.7944146394729614,False
+134280,type-bug,`~bool` deprecation not reported for literals,2025-05-19 20:47:28,type-bug,0.7586392164230347,True
+132813,type-feature,`csv.writer` with `QUOTE_NONE` still requires non-emtpy `quotechar` and `escapechar`,2025-04-22 20:51:46,type-bug,0.9508729577064514,False
+105456,type-feature,Remove deprecated `sre_*` modules,2023-06-07 14:41:23,docs,0.9783830642700195,False
+135422,type-bug,Invalid error messages after GH-134077,2025-06-12 07:59:52,type-bug,0.9952511191368103,True
+136028,type-bug,strptime() fails to parse month names containing İ (U+0130),2025-06-27 10:30:51,type-bug,0.9908170104026794,True
+135839,type-bug,"`traverse_module_state` can return `int`, do not use `(void)` for it",2025-06-23 10:26:08,docs,0.7471025586128235,False
+135557,type-bug,data race between lock free list reads and heapq,2025-06-16 09:40:54,type-bug,0.9799880981445312,True
+135709,type-bug,Two warnings on `wasm32-wasi Non-Debug PR` buildbot,2025-06-19 12:50:00,type-bug,0.9791240096092224,True
+135639,type-bug,`test_cycle` in `test_free_threading.test_itertools` is flaky,2025-06-17 19:55:00,type-bug,0.9861317276954651,True
+133485,type-bug,Minor InterpreterPoolExecutor Issues,2025-05-06 00:21:45,type-bug,0.990839958190918,True
+135443,type-bug,Interpreter.call() Fails For Various Builtins,2025-06-12 19:52:17,type-bug,0.992686927318573,True
+135513,type-bug,"""variable tstate set but not used"" in `crossinterp.c`",2025-06-14 13:54:16,type-bug,0.6979756355285645,True
+133117,type-feature,Enable type checking of `tomllib` stdlib folder,2025-04-28 22:43:20,type-feature,0.9973002672195435,True
+135368,type-bug,unittest.mock: Regression with create_autospec and dataclasses in 3.14.0b2,2025-06-10 22:21:12,type-bug,0.9923672080039978,True
+134036,type-feature,Improve `raise from ValueError()` error message,2025-05-15 08:45:42,type-feature,0.4697421193122864,True
+118928,type-feature,sqlite3: disallow using a sequence of params with named placeholders,2024-05-10 20:33:41,type-bug,0.8579285144805908,False
+135326,type-bug,regression in 3.13.4 `Random.getrandbits` when an `int` like object is passed,2025-06-10 04:38:18,type-bug,0.9734562039375305,True
+134891,type-feature,Add `PyUnstable_Unicode_GET_CACHED_HASH`,2025-05-29 14:54:54,type-feature,0.9835420846939087,True
+133489,type-bug,Possible unnecessary OverflowError in random.getrandbits,2025-05-06 03:29:27,type-bug,0.9798873662948608,True
+133779,type-bug,Python 3.14.0-beta.1 C-extension builds try to link against `python314t.lib` on non-threaded python,2025-05-09 16:57:53,type-bug,0.9875431656837463,True
+123978,type-bug,test_thread_time fails on NetBSD: time difference exceeds expected threshold,2024-09-11 21:03:09,type-bug,0.9886913895606995,True
+133891,type-bug,Missing error handling in `SET_COUNT` macro in `_testinternalcapi.c`,2025-05-11 11:41:36,type-bug,0.4324648678302765,True
+134879,type-bug,"""Virtual"" iterators cause odd behavior with sys.monitoring",2025-05-29 11:02:03,type-bug,0.9906148314476013,True
+134718,type-bug,`ast.dump()` elision of empty values should use field types,2025-05-26 14:30:44,type-bug,0.5418274402618408,True
+134918,docs,Fix and improve doctest's documentation,2025-05-30 08:33:02,docs,0.8504993915557861,True
+107361,type-feature,`ssl.create_default_context()`: add `VERIFY_X509_STRICT` and `VERIFY_X509_PARTIAL_CHAIN` to the default `verify_flags`,2023-07-27 21:10:46,type-feature,0.8879068493843079,True
+134693,type-bug,`‘address_of_code_object’ may be used uninitialized in this function [-Wmaybe-uninitialized]` warning in `_remote_debugging_module.c`,2025-05-26 07:55:57,type-bug,0.9204198122024536,True
+134565,type-feature,unittest.doModuleCleanups() swallows all but first exception,2025-05-23 07:13:15,type-bug,0.9796375632286072,False
+134578,type-feature,Mark more slow tests,2025-05-23 11:43:45,type-bug,0.9832332730293274,False
+133778,type-bug,assigning to __annotations__ has no effect in 3.14.0b1 under from __future__ import annotations,2025-05-09 16:32:53,type-bug,0.8795858025550842,True
+131770,type-bug,Parser stack overflow on WASI with `--with-pydebug`,2025-03-26 15:41:21,type-bug,0.9887476563453674,True
+130319,type-bug,`test_call` triggers stack overflow on WASI,2025-02-19 19:41:58,type-bug,0.9951376914978027,True
+133745,type-bug,Breaking API Change in Python 3.13.3: Task Factory Signature Change,2025-05-09 12:46:13,type-bug,0.9165291786193848,True
+123539,type-feature,Improve `SyntaxError` message for `import a as b.c`,2024-08-31 15:23:46,type-bug,0.5252622365951538,False
+127945,type-feature,`ctypes` thread safety auditing (and fixing),2024-12-14 15:54:47,type-bug,0.9885259866714478,False
+133999,type-bug,Incorrect syntax error,2025-05-14 11:17:52,type-bug,0.9344401955604553,True
+133677,type-bug,Several tests fail when system encoding is `latin-1`,2025-05-08 15:23:46,type-bug,0.9785627722740173,True
+133682,type-bug,test.test_annotationlib.TestStringFormat.test_displays shouldn't rely on set's order of elements,2025-05-08 16:42:44,type-bug,0.9819267392158508,True
+134098,type-bug,SimpleHTTPRequestHandler incorrectly handles trailing escaped slash,2025-05-16 16:59:36,type-bug,0.9790738821029663,True
+133889,type-bug,Directory listing in SimpleHTTPRequestHandler does not work well in non-UTF-8 locale,2025-05-11 11:05:07,type-bug,0.9776991605758667,True
+128629,type-feature,Add Py_PACK_VERSION macros,2025-01-08 12:12:13,type-feature,0.9822187423706055,True
+133890,type-bug,TarFile filters fail in non-UTF-8 locales,2025-05-11 11:23:42,type-bug,0.9552406072616577,True
+134109,type-bug,Comments incorrectly shown in pydoc output for argparse,2025-05-16 19:55:19,docs,0.8295274376869202,False
+133928,docs,PyManager shebangs do not document auto-install behaviour,2025-05-12 13:41:44,docs,0.9528006911277771,True
+133886,type-bug,sys.remote_exec() doesn't work with non-UTF-8 paths,2025-05-11 10:38:35,type-bug,0.9840781688690186,True
+133653,type-bug,argparse.HelpFormatter subclasses may be broken by 3.14 changes,2025-05-08 09:53:06,type-bug,0.9903230667114258,True
+132987,type-feature,Support __index__() for unsigned integer converters in PyArg_Parse and Argument Clinic,2025-04-26 08:56:48,docs,0.6272075772285461,False
+115627,type-bug,`PySSL_SetError` needs to be updated,2024-02-18 09:36:57,type-bug,0.7564231157302856,True
+133306,type-feature,add \z as a synonym for \Z in Python REs for standardization,2025-05-02 15:37:28,type-feature,0.616336464881897,True
+133583,type-feature,Add converters for standard fixed size unsigned integers in Argument Clinic,2025-05-07 14:42:17,type-feature,0.987679123878479,True
+122821,type-bug,Inconsistent locations for conditional branches in `while` statements,2024-08-08 08:58:17,type-bug,0.983279287815094,True
+133469,docs,Improve advanced install section of using/windows docs,2025-05-05 20:44:34,docs,0.6405737400054932,True
+125618,type-bug,[3.14] annotationlib - get_annotations returns an empty annotations dict if an `AttributeError` is raised when `__annotations__` is accessed,2024-10-16 20:34:06,type-bug,0.9079190492630005,True
+122559,type-bug,Pickle ignores custom getstate methods on TextIOWrapper in Python 3.12,2024-08-01 12:26:59,type-bug,0.9655812382698059,True
+125515,type-bug,Multiple unused code warnings in `Python/generated_cases.c.h`,2024-10-15 12:06:34,type-bug,0.9888511300086975,True
+133139,type-feature,Add curses.assume_default_colors(),2025-04-29 09:53:45,type-feature,0.9698387980461121,True
+133290,type-bug,ctypes pointer set_type doesn't cache when setting _type_,2025-05-02 11:11:06,type-bug,0.984371542930603,True
+133197,type-feature,Improve error message for strings with conflicting prefixes,2025-04-30 10:42:50,type-bug,0.5703882575035095,False
+132385,type-bug,Instance attr error suggestions can execute `__getattr__`,2025-04-11 09:19:14,type-bug,0.8313387632369995,True
+132930,type-feature,Implement PEP 773,2025-04-25 12:10:24,type-feature,0.9080292582511902,True
+133194,type-bug,"PEP 758 changes do not have `CHECK_VERSION` guard for usage with `ast.parse(..., feature_version=(3, 13))`",2025-04-30 10:08:01,type-bug,0.8175666928291321,True
+133167,type-bug,Compilation failure with --enable-optimizations and --without-doc-strings.,2025-04-29 19:26:50,type-bug,0.8574584722518921,True
+133211,type-bug,PEP750: test that `Template` and `Interpolation` types are final,2025-04-30 15:25:29,docs,0.48176780343055725,False
+133079,type-feature,Remove Py_C_RECURSION_LIMIT & PyThreadState.c_recursion_remaining,2025-04-28 11:24:21,type-bug,0.5983829498291016,False
+132915,type-feature,Detect buffer overflow in fcntl.fcntl() and fcntl.ioctl(),2025-04-25 09:50:29,type-bug,0.9873228073120117,False
+133196,type-bug,"PEP 750 changes do no guard for usage with older versions like `ast.parse(t'', feature_version=(3, 13))`",2025-04-30 10:16:32,type-bug,0.7522090077400208,True
+120220,type-feature,Tkinter: emit deprecation warning for trace_variable() etc,2024-06-07 11:38:22,type-bug,0.8571993708610535,False
+133213,type-bug,PEP 750: Improve `TemplateIter` tests,2025-04-30 16:02:04,type-feature,0.6290603876113892,False
+133054,type-bug,"Always skip `pyrepl` tests that contain `""can't use pyrepl""`",2025-04-27 20:01:23,type-bug,0.6640673279762268,True
+132776,type-bug,memoryview Cross-Interpreter Data Has Some Minor Issues,2025-04-21 16:17:46,type-bug,0.9935486912727356,True
+132781,type-bug,NotShareableError Should Inherit from TypeError,2025-04-21 16:40:13,type-bug,0.836460292339325,True
+132882,type-bug,[3.14 regression] Cannot copy Union containing objects that do not implement `__or__`,2025-04-24 16:07:20,type-bug,0.9909888505935669,True
+132769,type-bug,Static analysis reveals that `tok_mode->last_expr_buffer[i] != '\0' && i < input_length` is not safe,2025-04-21 11:12:30,type-bug,0.9978232383728027,True
+132777,type-bug,Tools/build/generate_global_strings.py Doesn't Handle Duplicates Correctly,2025-04-21 16:19:49,type-bug,0.9750298261642456,True
+132734,type-feature,Add constants for Bluetooth socket support,2025-04-19 16:47:10,type-feature,0.9273218512535095,True
+132639,type-feature,Add PyLong_AsNativeBytes and PyLong_FromNativeBytes to the stable ABI,2025-04-17 15:12:13,type-feature,0.984738290309906,True
+132174,type-bug,Incorrect function name in error message of `_interpreters.run_string`,2025-04-06 20:14:20,type-bug,0.9293859601020813,True
+132649,type-bug,PC/layout script forcibly disables --include-tcltk on ARM64,2025-04-17 18:09:22,type-bug,0.7935270071029663,True
+127117,type-bug,The Last Fields of PyInterpreterState and of _PyRuntimeState Should Not Change,2024-11-21 18:53:04,type-bug,0.43944862484931946,True
+132643,type-bug,Possible data race between specialize_attr_loadclassattr and ensure_nonmanaged_dict under free-threading,2025-04-17 16:26:51,type-bug,0.9941827654838562,True
+132491,type-feature,annotationlib: Rename value_to_string to type_repr,2025-04-14 04:16:34,type-feature,0.4520114064216614,True
+124476,type-bug,test_codecs fails with RuntimeError on NetBSD,2024-09-24 21:56:32,type-bug,0.9880720973014832,True
+132429,type-bug,Bluetooth socket support is disabled on NetBSD and DragonFly BSD,2025-04-12 09:39:10,type-bug,0.9677443504333496,True
+132013,type-bug,TSAN race in frozenset_hash,2025-04-02 13:24:02,type-bug,0.9913519620895386,True
+132213,type-bug,Data race between set_richcompare and frozenset_hash under free-threading,2025-04-07 10:53:13,type-bug,0.9897473454475403,True
+132316,type-bug,Test failures when hypothesis is available but cannot reach GitHub,2025-04-09 12:17:48,type-bug,0.99497389793396,True
+131434,type-bug,`datetime.strptime` no longer raises `ValueError: stray % in format '%Y %'`,2025-03-18 22:47:46,type-bug,0.9438997507095337,True
+132261,type-bug,[3.14] annotationlib - calling `get_annotations` on instances gets an unexpected error,2025-04-08 09:48:35,type-bug,0.9722880125045776,True
+101137,type-feature,Add .rst to mimetypes,2023-01-18 18:15:57,type-feature,0.8129457235336304,True
+99108,type-feature,Replace built-in hashlib with verified implementations from HACL*,2022-11-04 21:43:46,type-feature,0.46670788526535034,True
+131015,type-bug,Add tests for errors during byte formatting as for strings,2025-03-09 16:10:16,type-feature,0.6917900443077087,False
+132075,type-bug,Possible use of unitialized socked address,2025-04-04 13:17:57,type-bug,0.9905433654785156,True
+128593,type-bug,PEP 649 and `ForwardRef` caching,2025-01-07 18:58:56,type-bug,0.9674193859100342,True
+128570,type-bug,Race in stgdict PyCStructUnionType_update_stginfo under free-threading,2025-01-07 02:13:49,type-bug,0.9957152009010315,True
+130924,type-bug,Local annotation turns local variables in cells,2025-03-06 18:34:47,type-bug,0.4878612458705902,True
+128567,type-bug,Race in ctypes PyCFuncPtr_new under free-threading  ,2025-01-07 01:31:43,type-bug,0.9951625466346741,True
+128485,type-bug,Race in _ctypes_alloc_callback and libffi under free-threading,2025-01-04 15:33:25,type-bug,0.995083212852478,True
+109633,type-bug,Iterating over `enum.Flag` types ignores zero-valued in Python 3.11,2023-09-21 01:16:53,type-bug,0.48129069805145264,True
+129567,type-bug,Inconsistent name mangling in `TypedDict` in function and class forms,2025-02-02 07:25:27,docs,0.6648916602134705,False
+131269,type-feature,Avoid binding functions to temporaries in `random.py`,2025-03-15 00:45:09,type-bug,0.8464789390563965,False
+102988,type-bug,[CVE-2023-27043] Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple,2023-03-24 03:30:35,type-bug,0.9854926466941833,True
+125174,type-bug,"""Immortal"" objects aren't immortal and that breaks things.",2024-10-09 09:16:51,type-bug,0.8751869201660156,True
+103848,type-bug,[CVE-2024-11168] urlparse incorrectly retrieves IPv4 and regular name hosts from inside of brackets,2023-04-25 19:43:19,type-bug,0.9840830564498901,True
+131234,type-bug,`test_keywords` in `test_popen` can be improved,2025-03-14 11:09:36,docs,0.5080367922782898,False
+131219,type-bug,`FileTestCase` in `test_lzma` can be improved,2025-03-14 09:11:06,type-feature,0.6190696358680725,False
+131113,type-bug,"Possibly data race in dict popitem vs do_lookup, dictobject.c",2025-03-11 21:04:13,type-bug,0.9897496104240417,True
+110097,type-bug,test_concurrent_futures.test_process_pool: test_map_timeout failed,2023-09-29 11:35:25,type-bug,0.9872676134109497,True
+129666,docs,Document that public headers target C11 and C++11,2025-02-04 18:10:34,docs,0.9244575500488281,True
+130920,type-bug,TSAN complains on free-threaded list operations,2025-03-06 16:26:31,type-bug,0.9897475242614746,True
+128184,type-bug,Dataclass `__init__` annotation eagerly evaluated,2024-12-22 17:29:37,type-bug,0.9288459420204163,True
+130519,type-bug,`test_free_threading.test_dict` on TSAN/free-threading is flaky,2025-02-24 17:32:46,type-bug,0.9431129097938538,True
+129701,type-bug,Data race in `intern_common` when interning str objects in the free threading build,2025-02-05 20:42:11,type-bug,0.9838423728942871,True
+130202,type-bug,"`_PyObject_ResurrectEnd` may deallocate object in the ""resurrection"" case",2025-02-16 18:20:42,type-bug,0.9939505457878113,True
+107526,type-bug,Help text of builtin functions – missing signatures,2023-08-01 07:52:01,docs,0.9185254573822021,False
+130285,type-bug,"random.sample raises ""IndexError: pop from empty list"" when both ""population"" and ""counts"" are empty",2025-02-18 21:08:25,type-bug,0.9746077060699463,True
+124234,docs,Improve `mock.reset_mock` docs: clarify that `return_value` and `side_effects` are booleans,2024-09-19 08:04:44,type-feature,0.7654610872268677,False
+130250,type-bug,traceback.print_last behaving differently across python versions,2025-02-18 08:42:51,type-bug,0.9645701050758362,True
+107262,type-bug,Tkinter: test failure due to Tk 8.6.14 listbox bugfix,2023-07-25 19:12:46,type-bug,0.9945940375328064,True
+105704,type-bug,[CVE-2025-0938] urlparse does not flag hostname *containing* [ or ] as incorrect,2023-06-12 17:31:13,type-bug,0.9824420213699341,True
+92678,type-feature,MRO: Behavior change from 3.10 to 3.11: multiple inheritance issue with C-API (pybind11),2022-05-11 16:54:52,type-bug,0.9983701705932617,False
+125710,type-bug,Enum by-value lookup no longer compares hashable argument to unhashable values,2024-10-18 18:10:12,type-bug,0.9633092284202576,True
+102549,type-bug,[Enum] Exception being ignored in custom datatypes,2023-03-09 01:59:04,type-bug,0.9235244989395142,True
+95359,type-bug,Python Launcher ignoring config files,2022-07-28 06:27:16,type-bug,0.8629902005195618,True
+124746,type-bug,Python/flowgraph.c:528: all_exits_have_lineno: Assertion `0' failed,2024-09-29 06:47:27,type-bug,0.9961437582969666,True
+113604,type-bug,`pygettext` does not work with new f-strings (same quotes),2023-12-31 21:13:22,type-bug,0.9855539798736572,True
+129928,type-feature,Refactor sqlite3 error handler,2025-02-10 00:28:37,type-bug,0.9088296294212341,False
+129707,type-feature,New `compute-changes.py` should be checked with mypy,2025-02-05 23:45:02,type-feature,0.47657540440559387,True
+129668,type-bug,MemoryError freelist is not thread-safe in free threaded build,2025-02-04 21:11:44,type-bug,0.9008938670158386,True
+128923,type-bug,Reference counting bug with manually allocated heap types,2025-01-16 19:29:13,type-bug,0.9828072190284729,True
+123934,type-bug,`reset_mock` resets `MagicMock`'s magic methods in an unexpected way,2024-09-11 08:12:37,type-bug,0.8502740859985352,True
+128799,type-bug,Unexpected location of naked exception wrapped in except* block,2025-01-13 20:50:11,docs,0.6461800932884216,False
+128894,type-bug,"`raise SyntaxError('hello', 'abcdef')` crashes the new Python 3.13 REPL",2025-01-15 20:44:07,type-bug,0.993635356426239,True
+128889,type-bug,test_ctypes.test_generated_structs.GeneratedTest.test_generated_data 'ManyTypesU' fails on Python 3.14 built with gcc 15,2025-01-15 17:10:44,type-bug,0.9299579858779907,True
+128156,type-bug,Use of `ffi_type_complex_double` is unguarded,2024-12-21 15:58:10,type-bug,0.6452739238739014,True
+129158,type-bug,test_asyncio leaks references after commit 9d2e1ea3862e5950d48b45ac57995a206e33f38b,2025-01-21 22:59:19,type-bug,0.9939050078392029,True
+125355,type-feature,Rewrite parse_intermixed_args() in argparse,2024-10-12 10:42:09,type-bug,0.9311555624008179,False
+124547,type-bug,Crash when detaching dict from inline values and no memory is available,2024-09-25 20:41:42,type-bug,0.9891207218170166,True
+128694,type-bug,`./python.exe -m test test_types test_inspect` fails as `(env changed)`,2025-01-09 22:50:58,type-bug,0.9878893494606018,True
+117759,docs,Document the new incremental GC,2024-04-11 15:41:09,docs,0.983528733253479,True
+115720,type-feature,Show number of leaks in --huntrleaks,2024-02-20 14:46:16,type-feature,0.5510154962539673,True
+122907,type-bug,Compilation is broken with `HAVE_DYNAMIC_LOADING=0`,2024-08-11 18:16:27,type-bug,0.995582103729248,True
+127738,type-bug,``test_import`` leaks references,2024-12-08 12:37:54,type-bug,0.9937995076179504,True
+124405,type-bug,NameError in `openpty` after #118826,2024-09-24 02:36:04,type-bug,0.9915345907211304,True
+128617,type-bug,`test_typing.test_readonly_inheritance` does not work correctly,2025-01-08 09:34:19,type-bug,0.8659156560897827,True
+123935,type-bug,Incorrect slot check: typo in `__dictoffset__`,2024-09-11 08:52:50,type-bug,0.9581790566444397,True
+122298,type-bug,gc.DEBUG_STATS no longer print out anything,2024-07-26 02:55:41,type-bug,0.9834847450256348,True
+128013,type-bug,Data race in PyUnicode_AsUTF8AndSize under free-threading,2024-12-17 02:31:29,type-bug,0.9737280011177063,True
+128277,type-feature,Make `socket` module thread safe,2024-12-26 14:56:53,type-bug,0.7814018130302429,False
+126701,docs,itertools.tee lookahead/peek example doesn't work,2024-11-11 21:23:49,type-bug,0.834510087966919,False
+124130,type-bug,Regex \B doesn't match empty string,2024-09-16 14:31:56,type-bug,0.49222666025161743,True
+117692,type-bug,doctest fails to collect tests from a C function that has been wrapped,2024-04-09 18:43:10,type-bug,0.7025319933891296,True
+128071,type-bug,OpenSSL with FIPS enabled causes test_hashlib failures,2024-12-18 16:01:45,type-bug,0.9553893804550171,True
+127295,type-feature,ctypes: Switch field accessors to fixed-width integers,2024-11-26 14:38:26,type-feature,0.4243107736110687,True
+125631,type-bug,"""pickle.Unpickler.persistent_load"" and ""pickle.Pickler.persistent_id"" became read-only in python 3.13",2024-10-17 01:54:00,type-bug,0.9117836952209473,True
+128033,type-feature,Change PyMutex_LockFast to take mutex as argument,2024-12-17 15:47:51,type-bug,0.5800973176956177,False
+127001,type-bug,shutil.which() can return non-executable path starting with 3.12 on Windows,2024-11-19 06:52:38,type-bug,0.9800460934638977,True
+117376,type-feature,Implement deferred reference counting in free-threaded builds,2024-03-29 18:27:51,type-feature,0.9612601399421692,True
+126937,type-bug,Struct fields with size > 65535 bytes throw TypeError,2024-11-17 21:24:42,type-bug,0.9942900538444519,True
+127536,type-bug,Free threading locking issues in `listobject.c`,2024-12-02 19:46:00,type-bug,0.9408746957778931,True
+117195,type-bug,object.__sizeof__(1) have different output between 3.9.10 and 3.12.2,2024-03-24 13:20:50,type-bug,0.7110368609428406,True
+126688,type-bug,CPython should not assume that pthread_self returns the same value in fork parent and child,2024-11-11 15:33:00,type-bug,0.8655833601951599,True
+126997,type-bug,Pickletools Default Encoding,2024-11-19 02:26:42,type-bug,0.8389695286750793,True
+126074,type-bug,Embeddable distribution for 3.13 includes Tcl/Tk DLL files,2024-10-28 12:19:43,type-bug,0.7841848134994507,True
+101955,type-bug,"SystemError in re.match with a ""*+"" pattern",2023-02-16 15:57:17,type-bug,0.8837445974349976,True
+120388,type-feature,"Improve deprecation warning message, when a test case returns non `None` value",2024-06-12 07:50:14,type-bug,0.9387875199317932,False
+126390,type-feature,Preserving order of options and nonoption arguments in gnu_getopt(),2024-11-04 11:07:08,type-feature,0.9561936855316162,True
+126525,type-bug,`make regen-unicodedata` produces different file on macos and windows,2024-11-07 06:31:59,docs,0.8069831132888794,False
+126505,type-bug,SRE ignores the ASCII flag on character ranges with non-BMP upper bound,2024-11-06 14:28:25,type-bug,0.6191569566726685,True
+117378,type-bug,forkserver.set_forkserver_preload() silent preload import failures when sys.path is required,2024-03-29 18:55:23,type-bug,0.9951416850090027,True
+96398,type-bug,configure.ac: using $CC to check compiler names may result in erroneous judgements,2022-08-29 19:45:55,type-bug,0.9729365110397339,True
+125679,type-bug,Multiprocessing Lock and RLock - invalid representation string on MacOSX.,2024-10-18 06:24:46,type-bug,0.926042377948761,True
+126425,type-bug,Several problems with `_lsprof_Profiler_enable`,2024-11-05 07:10:12,type-bug,0.9499171376228333,True
+101865,type-feature,`co_lnotab` must be removed in 3.12 according to PEP 626,2023-02-13 07:33:31,docs,0.6183657646179199,False
+113977,type-bug,Unbounded reads by `zipfile` may cause a `MemoryError`.,2024-01-12 06:36:28,type-bug,0.9918161630630493,True
+125008,type-bug,Tokenize does not roundtrip {{ after \n,2024-10-05 17:48:05,type-bug,0.9709150195121765,True
+119127,type-feature,functools.partial placeholders,2024-05-17 19:07:08,type-feature,0.5643965005874634,True
+122291,type-bug,`intern_static` is not thread-safe with multiple interpreters,2024-07-25 18:29:20,type-bug,0.6531276106834412,True
+125243,type-bug,ZoneInfo comparison fails on free-threaded build,2024-10-10 09:44:51,type-bug,0.9687055945396423,True
+121938,type-bug,test_ctypes: test_generated_data() fails on x86 Debian Installed with X 3.x,2024-07-17 21:25:07,type-bug,0.9903071522712708,True
+125614,type-bug,[3.14] annotationlib - `get_annotations` with `Format.FORWARDREF` returns `_Stringifier` instances instead of ForwardRef for `module.type` annotations where the module is not loaded,2024-10-16 20:24:36,type-bug,0.9876742362976074,True
+125767,type-feature,Support pickling of super object,2024-10-21 06:04:07,type-bug,0.9600921273231506,False
+107902,type-bug,test_tarfile fails on file modes,2023-08-12 22:18:35,type-bug,0.9946437478065491,True
+125716,type-bug,test_concurrent_futures.test_interpreter_pool failing,2024-10-18 23:27:28,type-bug,0.9924606680870056,True
+119311,type-bug,Unexpected name mangling behavior with generics,2024-05-21 14:43:26,type-bug,0.9886593222618103,True
+124531,type-bug,"`datetime.strftime` strings can be terminated by ""\x00"" literals",2024-09-25 18:38:02,type-bug,0.9263727068901062,True
+125667,type-bug,qidarg_converter_data Values Not Properly Initialized,2024-10-17 23:14:06,type-bug,0.9953098893165588,True
+125517,type-bug,Unused code warning in `_testembed.c`,2024-10-15 12:25:11,type-bug,0.9870002269744873,True
+125470,type-bug,New warning: unused variable `left_o`[-Wunused-variable] in `Python/generated_cases.c.h:186`,2024-10-14 16:37:43,type-bug,0.9742735028266907,True
+125254,type-bug,Argparse logs incorrect ambiguous option,2024-10-10 12:31:43,type-bug,0.9374364614486694,True
+123465,type-bug,C API: `PyType_FromSpec()`: `__vectorcalloffset__` (and other special offset members) does not support `Py_RELATIVE_OFFSET`,2024-08-29 07:46:22,type-bug,0.9838210344314575,True
+102511,type-feature,Add C implementation of os.path.splitroot(),2023-03-07 20:19:37,type-feature,0.9685681462287903,True
+123797,type-bug,Availability of `ptsname_r` is not checked at runtime on macOS,2024-09-06 18:55:01,type-bug,0.7327643036842346,True
+123884,type-bug,Incorrect optimization in itertools.tee(),2024-09-09 21:30:56,type-bug,0.9857102632522583,True
+125025,docs,`_thread` module docs: remove/update certain bullet points in the *caveats* list,2024-10-06 14:24:39,docs,0.9772611856460571,True
+124956,type-bug,`_csv.c`: many temp macros do not use `#undef`,2024-10-04 07:04:10,docs,0.4706014096736908,False
+111963,type-bug,sys.monitoring: local events still sent after free_tool_id,2023-11-10 16:06:32,type-bug,0.8231509327888489,True
+116810,type-bug,getting ssl.SSLSocket.session brings to memory leak,2024-03-14 13:39:53,type-bug,0.9762753248214722,True
+124345,type-bug,argparse: abbreviated single-dash long options do not work with =,2024-09-23 15:02:16,type-bug,0.9551858305931091,True
+124412,type-feature,How to convert annotations to `Format.SOURCE` in `__annotate__`?,2024-09-24 06:28:58,type-feature,0.549407958984375,True
+116850,type-bug,argparse: parse_args with a subparser + namespace tries to setdefault on a mappingproxy object,2024-03-15 05:26:11,type-bug,0.9327730536460876,True
+104860,type-bug,allow_abbrev=False does not work for single-dash long options,2023-05-24 11:47:21,type-bug,0.5997032523155212,True
+119241,docs,C API Extension Support for Freethreading HOWTO,2024-05-20 17:56:26,type-feature,0.7505999803543091,False
+100980,type-bug,ctypes Stucture._fields_ cannot be set when Structure has been subclassed,2023-01-12 11:20:24,type-bug,0.9521840810775757,True
+124206,type-bug,`get_type_hints(K format=FORWARDREF)` raises when `K` is dynamically created class,2024-09-18 12:33:52,type-bug,0.961656391620636,True
+114149,type-bug,Using NamedTuple with custom Enum,2024-01-16 20:01:13,type-bug,0.9500781893730164,True
+116040,type-bug,Enum creation from values fails for certain values.,2024-02-28 09:33:59,type-bug,0.9188786745071411,True
+111997,type-feature,C-API for signalling monitoring events,2023-11-12 08:21:54,type-feature,0.976448655128479,True
+123919,type-bug,`_freeze_module.c` has several unhandled nulls,2024-09-10 19:48:05,type-bug,0.893584132194519,True
+122311,type-bug,Add more tests for pickle and fix error messages,2024-07-26 14:18:57,type-bug,0.8932172656059265,True
+116263,type-bug,RotatingFileHandler can create empty backups,2024-03-03 11:04:39,type-bug,0.6933324933052063,True
+121313,type-feature,Limit the reading size from pipes to their default buffer size on Unix systems,2024-07-03 09:10:14,type-bug,0.979460597038269,False
+123570,docs,Improve `weakref_slot` docs in `dataclasses.rst`,2024-09-01 10:57:06,type-feature,0.5468572974205017,False
+119121,type-bug,`asyncio.staggered` is missing `typing` import,2024-05-17 13:41:45,type-bug,0.8564886450767517,True
+123440,type-feature,Improve error message for `except a as b.c:` case,2024-08-28 19:11:26,type-bug,0.44508761167526245,False
+123562,type-feature,Improve `SyntaxError` message for `case ... as a.b`,2024-09-01 09:07:42,type-bug,0.7657085657119751,False
+93691,type-bug,Bytecode positions seem way too broad,2022-06-10 18:12:47,type-bug,0.8705499172210693,True
+123254,docs,Improve `tuple` C-API docs with better error info,2024-08-23 07:55:23,type-feature,0.6091269254684448,False
+123142,type-bug,Source locations too broad for list comprehension iterable expression,2024-08-19 14:22:58,type-bug,0.9843107461929321,True
+123340,type-feature,dis: IS_OP should provide the name of the op,2024-08-26 15:29:15,type-bug,0.5994881391525269,False
+122272,type-bug,"Inconsistent `datetime.*.strftime()` year padding behavior across `%y`, `%Y`, `%F` and `%C`",2024-07-25 10:38:28,type-bug,0.988422691822052,True
+120097,type-bug,FrameLocalsProxy is not a mapping,2024-06-05 08:34:17,type-bug,0.6466059684753418,True
+123048,type-bug,sys.monitoring branch for match case mapping to `None`,2024-08-15 18:52:14,type-bug,0.9013303518295288,True
+123185,type-bug,``test_dataclasses`` fails with a segfault in hunt refleaks mode,2024-08-20 20:35:22,type-bug,0.943092405796051,True
+122909,type-bug,urllib.request: ftp_open error handling code passes the wrong type of object to URLError,2024-08-11 18:38:25,type-bug,0.9717690348625183,True
+122701,docs,Is this doc wording about raw bytes literal correct?,2024-08-05 18:42:53,docs,0.9833682775497437,True
+122869,type-bug,JIT does not build on the main branch,2024-08-09 21:30:13,type-bug,0.9946518540382385,True
+105201,type-feature,PyIter_Next has ambiguous return value ,2023-06-01 18:10:18,type-bug,0.6509780883789062,False
+122759,type-bug,Error handling of `RERAISE` is strange,2024-08-06 21:48:58,type-bug,0.7488989233970642,True
+94440,type-bug,ProcessPoolExecutor shutdown hangs after future cancel was requested,2022-06-30 13:42:21,type-bug,0.9975519180297852,True
+122573,type-bug,Incorrect minimum version of Python for Windows build bootstrapping,2024-08-01 17:54:23,type-bug,0.9870544075965881,True
+122623,docs,Improve `c-api/bytearray.rst` by adding exception information,2024-08-02 15:49:08,type-feature,0.8323097825050354,False
+122445,type-feature,__static_attributes__ doesn't include method calls,2024-07-30 09:33:29,docs,0.6066144108772278,False
+120906,type-bug,`FrameLocalsProxy` is stricter than `dict` about what constitutes a match,2024-06-23 14:17:10,docs,0.8062249422073364,False
+122361,type-bug,`_PyUnicodeWriter*` is passed where `PyUnicodeWriter*` is expected,2024-07-27 17:33:40,type-bug,0.5147101879119873,True
+121012,type-bug,Incorrect optimization in JIT build,2024-06-25 19:24:45,type-bug,0.9732274413108826,True
+98543,type-bug,`asyncio.TaskGroup` keeps references to errors after raising ExceptionGroup,2022-10-22 09:59:51,type-bug,0.9322679042816162,True
+122229,type-bug,Missing decref in error handling of `func_get_annotation_dict` ,2024-07-24 12:07:37,type-bug,0.9837202429771423,True
+121834,docs,Improve `complex` C-API error descriptions,2024-07-16 07:01:52,docs,0.7225925326347351,True
+121925,type-bug,"`console`, `empty_tuple`, `kwargs`, `console_result` might be uninitialized in `main.c`",2024-07-17 15:45:33,type-bug,0.949397087097168,True
+121660,type-bug,`ga_getitem` can fail if `Py_GenericAlias` returns `NULL`,2024-07-13 08:19:24,type-bug,0.9652390480041504,True
+105879,type-feature,Allow eval and exec to take keyword arguments,2023-06-17 02:43:15,type-feature,0.6397281885147095,True
+121791,type-bug,`MethodDescriptor2_new` does not check for `NULL` in `_testcapi`,2024-07-15 14:00:15,type-bug,0.9368069767951965,True
+121332,type-bug,ast constructors should look at `_attributes` for allowed attributes,2024-07-03 14:10:06,type-feature,0.8620923757553101,False
+121615,docs,Improve `module.rst` C-API docs,2024-07-11 07:47:08,docs,0.6648746132850647,True
+121567,docs,Improve `slice` C-API docs by mentioning exceptions,2024-07-10 08:22:44,type-feature,0.6091739535331726,False
+121596,type-bug,Sharing Interpreter Channels is Broken,2024-07-10 20:54:33,type-bug,0.9943526387214661,True
+105774,docs,normalize() method of Decimal class does not always preserve value,2023-06-14 07:42:57,type-bug,0.9769468307495117,False
+121571,type-bug,"Do not use `EnvironmentError` in tests, use `OSError` instead",2024-07-10 08:46:33,type-bug,0.9440387487411499,True
+121533,docs,"`PyCell_[G,S]et` does not document that they set an exception",2024-07-09 12:48:10,docs,0.5576843023300171,True
+102738,type-feature,remove register instruction related code from the cases generator script,2023-03-15 18:44:21,type-bug,0.8413671851158142,False
+121271,type-bug,test_pyrepl doesn't ignore PYTHONSTARTUP,2024-07-02 15:13:23,type-bug,0.9850901365280151,True
+121141,type-feature,Support copy.replace() on AST nodes,2024-06-28 22:01:03,type-feature,0.6538389921188354,True
+109858,type-bug,"Python ""zipfile"" can't detect ""quoted-overlap"" zipbomb that can be used as a DoS attack",2023-09-25 16:54:41,type-bug,0.9862744808197021,True
+120683,type-bug,Python 3.13.0b2: rounding can cause incorrect log timestamps,2024-06-18 12:07:20,type-bug,0.9897708296775818,True
+119614,type-bug,Python IDLE stops outputting a string on encountering a null character both for STDOUT and STDERR,2024-05-27 16:10:29,type-bug,0.9944620728492737,True
+101830,type-bug,Accessing a tkinter object's string representation converts the object to a string on Windows,2023-02-11 19:57:21,type-bug,0.7995784878730774,True
+110300,type-bug,"test__xxinterpchannels leaks [21, 21, 21] references",2023-10-03 16:41:41,type-bug,0.9856107234954834,True
+98442,type-bug,Source location of return instruction in a with block is incorrect,2022-10-19 12:15:07,type-bug,0.6072684526443481,True
+117066,type-bug,"Repeated optimizations in tier 2, due to the optimizer ""failing"" when it cannot optimize perfectly.",2024-03-20 13:24:37,type-bug,0.9931104183197021,True
+113728,type-bug,Differing behavior for `sys.setrace` between 3.12 and 3.13,2024-01-05 09:43:59,type-bug,0.7930495142936707,True
+119933,type-bug,Type parameters: Incorrect text in SyntaxError for disallowed expression,2024-06-02 05:11:16,type-bug,0.8926900625228882,True
+120586,type-bug,Several unused functions in `posixmodule.c` under WASI build,2024-06-16 12:46:54,type-bug,0.964643657207489,True
+120584,type-bug,`test_critical_sections.c`: unused function `thread_critical_sections`,2024-06-16 12:34:14,type-bug,0.9488134980201721,True
+118596,docs,Add thread-safety clarifications to the SSLContext documentation,2024-05-05 15:37:25,docs,0.7424132823944092,True
+120590,type-bug,``test_pydoc.test_pydoc`` fails with a ``-R 3:3`` option,2024-06-16 13:17:10,type-bug,0.9438632130622864,True
+117389,type-bug,`test_compileall.EncodingTest` is broken,2024-03-30 12:38:42,type-bug,0.9901916980743408,True
+116349,type-feature,Consider deprecating `platform.java_ver` because it is only helpful for Jython,2024-03-05 09:36:47,docs,0.46433165669441223,False
+118643,type-bug,Error parsing email headers: AttributeError: 'ValueTerminal' object has no attribute 'fold',2024-05-06 12:21:17,type-bug,0.9963849186897278,True
+120056,type-feature,Add `IP_RECVTTL` and `IP_RECVERR` constants to `socket` module,2024-06-04 16:48:25,type-feature,0.9028533697128296,True
+118805,type-feature,"Remove `type`, `choices`, and `metavar` parameters of `argparse.BooleanOptionalAction`",2024-05-08 22:03:12,type-bug,0.5258829593658447,False
+120453,type-bug,test_pydoc and test_module failing – __annotations__ vs __annotate__?,2024-06-13 14:03:55,type-bug,0.7118813395500183,True
+120544,type-bug,Add `else: fail()` to test cases where exception is always expected,2024-06-15 10:07:01,type-feature,0.8334373831748962,False
+120579,type-bug,`test_free_threading/test_dict.py` does not guard `_testcapi` import,2024-06-16 07:15:23,type-bug,0.982248067855835,True
+100746,type-bug,Dict comprehensions are not tested at all in `test_named_expressions.py`,2023-01-04 09:56:42,type-bug,0.5036805272102356,True
+120343,type-bug,Multiple lines f-string with non-ASCII breaks tokenize.generate_tokens in 3.12.4,2024-06-11 09:14:53,type-bug,0.5774680376052856,True
+119679,type-bug,Windows installer missing free-threading library,2024-05-28 18:13:14,type-bug,0.9804770350456238,True
+118090,type-feature,Improve `class A[]: ...` syntax error message,2024-04-19 08:53:59,type-bug,0.9408704042434692,False
+120346,type-bug,PYTHON_BASIC_REPL is ignored by interactive inspect,2024-06-11 09:31:10,type-bug,0.809988796710968,True
+119659,type-feature,Refactor: move `no_rerun` from `test_import` and `datetimetester` to `test.support`,2024-05-28 13:36:06,docs,0.4329073131084442,False
+120242,type-bug,`test_datetime` does not respect custom `setUpClass` and `tearDownClass`,2024-06-07 18:43:23,type-bug,0.9811091423034668,True
+119011,type-bug,`functools.update_wrapper` does not work with `type`,2024-05-13 19:09:14,type-bug,0.8690125942230225,True
+119070,docs,Version numbers not supported for shebang line virtual command /usr/bin/env python on windows,2024-05-15 16:06:45,docs,0.913898766040802,True
+119821,type-bug,Name lookup in annotation scopes in classes does not work with non-dict globals,2024-05-31 05:47:36,type-bug,0.7429434657096863,True
+98762,type-bug,Source location of match sub-expressions are incorrect,2022-10-27 10:10:29,type-bug,0.6311256289482117,True
+114616,docs,3.13 dis: the show_caches argument is deprecated but the documentation is incomplete,2024-01-26 17:40:19,docs,0.7327185273170471,True
+119585,type-bug,Crash in freethreading when acquiring/releasing the GIL in a finalizer,2024-05-26 20:42:09,type-bug,0.9845827221870422,True
+118827,type-feature,Remove deprecated `Quoter` from `urllib.parse`,2024-05-09 09:30:12,docs,0.9022688269615173,False
+114788,type-bug,JIT workflow is executed on unrelated changes in my local fork,2024-01-31 08:30:43,type-bug,0.9964905977249146,True
+119775,type-feature,Remove deprecated feature to create immutable types with mutable bases,2024-05-30 09:20:32,type-bug,0.6118739247322083,False
+93554,type-bug,"Conditional backward edges should help ""warm up"" code",2022-06-06 22:49:32,type-bug,0.9889939427375793,True
+113171,type-bug,ipaddress considers some not globally reachable addresses global and vice versa,2023-12-15 13:58:56,type-bug,0.6264857053756714,True
+119118,type-bug,`tokenize.generate_tokens()` performance regression in 3.12,2024-05-17 11:49:37,type-bug,0.9872404932975769,True
+119395,type-bug,PEP 695: Name mangling leaks to surrounding scope,2024-05-22 12:41:35,type-bug,0.9728542566299438,True
+116860,type-bug,`test_parserhack` in `test_future` is outdated,2024-03-15 11:45:18,docs,0.8433042168617249,False
+99180,type-feature,Elide uninformative traceback indicators in `return` and simple assignment statements,2022-11-07 03:32:57,type-feature,0.7357656359672546,True
+118824,type-feature,Remove deprecated `master_open` and `slave_open` from `pty`,2024-05-09 08:49:39,docs,0.8966651558876038,False
+118692,type-feature,Avoid creating a StopIteration instance for monitoring,2024-05-07 09:48:58,type-feature,0.7188764214515686,True
+119431,type-bug,``test_monitoring`` leaks references,2024-05-22 19:15:59,type-bug,0.9907251000404358,True
+117266,type-bug,SystemError: <method-wrapper '__init__' of ast.AST-child object at ...> returned NULL without setting an exception,2024-03-26 17:13:17,type-bug,0.988865077495575,True
+112066,type-feature,Provide a variant of `PyDict_SetDefault` that returns a new reference (instead of a borrowed reference),2023-11-14 18:09:07,type-feature,0.9707663059234619,True
+114315,type-bug,TypeError for threading.Lock | None,2024-01-19 13:58:24,type-bug,0.9765735864639282,True
+118998,type-bug,Handle errors correctly in `tmtotuple` in `timemodule`,2024-05-13 13:37:54,type-bug,0.8752106428146362,True
+118899,type-bug,`NotImplemented` is never tested with attribute assignment,2024-05-10 13:21:10,docs,0.5338630676269531,False
+118846,type-bug,Freethreading build fails -m test --pgo: test_ordered_dict and test_struct failed,2024-05-09 14:59:55,type-bug,0.9690369367599487,True
+118849,type-bug,code will never be executed warning in `dictobject.c`,2024-05-09 15:30:04,type-bug,0.9791350364685059,True
+115432,type-feature,Add variant of `Py_BEGIN_CRITICAL_SECTION` that accepts a `NULL` argument,2024-02-13 22:23:42,type-feature,0.9776487946510315,True
+118802,type-bug,``test_os`` fails on Windows,2024-05-08 21:33:03,type-bug,0.9672430157661438,True
+118851,type-feature,Default expr_context parameters in ast to Load(),2024-05-09 15:42:53,type-bug,0.9815964698791504,False
+117663,type-bug,[Enum] _simple_enum does not handle complex aliases,2024-04-09 02:10:57,type-bug,0.9509870409965515,True
+112529,type-feature,Make the garbage collector thread-safe in `--disable-gil` builds,2023-11-29 16:51:36,type-feature,0.5455591678619385,True
+118613,type-bug,Missing error handling in `_PyEval_GetFrameLocals` in `ceval.c`,2024-05-05 21:27:03,type-bug,0.9813575148582458,True
+118534,type-bug,drop_gil in ceval_gil.c checks locked using _Py_atomic_load_ptr_relaxed instead of _Py_atomic_load_int_relaxed,2024-05-03 03:39:45,type-bug,0.9691649675369263,True
+118569,type-feature,How to dynamically create PEP695 classes? Let's add a test for it,2024-05-04 11:14:22,type-feature,0.6400110721588135,True
+118476,docs,Incorrect and overly-complicated islice example implementation in docs,2024-05-01 14:31:33,docs,0.5275976061820984,True
+118323,docs,Document `&&` eager parsing in `python.gram`,2024-04-26 14:13:45,docs,0.9872816801071167,True
+118374,type-bug,``test_ast`` raises a ``DeprecationWarning``,2024-04-29 05:14:48,type-bug,0.9894179701805115,True
+109118,type-bug,Annotation scopes containing nested scopes,2023-09-07 22:35:51,type-bug,0.971360445022583,True
+117995,type-bug,sqlite3 seems to consider `?1` a named placeholder,2024-04-17 15:45:36,type-bug,0.951499342918396,True
+117786,type-bug,venv with Windows Store base does not have correct sys.path,2024-04-11 22:08:18,type-bug,0.9416688680648804,True
+118121,type-bug,`test_doctest.test_look_in_unwrapped` does not test anything,2024-04-20 08:03:43,type-bug,0.9473130106925964,True
+118082,type-feature,Improve `from x import` error message,2024-04-19 06:58:35,type-bug,0.682645320892334,False
+115961,type-feature,Add name and mode attributes to compressed file-like objects,2024-02-26 16:26:44,type-feature,0.6255208253860474,True
+93896,type-bug,IsolatedAsyncioTestCase and asyncio.run no-longer call asyncio.set_event_loop,2022-06-16 10:13:41,type-bug,0.9797918200492859,True
+117901,type-bug,_PyCompile_CodeGen compiles nested function all the way to code object,2024-04-15 15:37:09,type-bug,0.8643141388893127,True
+118168,type-bug,Incorrect argument substitution on Unpack[tuple[...]],2024-04-23 03:32:41,type-bug,0.9414495825767517,True
+106922,type-feature,"Support multi-line error locations in traceback and other related improvements (PEP-657, 3.11)",2023-07-20 18:07:09,type-feature,0.6946519017219543,True
+117750,type-bug,_PyObject_StoreInstanceAttribute assertion fails in setattr after __dict__.clear(),2024-04-11 11:48:49,type-bug,0.9953802227973938,True
+117797,type-bug,Improve `test_descr.test_not_implemented`,2024-04-12 06:20:16,type-bug,0.919289231300354,True
+94673,type-feature,[subinterpreters] Static types incorrectly share some objects between interpreters,2022-07-07 22:45:31,type-bug,0.846563994884491,False
+104719,type-bug,IDLE is unable to open any `.py` files,2023-05-21 11:40:41,type-bug,0.9870325326919556,True
+113308,type-feature,`uuid` has a bunch of deprecated functions: let's decide what to do with them,2023-12-20 08:36:52,docs,0.790644645690918,False
+115049,type-bug,py command fails with RC_INTERNAL_ERROR (109) return code when run with an App Pool identity in Windows,2024-02-06 00:08:39,type-bug,0.9908624291419983,True
+110481,type-feature,Implement biased reference counting in `--disable-gil` builds,2023-10-06 16:14:46,type-feature,0.6206554174423218,True
+117233,type-feature,Allow CPython to build against cryptography libraries lacking BLAKE2 support,2024-03-25 21:13:47,type-feature,0.9822725057601929,True
+117474,type-feature,Skip `test_gdb.test_backtrace.test_threads` in free-threaded build,2024-04-02 18:03:10,type-bug,0.8473403453826904,False
+104600,type-feature,function.__type_params__ and type.__type_params__ should be writable,2023-05-18 03:56:23,type-feature,0.5990822911262512,True
+117547,type-bug,mimalloc compile error on OpenBSD,2024-04-04 15:01:58,type-bug,0.995079517364502,True
+117521,docs,Improve typing.TypeGuard docstring,2024-04-03 19:49:25,docs,0.9737539291381836,True
+117267,type-bug,scandir direntry.stat() always returns st_ctime of 0 on Windows,2024-03-26 18:39:34,docs,0.7064003944396973,False
+117074,docs,importlib.resources.abc.Traversable.joinpath docs incomplete,2024-03-20 14:39:36,docs,0.9787042140960693,True
+117215,type-feature,collection.ChainMap.fromkeys argument 'value' has incorrect argument kind,2024-03-25 13:42:24,docs,0.9561303853988647,False
+117166,type-bug,FAIL: test_makefile_test_folders (test.test_tools.test_makefile.TestMakefile.test_makefile_test_folders),2024-03-22 19:57:11,type-bug,0.9861859679222107,True
+117411,type-feature,PyFutureFeatures should not be public,2024-03-31 22:44:43,type-bug,0.5274213552474976,False
+117347,type-bug,`test_clinic` fails with the `--forever` argument,2024-03-28 20:43:38,type-bug,0.983104944229126,True
+117300,type-feature,Use stop-the-world to make `sys._current_frames()` and `sys._current_exceptions()` thread-safe in free-threaded build,2024-03-27 20:37:41,type-bug,0.45392218232154846,False
+116664,type-feature,Make `_warnings.c` thread-safe in free-threaded build,2024-03-12 16:43:25,type-bug,0.7081305980682373,False
+117310,type-bug,`_ssl._SSLContext` construction crashes when a bad build results in an empty `PY_SSL_DEFAULT_CIPHER_STRING` #define,2024-03-28 03:59:15,type-bug,0.9846866726875305,True
+116522,type-feature,Use stop-the-world to make fork and interpreter shutdown thread-safe,2024-03-08 21:38:10,type-bug,0.8237714171409607,False
+117108,type-bug,Major slowdown on large listcomp,2024-03-21 01:37:03,type-bug,0.9652394652366638,True
+116333,type-feature,Relax error string text expectations in SSL-related tests,2024-03-04 21:55:19,docs,0.4049583673477173,False
+107901,type-bug,Traceback says line -1 when KeyboardInterrupt during minimal for-if-loop  ,2023-08-12 22:13:10,type-bug,0.9899368286132812,True
+105716,type-bug,_xxsubinterpreters.run_string() doesn't allow subthreads to be running still,2023-06-12 23:46:29,type-bug,0.9820572733879089,True
+116941,type-bug,`./Include/cpython/pyatomic_std.h` will not compile,2024-03-18 02:41:05,type-bug,0.9556224942207336,True
+110119,type-bug,`--disable-gil` test failures due to ABI flag,2023-09-29 18:49:12,type-bug,0.9170334935188293,True
+116881,docs,NULL in lexical analysis of f-string,2024-03-15 21:43:44,type-bug,0.5433983206748962,False
+116780,type-bug,Test `test_inspect` fails with `-OO`,2024-03-14 08:27:22,type-bug,0.978550136089325,True
+116858,type-bug,Mark some tests `test_cmd_line` as `cpython_only`,2024-03-15 11:30:57,docs,0.8768372535705566,False
+106233,type-bug,Improve `InvalidTZPathWarning` warning with a stacklevel,2023-06-29 11:25:10,type-bug,0.9589916467666626,True
+112795,type-bug,zlib extractall can not extract zip because of '/' in namelist,2023-12-06 10:56:09,type-bug,0.9856613874435425,True
+116714,type-bug,Handle error correctly in `PyFloat_GetInfo`,2024-03-13 08:19:24,type-bug,0.9844316244125366,True
+116785,type-bug,Direct invocation of `test_inspect/test_inspect.py` fails,2024-03-14 08:44:28,type-bug,0.9862797856330872,True
+116682,type-bug,test_concurrent_futures/test_shutdown.py: test_cancel_futures_wait_false flaky,2024-03-12 21:22:38,type-bug,0.9728701114654541,True
+116447,type-bug,Possible undefined behavior in `arraymodule` and `getargs`,2024-03-07 07:45:29,type-bug,0.9489753842353821,True
+116590,type-bug,"Warning ""unused function 'current_thread_holds_gil'"" in `ceval_gil.c`",2024-03-11 10:41:01,type-bug,0.9474471211433411,True
+116541,type-bug,Handle errors correctly in `_pystatvfs_fromstructstatvfs` in `posixmodule`,2024-03-09 12:22:21,type-bug,0.9748429656028748,True
+116401,type-bug,shutil.rmtree() gets stuck on opening named pipe,2024-03-06 05:02:15,type-bug,0.9944384694099426,True
+115264,type-bug,`test_functools` fails when run with `-OO`,2024-02-10 23:11:49,type-bug,0.9785788655281067,True
+116600,type-bug,Pydoc fails for test.test_enum,2024-03-11 14:01:20,type-bug,0.5898397564888,True
+116545,type-bug,Multiple things wrong with `mkpwent` in `pwdmodule`,2024-03-09 14:32:25,type-bug,0.9468581676483154,True
+116515,type-feature,Ensure current thread state is cleared before deleting it in _PyThreadState_DeleteCurrent,2024-03-08 20:11:00,type-bug,0.45829686522483826,False
+116491,type-bug,Improve `test_win32_ver` in `test_platform`,2024-03-08 08:41:36,type-bug,0.6322864294052124,True
+116520,type-bug,Handle errors correctly in `os_get_terminal_size_impl` in `posixmodule.c`,2024-03-08 21:20:56,type-bug,0.9793413281440735,True
+116396,type-bug,Stop the world doesn't set paused threads states to `_Py_THREAD_SUSPENDED`,2024-03-06 00:31:51,type-bug,0.8379912972450256,True
+116386,type-bug,"Warning: ""'fprintf' : format string '%ld' requires an argument of type 'long', but variadic argument 1 has type 'int64_t'""",2024-03-05 22:00:23,type-bug,0.9896232485771179,True
+116493,type-bug,Do not try to import `_winreg` in `platform` module,2024-03-08 09:13:52,type-bug,0.9869516491889954,True
+108724,type-feature,Add lightweight locking C API,2023-08-31 15:50:37,type-feature,0.9473840594291687,True
+116448,type-bug,Handle errors correctly in `os_waitid_impl` in `posixmodule`,2024-03-07 07:55:14,type-bug,0.9515412449836731,True
+115685,type-feature,Type/value propagation for `TO_BOOL`,2024-02-19 19:32:41,type-feature,0.7193707823753357,True
+116325,type-bug,Unexpected IndexError in typing.List[''],2024-03-04 20:09:09,type-bug,0.9103303551673889,True
+115498,type-bug,`_xxinterpchannelsmodule.c` incorrect error handling in `SET_COUNT` macro,2024-02-15 06:09:25,type-bug,0.8395971655845642,True
+115252,type-bug,`test_enum` fails when run with `-OO`,2024-02-10 16:44:03,type-bug,0.8762222528457642,True
+115320,type-bug,`get_hash_info` might potentially swallow errors in `sysmodule.c`,2024-02-12 08:01:42,type-bug,0.8585421442985535,True
+115554,type-bug,Python Install Fails Due To Newer Launcher,2024-02-16 08:38:05,type-bug,0.9752635955810547,True
+116326,type-bug,`sys_getwindowsversion_impl` might potentially swallow errors in `sysmodule.c`,2024-03-04 20:21:15,type-bug,0.9710952639579773,True
+116404,type-bug,Handle errors correctly in `wait_helper` in `posixmodule.c`,2024-03-06 07:36:10,type-bug,0.9839406609535217,True
+116102,type-bug,New warning: ``‘fmt’ may be used uninitialized in this function [-Wmaybe-uninitialized]``,2024-02-29 07:17:23,type-bug,0.989783763885498,True
+112281,type-bug,Unioned types should be hashable: not documented?,2023-11-20 10:07:51,docs,0.7791354060173035,False
+115539,type-bug,enum.Flag with a flag set to None raises an exception,2024-02-15 21:08:12,type-bug,0.9833654165267944,True
+116171,type-bug,Argument Clinic: overriding the return converter of `__init__` functions generates incorrect code,2024-03-01 01:38:01,type-bug,0.98383629322052,True
+116034,type-bug,Wrong error location in traceback inside an assert,2024-02-28 08:34:58,type-bug,0.9890920519828796,True
+115491,type-feature,"Keep `ob_tid`, `ob_ref_local`, and `ob_ref_shared` fields valid across allocations in free-threaded build",2024-02-14 21:32:30,type-feature,0.841372013092041,True
+115582,type-bug,Python 3.13a4 ships with wrong pyconfig.h?,2024-02-17 06:32:05,type-bug,0.9933263063430786,True
+115891,type-bug,test_capi failure when GIL disabled,2024-02-24 18:46:37,type-bug,0.9887744188308716,True
+111698,type-bug,[C API] Py_mod_multiple_interpreters Added to Limited C API Without Versioning,2023-11-03 16:04:35,type-bug,0.9625691175460815,True
+115197,type-bug,"urllib.request resolves the host before checking it against the system's proxy bypass list [Security: LOW, minor info leak]",2024-02-09 02:46:51,type-bug,0.8766334652900696,True
+116012,type-bug,GetLastError() not preserved across GIL operations on Windows,2024-02-27 23:12:03,type-bug,0.9171265363693237,True
+115285,type-bug,`test_dataclass` fails with `-OO` mode,2024-02-11 09:24:38,type-bug,0.8867650032043457,True
+112720,type-feature,Refactor dis module to separate instructions creation from formatting,2023-12-04 17:59:20,type-bug,0.4997085630893707,False
+115827,type-bug,"Warning ""Objects/longobject.c:1186:42: warning: comparison between signed and unsigned integer expressions [-Wsign-compare]""",2024-02-22 17:18:56,type-bug,0.9865546226501465,True
+115712,type-bug,CSV dialect with delimiter=' ' and skipinitialspace=True,2024-02-20 12:45:48,docs,0.8185587525367737,False
+115714,type-bug,"On WASI, time.process_time is not in seconds",2024-02-20 13:32:06,type-bug,0.9380809664726257,True
+115391,type-bug,"New warning: ""comparison of integer expressions of different signedness: ‘Py_ssize_t’ {aka ‘long int’} and ‘long unsigned int’ [-Wsign-compare]""",2024-02-13 07:08:35,type-bug,0.9840084910392761,True
+113796,type-feature,Additional validation of CSV Dialect parameters,2024-01-07 18:59:41,type-feature,0.5875367522239685,True
+115503,type-bug,`run_presite`'s error handling is wrong,2024-02-15 08:03:15,type-bug,0.9735368490219116,True
+105821,type-bug,`test___all__.AllTest.test_all` is failing on every PR,2023-06-15 10:08:37,type-bug,0.9827610850334167,True
+112532,type-feature,mimalloc: additional integration and changes for `--disable-gil` builds,2023-11-29 18:22:21,type-feature,0.9587221145629883,True
+115482,type-bug,`test.test_interpreters.test_api.TestInterpreterIsRunning.test_main` Fails in Embedded App,2024-02-14 18:51:10,type-bug,0.88853520154953,True
+115450,type-bug,Direct invocation of `test_descrtut.py` fails,2024-02-14 12:59:25,type-bug,0.847379207611084,True
+115282,type-bug,Direct invocation of `test_traceback.py` fails,2024-02-11 09:13:33,type-bug,0.9389333724975586,True
+115254,type-bug,`test_property` fails with `-00` mode,2024-02-10 16:51:42,type-bug,0.9718368053436279,True
+115184,type-bug,Fix refleak tracking in free-threaded build,2024-02-08 21:37:30,type-bug,0.982376754283905,True
+115249,type-bug,`test_descr` fails when run with `-OO`,2024-02-10 15:57:01,type-bug,0.9267266988754272,True
+114670,type-bug,`_testbuffer.c`'s initialization does not handle errors,2024-01-28 07:36:16,type-bug,0.9620243906974792,True
+115059,type-bug,io.TextIOWrapper.read does not flush the underlying write buffer when given a size argument,2024-02-06 03:28:42,type-bug,0.8135879635810852,True
+114071,docs,Document tuples and __new__,2024-01-15 06:18:17,docs,0.9872104525566101,True
+99430,type-bug,Remove old-style classes from tests,2022-11-13 11:23:30,docs,0.5294092297554016,False
+115274,type-bug,Direct invocation of `Lib/test/test_unittest/testmock/testpatch.py` fails,2024-02-11 07:40:59,type-bug,0.97611004114151,True
+114807,type-bug,Allow import of multiprocessing.connection even if _multiprocessing is missing,2024-01-31 16:22:31,type-feature,0.7160144448280334,False
+112903,type-bug,Certain multiple inheritance using generic alias errors in 3.13,2023-12-09 17:42:27,type-bug,0.9823540449142456,True
+107944,type-feature,Improve error message for function calls with bad keyword arguments,2023-08-14 15:26:30,type-bug,0.8633820414543152,False
+113951,type-bug,"Tkinter: widget.tag_unbind(tag, sequence, funcid) unbind all bindings",2024-01-11 18:56:30,type-bug,0.9689813256263733,True
+115026,type-bug,Argument Clinic does not check for errors in `PyBuffer_FillInfo` in generated code,2024-02-05 08:49:47,type-bug,0.8098425269126892,True
+109475,type-bug,argparse fails to get value of argument if the value is `--`,2023-09-16 04:07:04,type-bug,0.9786756038665771,True
+114685,type-bug,`_imp.get_frozen_object` possible incorrect use of `PyBUF_READ`,2024-01-28 19:17:37,type-bug,0.6781200170516968,True
+114480,type-bug,`sys.settrace` does not receive `opcode` events in 3.12.x,2024-01-23 11:42:13,type-bug,0.886985719203949,True
+114959,type-bug,Tarfile ignores an error when trying to extract a directory on top of a file,2024-02-03 14:56:46,type-bug,0.9227339625358582,True
+114728,docs,Documentation for date and datetime comparison is outdated,2024-01-29 18:09:55,docs,0.9930791854858398,True
+114806,type-bug,Python 3.13.0a3 metaclass `__call__` runs only once ,2024-01-31 16:07:54,type-bug,0.8415254354476929,True
+113939,type-bug,`traceback.clear_frames` does not clear locals when there have been previous access to `f_locals`,2024-01-11 13:10:54,type-bug,0.8231678009033203,True
+114737,type-bug,Fix unintended behavior change in elementtree introduced in #114269,2024-01-29 22:47:27,type-bug,0.9915868043899536,True
+114265,type-bug,The compiler's line number propagation algorithm is not quite correct,2024-01-18 21:32:31,type-bug,0.9585157036781311,True
+113205,type-bug,Occasionally `multiprocessing.test.*.test_threads` can take 10 minutes,2023-12-16 04:12:47,type-bug,0.9634444117546082,True
+111964,type-feature,Implement stop-the-world functionality (for `--disable-gil` builds),2023-11-10 16:16:49,type-feature,0.7689266204833984,True
+114414,type-bug,`_threadmodule` does not check for `NULL` after `PyType_GetModuleByDef` calls,2024-01-22 08:36:43,type-bug,0.8203866481781006,True
+114083,type-bug,Python/flowgraph.c:497: _Bool no_redundant_jumps(cfg_builder *): Assertion `0' failed.,2024-01-15 13:58:11,type-bug,0.9952232837677002,True
+114328,type-bug,read1 in cbreak mode returns 0x0D (instead of 0x0A) when <enter> is entered.,2024-01-19 19:47:39,type-bug,0.892821729183197,True
+114281,type-bug,`asyncio.staggered` has incorrect type hints,2024-01-19 09:03:43,type-bug,0.6612235903739929,True
+104522,type-bug,subprocess raises misleading exceptions from child failure pre-exec,2023-05-16 01:20:03,type-bug,0.9620494246482849,True
+114286,type-bug,Warning: `Modules/_io/fileio.c:175:9: warning: ‘exc’ may be used uninitialized [-Wmaybe-uninitialized]`,2024-01-19 10:00:21,type-bug,0.99339359998703,True
+96996,docs,METH_* and Py_TPFLAGS* constants are documented as Python data,2022-09-21 16:04:58,docs,0.6597390174865723,True
+114077,type-bug,socket.sendfile(): os.sendfile() can fail with OverflowError on 32-bit system,2024-01-15 09:48:54,type-bug,0.995441734790802,True
+113971,type-feature,`zipfile.ZipInfo._compresslevel` should be public.,2024-01-12 00:55:04,type-feature,0.6784142851829529,True
+112640,type-feature,`types.FunctionType` is missing `kwdefaults` from the constructor,2023-12-03 07:56:02,type-feature,0.5927518606185913,True
+104003,type-feature,Implement PEP 702: Marking deprecations using the type system,2023-04-30 03:41:05,type-feature,0.938025951385498,True
+113625,docs,[improvement] Align object addresses in the Descriptor HowTo Guide,2024-01-01 16:40:27,docs,0.8718302249908447,True
+113877,type-bug,winfo_pathname gives an exception on 64-bit Python on Microsoft Windows,2024-01-09 20:52:03,type-bug,0.9802730679512024,True
+113594,type-bug,UTF-8 Email parsing/serialising: Roundtrip exits with “surrogates not allowed”,2023-12-31 09:38:26,type-bug,0.9886285066604614,True
+113661,type-bug,3.12 starts to return an error when all tests in a test file are skipped,2024-01-02 18:15:09,type-bug,0.9824839234352112,True
+113755,type-feature,Adapt the remaining functions in gcmodule.c to Argument Clinic,2024-01-05 21:21:58,type-bug,0.7385582327842712,False
+113750,type-bug,Fix Python object resurrection on free-threaded builds,2024-01-05 19:51:08,type-bug,0.9687727093696594,True
+111650,type-bug,"Py_GIL_DISABLED not defined in ""free-threaded"" Windows C-API extensions ",2023-11-02 15:12:33,type-bug,0.9507135152816772,True
+113603,type-bug,Python/flowgraph.c:483: _Bool no_redundant_jumps(cfg_builder *): Assertion `last->i_target != b->b_next' failed,2023-12-31 20:20:09,type-bug,0.9921757578849792,True
+113054,type-bug,Python/flowgraph.c:1813: void insert_superinstructions(cfg_builder *): Assertion `no_redundant_nops(g)' failed,2023-12-13 12:21:33,type-bug,0.9922333359718323,True
+100160,type-bug,DeprecationWarning scope expanded in asyncio.events,2022-12-10 14:02:04,type-bug,0.9771816730499268,True
+113595,type-bug,"We shouldn't be entering invalid executors, it rather invalidates the invalidation.",2023-12-31 12:59:31,type-bug,0.6380439400672913,True
+106905,type-bug,Error in AST recursion depth tracking change of gh-95185,2023-07-20 03:40:22,type-bug,0.9561004638671875,True
+113543,type-bug,`MacOSXOSAScript` does not send `webbrowser.open` audit event,2023-12-28 11:34:10,type-bug,0.9137589931488037,True
+105497,type-bug,3.11.4: ValueError when inverting enum.Flag member with mask member,2023-06-08 12:22:42,type-bug,0.9763308167457581,True
+112305,type-bug,"Builds outside source folder broken, failed import of _importlib - no detection or valid error message or recommended cleanup.",2023-11-21 23:53:11,type-bug,0.9954304695129395,True
+110866,type-bug,test__xxinterpchannels: _xxinterpchannels.ChannelClosedError is raised,2023-10-14 09:23:15,type-bug,0.9520905613899231,True
+107957,docs,`enum` docs display incorrect output for `dir`,2023-08-15 01:36:49,docs,0.7978213429450989,True
+113119,type-bug,subprocess.Popen can pass incomplete environment when posix_spawn is used,2023-12-14 15:50:12,type-bug,0.9855514764785767,True
+113117,type-feature,Add support for posix_spawn call in subprocess.Popen with close_fds=True,2023-12-14 15:08:24,type-feature,0.7708876132965088,True
+110279,type-bug,Dataclass takes no arguments in a subinterpreter in 3.12,2023-10-03 12:42:59,type-bug,0.9343806505203247,True
+101541,type-bug,Unexpected behaviour of IntFlag with a custom __new__ in Python 3.11.0. ,2023-02-03 14:26:09,type-bug,0.8863170146942139,True
+108113,type-bug,compile() with PyCF_ONLY_AST flag ignores the optimize arg,2023-08-18 15:38:11,type-bug,0.5486007928848267,True
+112716,type-bug,SystemError when builtins is not a dict + eval,2023-12-04 16:11:51,type-bug,0.9942425489425659,True
+112962,type-feature,Make cache information a part of dis.Instruction,2023-12-11 14:27:56,type-feature,0.9712122678756714,True
+110864,type-bug,Argument Clinic: vararg + kw-only crash,2023-10-14 07:48:38,type-bug,0.9942291975021362,True
+110686,type-bug,Pattern matching is not tested with `@runtime_checkable` protocols,2023-10-11 08:10:56,type-feature,0.5560705065727234,False
+112334,type-bug,subprocess.Popen: Performance regression on Linux since 124af17b6e [CVE-2023-6507],2023-11-23 10:53:20,type-bug,0.9941635727882385,True
+112826,type-bug,gh-105716 breaks greenlet/eventlet,2023-12-07 11:15:18,type-bug,0.9848588109016418,True
+111962,type-feature,dtoa: thread safety in `--disable-gil` builds,2023-11-10 15:50:45,docs,0.8315156102180481,False
+112625,type-bug,stringlib bytearray.join function has the potential to leak memory when used with a custom iterator,2023-12-02 17:49:27,type-bug,0.9858543276786804,True
+112503,type-bug,`test_sys` broken on Python 3.12 under WASI,2023-11-28 22:34:34,type-bug,0.992175281047821,True
+112438,type-bug,"Fix support of format units with the ""e"" prefix in nested tuples in PyArg_Parse",2023-11-27 07:40:14,type-bug,0.7230358123779297,True
+112358,type-bug,struct.Struct inheritance with Python 3.12.0,2023-11-24 07:39:45,type-bug,0.9953317642211914,True
+111147,type-bug,`test_set_of_sets_reprs` of `test_pprint` is silently ignored,2023-10-21 05:53:30,type-bug,0.9828083515167236,True
+112355,type-bug,New dis.py gets tripped up by ENTER_EXECUTOR,2023-11-24 01:51:01,type-bug,0.9689452648162842,True
+112137,type-feature,Change dis output to display labels instead of offsets,2023-11-16 01:13:07,type-feature,0.8093166947364807,True
+111903,type-feature,Argument Clinic: Add support for PEP 703's critical sections (`Py_BEGIN_CRITICAL_SECTION()`),2023-11-09 17:12:16,type-feature,0.9734979867935181,True
+112155,type-feature,"`typing.py` contains two doctests that are not executed, ever",2023-11-16 13:21:52,docs,0.9521145224571228,False
+107263,type-bug,Regression in 3.12 beta in json.dump deeply nested dict,2023-07-25 19:33:52,type-bug,0.9970110058784485,True
+112086,type-bug,Using sys.monitoring seems to add spurious `RERAISE` which make it hard to find actual `RERAISE` clauses.,2023-11-14 20:02:48,type-bug,0.7139245271682739,True
+111956,type-feature,Thread-safe one-time initialization,2023-11-10 15:10:57,type-feature,0.9473291635513306,True
+111808,type-bug,`test_forward_recursion_actually` from `test_typing` triggers stack overflow protections for a debug build under WASI,2023-11-07 00:06:00,type-bug,0.9933903217315674,True
+111251,type-bug,`blake2module.c` does not handle errors on module creation ,2023-10-24 09:05:56,type-bug,0.650967538356781,True
+106300,type-bug,`assertRaises(Regex)?(Exception)` is problematic,2023-07-01 06:34:06,type-bug,0.9262269139289856,True
+109022,type-bug,Instantiation of an empty Enum with any value no longer throws `ValueError`,2023-09-06 18:48:11,type-bug,0.983687162399292,True
+111230,type-bug,`_ssl.c` does not handle errors on module creation,2023-10-23 19:39:57,type-bug,0.872916579246521,True
+96764,type-feature,Rewrite `asyncio.wait_for` using `asyncio.timeout`,2022-09-12 08:28:22,type-bug,0.9125795960426331,False
+111569,type-feature,Implement Python Critical Sections from PEP 703,2023-10-31 18:44:40,docs,0.42262041568756104,False
+107700,docs,EnumType is not documented as new in 3.11,2023-08-06 21:51:02,docs,0.9921562075614929,True
+109625,type-feature,Move `test.test_import._ready_to_import` helper to `test.support.import_helper`,2023-09-20 19:28:38,type-bug,0.6539685726165771,False
+102029,type-bug,"`threading.RLock` must not support `*args, **kwargs` arguments",2023-02-18 19:31:11,docs,0.558432936668396,False
+111159,type-bug,`doctest` fails to compare tracebacks with notes,2023-10-21 10:20:19,type-bug,0.636854350566864,True
+110974,type-bug,`test_zoneinfo` tests are silently skipped,2023-10-17 10:52:54,type-bug,0.9472646117210388,True
+110572,type-bug,`test_*_code` functions in `_testcapi/getargs.c` have memory leaks,2023-10-09 16:27:18,type-bug,0.9695016145706177,True
+111181,type-bug,`enum` doctests are silently skipped when run with libregrtest,2023-10-22 14:22:17,type-bug,0.6865081787109375,True
+111233,type-bug,`_selectmodule.c` does not handle errors when creating a module,2023-10-23 20:13:44,type-bug,0.7324379682540894,True
+111374,type-feature,Support configuring -X frozen_modules=on|off using an environment variable.,2023-10-27 00:27:55,type-feature,0.8280771374702454,True
+109818,type-bug,`reprlib.recursive_repr` does not copy `__type_params__`,2023-09-25 06:58:30,type-bug,0.8879465460777283,True
+111490,type-bug,`test_pyexpat` has strange `assertRaises` check,2023-10-30 12:10:19,type-bug,0.8504141569137573,True
+101180,type-bug,Modules/cjkcodecs/_codecs_iso2022.c - read out of bounds,2023-01-20 07:58:02,type-bug,0.9875664710998535,True
+111684,type-bug,"New warning: ""‘_session_is_active’ defined but not used [-Wunused-function]""",2023-11-03 08:53:57,type-bug,0.9346069097518921,True
+110892,type-bug,Legacy tracing & PY_UNWIND: arg of legacy tracer call should be NULL,2023-10-15 11:12:44,type-bug,0.7937880158424377,True
+108310,type-bug,CVE-2023-40217: Bypass TLS handshake on closed sockets,2023-08-22 15:34:45,type-bug,0.9972274303436279,True
+111253,type-bug,`socketmodule.c` does not handle errors on module creation extension-modules ,2023-10-24 09:19:21,type-bug,0.7505563497543335,True
+106718,type-bug,`PyConfig.stdlib_dir` does not affect `sys._stdlib_dir`,2023-07-13 12:53:09,type-bug,0.9426508545875549,True
+111295,type-bug,`timemodule.c` does not handle errors on module creation,2023-10-25 05:40:28,type-bug,0.7745346426963806,True
+110894,type-bug,Asyncio stream doesn't handle exceptions in callback,2023-10-15 11:59:38,type-bug,0.9379432797431946,True
+111101,type-bug,`test_restored_object_new` in `test_descr` is silently ignored,2023-10-20 07:17:38,type-bug,0.9700096845626831,True
+96348,type-feature,"Deprecate `gen.throw(typ, val, tb)`",2022-08-28 00:37:31,type-bug,0.9888401627540588,False
+111426,type-bug,`test_cmd` has `test_coverage` that does not work,2023-10-28 20:17:24,type-bug,0.9851553440093994,True
+111348,type-bug,`test_doctest` cannot be run directly: let's remove this option,2023-10-26 08:30:13,type-bug,0.8527993559837341,True
+109017,type-bug,Use Kyiv instead of Kiev in test_email,2023-09-06 16:25:05,type-bug,0.8614596128463745,True
+94438,type-bug,frame.setlineno has serious flaws.,2022-06-30 11:30:04,type-bug,0.9703274369239807,True
+102956,type-bug,"Regression in zipfile, read1(-1) after seek() returns empty byte string",2023-03-23 15:04:14,type-bug,0.991592288017273,True
+109631,type-bug,Short repeated regex patterns can skip signal handling,2023-09-20 22:40:57,type-bug,0.9787997603416443,True
+111388,type-feature,Add `show_group` param to `traceback.format_exception_only` function,2023-10-27 06:21:13,type-feature,0.9379355907440186,True
+111386,type-bug,New warning: `'=': conversion from 'unsigned __int64' to 'uint16_t'` in `generated_cases.c.h`,2023-10-27 06:02:24,type-bug,0.9509628415107727,True
+101819,type-feature,Isolate the `_io` extension module,2023-02-11 08:05:18,type-bug,0.7482142448425293,False
+111119,type-bug,Flaky test: test.test_capi.test_misc.Test_PyLock.test_lock_two_threads,2023-10-20 15:46:49,type-bug,0.9650031328201294,True
+111155,type-bug,Direct invocation of `test_pprint.py` fails,2023-10-21 08:54:55,type-bug,0.987282395362854,True
+111126,type-bug,`test_typing` has strange `assertIsInstance` calls,2023-10-20 17:31:50,type-bug,0.7590866088867188,True
+111031,type-bug,"We can now untokenize PEP 701 syntax, `test_tokenize` needs an update",2023-10-18 10:32:14,docs,0.6048806309700012,False
+110938,type-bug,invalid_def_raw and invalid_class_def_raw rules do not account for type parameters,2023-10-16 16:00:34,type-bug,0.7583610415458679,True
+110907,type-bug,AC: it is allowed to use `*` after vararg definition,2023-10-15 19:37:34,type-bug,0.81903076171875,True
+110912,type-bug,Regression in `MemoryError` displaying (`_PyErr_Display` fallback to C impl of `print_exception`),2023-10-16 01:06:08,type-bug,0.9956814646720886,True
+110803,docs,It's unclear how to set __weaklistoffset__ Python 3.11 and below,2023-10-13 06:17:12,docs,0.9873042106628418,True
+106193,type-bug,`test_monitoring` has duplicated tests,2023-06-28 10:51:41,type-bug,0.9822731614112854,True
+110525,type-feature,Improve CAPI tests of `set` and `frozenset`,2023-10-08 20:21:17,type-bug,0.666929304599762,False
+110392,type-bug,tty.setraw() and tty.setcbreak() return partially modified original attributes,2023-10-05 11:16:28,type-bug,0.7939212322235107,True
+106212,type-bug,C-analyzer (make check-c-globals) only works with GCC?,2023-06-28 17:37:44,type-bug,0.9610556960105896,True
+110310,type-bug,Heap Types In the Cross-Interpreter Data Registry are Improperly Shared,2023-10-03 20:33:26,type-bug,0.9900401830673218,True
+109860,type-bug,PyThreadState Sometimes Used for Different Threads for Subinterpreters ,2023-09-25 17:08:27,type-bug,0.920782744884491,True
+109596,type-bug,Rule name conflict and token marking mistakes in the 3.12.0rc grammar,2023-09-20 04:41:47,docs,0.730650007724762,False
+110682,type-bug,`__match_args__` + `runtime_checkable` protocol,2023-10-11 07:59:09,docs,0.691642701625824,False
+109793,type-bug,PyThreadState_Swap() During Finalization Causes Immediate Exit (AKA Daemon Threads Are Still the Worst!),2023-09-23 19:39:05,type-bug,0.9862028360366821,True
+110549,type-bug,Several CAPI tests include `<stddef.h>` for no reason,2023-10-09 10:05:21,docs,0.6062785387039185,False
+110378,type-bug,`test_contextlib_async` produces several `RuntimeWarning`s,2023-10-05 07:59:56,type-bug,0.9877961277961731,True
+110590,type-bug,`_sre.compile` overwrites `TypeError` with `OverflowError`,2023-10-10 07:43:35,type-bug,0.9759738445281982,True
+109721,type-bug,`_testinternalcapi` is imported without guards in some test modules,2023-09-22 12:06:45,type-bug,0.9028928875923157,True
+108840,type-bug,Remove unused `TestEnumTypeSubclassing` in `test_enum`,2023-09-03 08:04:19,type-bug,0.8130447268486023,True
+109740,type-feature,"Include ""t"" in ABI tag for `--disable-gil` builds",2023-09-22 14:50:56,docs,0.8522353768348694,False
+109549,type-feature,"Add new states `ATTACHED`, `DETACHED`, `GC` to `PyThreadState` to support PEP 703",2023-09-18 17:07:59,type-feature,0.9700635075569153,True
+110259,type-bug,Multiline expression brackets with format specifiers don't work in f-strings,2023-10-03 07:31:24,type-bug,0.9260737299919128,True
+110309,type-bug,empty string constant in f-string format_spec,2023-10-03 20:32:24,type-bug,0.6567280292510986,True
+110365,type-bug,`termios.tpsetattr` does rewrite errors,2023-10-04 15:53:55,type-bug,0.9774361848831177,True
+110332,type-bug,`test_zlib` uses some very old `random` API,2023-10-04 08:29:17,type-bug,0.9912065863609314,True
+110260,type-bug,Missing error checks in `termios` module,2023-10-03 07:32:52,type-bug,0.769920825958252,True
+110171,type-feature,`libregrtest` should always set `random.seed`,2023-10-01 07:25:41,type-feature,0.9465104937553406,True
+107755,docs,Signature of slice is documented incorrectly,2023-08-08 01:13:02,docs,0.9808991551399231,True
+102950,type-feature,Implement PEP 706 – Filter for tarfile.extractall,2023-03-23 14:17:07,type-bug,0.8822659850120544,False
+110241,type-bug,Missing error check in `_testinternalcapi`,2023-10-02 20:47:34,type-bug,0.40648528933525085,True
+110178,type-bug,`test_typing`: `test_many_weakrefs` takes many seconds,2023-10-01 12:58:44,type-bug,0.8497408628463745,True
+109956,type-bug,Also test `typing.NamedTuple` with `copy.replace`,2023-09-27 09:48:58,type-feature,0.5305798649787903,False
+110045,type-bug,Symbol table for type parameter (PEP 695) raises AssertionError on get_type(),2023-09-28 18:04:48,type-bug,0.9641241431236267,True
+110024,type-bug,Warning: `incompatible-pointer-types` in `pycore_pylifecycle.h`,2023-09-28 13:33:30,type-bug,0.9295293688774109,True
+110020,type-bug,Warning: unused variable ‘owner_cls’ in `generated_cases.c.h`,2023-09-28 13:20:55,type-bug,0.923200249671936,True
+102304,type-feature,Move _Py_RefTotal to PyInterpreterState,2023-02-27 17:33:02,type-bug,0.5885099768638611,False
+109823,type-bug,basicblock_addop Assertion: while-loop with if-expression,2023-09-25 09:58:23,type-bug,0.9937381148338318,True
+109505,type-bug,`test_asyncio` has several expired `hasattr` checks,2023-09-17 07:52:07,type-bug,0.9454327821731567,True
+109485,type-bug,Further improve `test_future_stmt`,2023-09-16 10:24:40,type-feature,0.8736416101455688,False
+109125,type-feature,Run mypy on `Tools/wasm`,2023-09-08 07:26:58,type-bug,0.762519896030426,False
+99889,type-bug,Directory traversal in uu module / uu.decode,2022-11-30 07:50:33,type-bug,0.9953335523605347,True
+102153,type-bug,urllib.parse space handling CVE-2023-24329 appears unfixed,2023-02-22 21:17:17,type-bug,0.9814673066139221,True
+109219,type-bug,SystemError for pep695 type parameter with the same name as the inner class,2023-09-10 08:56:26,type-bug,0.9870121479034424,True
+107080,type-bug,test__xxsubinterpreters: test_already_running() crash randomly on Python built with TraceRefs: invalid object chain,2023-07-22 23:14:40,type-bug,0.9916837215423584,True
+109402,type-bug,Bug in `regrtest` when name in `SPLITTESTDIRS` also matches a module name in tests,2023-09-14 12:44:38,type-bug,0.9850051999092102,True
+105658,type-bug,3.12 tracing regression: a conditional in a finally block will revisit the condition before exiting the block.,2023-06-11 18:33:38,type-bug,0.9288145303726196,True
+108470,type-bug,"`sys.monitoring.set_local_events()` allows ""non local"" events like `RAISE`, in contradiction to PEP 669.",2023-08-25 08:43:21,type-bug,0.9980453848838806,True
+108455,type-feature,Run `mypy` on `Tools/peg_generator`,2023-08-24 21:14:59,type-feature,0.6404850482940674,True
+107913,type-bug,PyErr_SetFromErrno() etc should be called immediately after setting the error code,2023-08-13 08:34:19,type-bug,0.9736947417259216,True
+108682,type-bug,3.11.5 Regression: Flags with custom __new__ can't be iterated,2023-08-30 12:12:46,type-bug,0.9967030882835388,True
+105626,type-bug,Change the default return value of `HTTPConnection.get_proxy_response_headers` from `{}` to `None`,2023-06-10 09:15:07,type-feature,0.5944350957870483,False
+105164,type-bug,Annotated assignment in a `match` block does not generate `SETUP_ANNOTATIONS`,2023-05-31 18:31:32,type-bug,0.9420652389526367,True
+106185,type-bug,`test_traceback` does not run one set of `CPythonTracebackErrorCaretTests`,2023-06-28 10:36:40,type-bug,0.9786836504936218,True
+107208,docs,Itertools Recipes - iter_index() silently suppresses ValueError,2023-07-24 21:07:21,type-bug,0.9893877506256104,False
+108903,type-bug,`asyncio`: do not create unneeded `lambda`s,2023-09-05 11:01:01,docs,0.8041816353797913,False
+108883,type-bug,TypeError when use `type` as the enum value,2023-09-04 16:16:11,type-bug,0.9940636157989502,True
+108294,type-feature,Add audit event for time.sleep,2023-08-22 14:18:02,type-feature,0.9424510598182678,True
+107805,type-bug,`turtle.teleport` has incorrect-ish signature,2023-08-09 10:34:28,type-bug,0.8998783230781555,True
+101016,type-feature,functools.cache should support non-hashable function arguments via a key arg.,2023-01-13 17:21:00,type-feature,0.9553586840629578,True
+108550,type-feature,Speed up sqlite3 tests,2023-08-27 21:27:50,type-bug,0.9318954944610596,False
+108623,type-bug,New warnings related to `_PyOS_IsMainThread` in `Modules/_multiprocessing/semaphore.c`,2023-08-29 10:15:51,type-bug,0.9650831818580627,True
+108488,type-bug,Counter for JUMP_BACKWARD is initialized to 17 instead of 0,2023-08-25 15:58:13,type-bug,0.9300074577331543,True
+107916,type-bug,C API functions like `PyErr_SetFromErrnoWithFilename()` can use incorrect error code,2023-08-13 09:02:16,type-bug,0.9393121004104614,True
+107915,type-bug,Correctly handle errors in `PyErr_Set*()` functions,2023-08-13 08:55:54,type-bug,0.9569777846336365,True
+105539,type-feature,Emit resource warning if sqlite3 fails to close the database,2023-06-08 22:35:20,type-bug,0.5515271425247192,False
+104504,type-feature,Run `mypy` on `cases_generator`,2023-05-15 10:21:09,type-bug,0.979172945022583,False
+108083,type-bug,sqlite3: some code paths ignore exceptions,2023-08-17 10:56:09,type-bug,0.9931550025939941,True
+107811,type-bug,test_tarfile fails on 32 bit systems in NoneInfoExtractTests_Data,2023-08-09 12:46:30,type-bug,0.947134256362915,True
+102799,type-feature,some usages of sys.exc_info can be replaced by more modern code,2023-03-17 23:02:21,type-bug,0.9158843755722046,False
+107905,type-bug,"`TypeAliasType.__value__` might raise `NameError`, should we test it?",2023-08-13 06:08:59,type-bug,0.9668477773666382,True
+107909,type-bug,`class My[X](object):` raises `TypeError: Cannot create a consistent method resolution order`,2023-08-13 06:45:53,type-bug,0.5992509722709656,True
+104432,type-bug,"UBSan misaligned load errors in `gethost_common()`, `mkgrent()`",2023-05-12 16:35:06,type-bug,0.9701119065284729,True
+107619,docs,Inconsistent behavior for duplicate inputs to `asyncio.as_completed` versus `asyncio.gather()`,2023-08-04 09:41:26,type-bug,0.9572294354438782,False
+105522,type-bug,Modernize `test_enum` by removing unused exception handling,2023-06-08 19:00:19,type-feature,0.5020630955696106,False
+107630,type-bug,TraceRefs build triggers assertion errors,2023-08-04 13:31:50,type-bug,0.9920492172241211,True
+106052,type-bug,Possessive quantifier matches where an ordinary quantifier doesn't,2023-06-24 00:57:26,type-bug,0.6443076729774475,True
+107883,type-bug,Argument Clinic: Function.fulldisplayname does not handle full module/class hierarchy,2023-08-11 22:30:02,type-bug,0.9937067031860352,True
+107421,docs,Use True/False instead of 1/0 in OrderedDict popitem example,2023-07-29 08:06:10,docs,0.8852379322052002,True
+107710,type-feature,Optimize `logging.getHandlerNames()`,2023-08-07 11:23:14,type-bug,0.7720882296562195,False
+107306,docs,Add a Docs Entry for the New Py_mod_multiple_interpreters Module Def Slot,2023-07-26 18:11:59,docs,0.732398271560669,True
+107446,type-bug,test_inspect fails with `--forever` argument,2023-07-29 21:28:33,type-bug,0.953393280506134,True
+100227,type-feature,Improve Interpreter Isolation,2022-12-14 00:09:00,type-feature,0.835222065448761,True
+107471,type-bug,Ref leaks on `test_import`,2023-07-31 01:51:36,type-bug,0.9894245266914368,True
+107307,docs,Update the importlib Docs for PEP 684,2023-07-26 18:12:21,docs,0.9875755310058594,True
+106762,type-bug,[3.12] `EnumMeta.__getattr__` removed without deprecation,2023-07-15 01:20:53,type-bug,0.7112735509872437,True
+106881,type-bug,Include of `linux/limits.h` breaks build on Linux <5.1,2023-07-19 04:05:52,type-bug,0.9039579033851624,True
+106403,type-bug,3.12 regression: cannot create weak reference to 'typing.TypeVar' object,2023-07-04 09:56:13,type-bug,0.9962477684020996,True
+104050,type-feature,Add type annotations to clinic.py,2023-05-01 17:47:45,type-feature,0.8908292651176453,True
+106897,type-bug,No sys.monitoring RAISE event emitted when exception is re-raised (3.12b4),2023-07-19 14:53:39,type-bug,0.9501806497573853,True
+104621,type-bug,Subinterpreters can load modules without subinterpreter support,2023-05-18 20:08:02,type-bug,0.9920303821563721,True
+106723,type-bug,Multiprocessing not propagating -Xfrozen_modules=off,2023-07-13 14:42:45,type-bug,0.9874730706214905,True
+106895,type-bug,Returning DISABLE from a sys.monitoring callback can trigger an assert in a debug build in (3.12b4),2023-07-19 14:45:25,type-bug,0.9815502762794495,True
+106898,type-feature,Add mechanism for getting active exception in a sys.monitoring PY_UNWIND callback (3.12),2023-07-19 14:57:19,type-feature,0.6940563917160034,True
+106669,type-bug,"email.utils.getaddresses() rejects email addresses with "","" in name",2023-07-12 07:52:40,type-bug,0.9905766844749451,True
+107305,docs,"Update the C-API ""Sub-interpreter support"" Section for PEP 684",2023-07-26 18:11:14,docs,0.977759063243866,True
+106896,type-bug,Exception raised in sys.monitoring EXCEPTION_HANDLED callback triggers an assert (3.12b4),2023-07-19 14:50:06,type-bug,0.9875214695930481,True
+98608,type-feature,Expose _Py_NewInterpreter() as Py_NewInterpreterFromConfig(),2022-10-24 17:16:03,docs,0.47020259499549866,False
+106970,type-bug,Argument Clinic 'destination <name> clear' is broken,2023-07-21 21:11:30,type-bug,0.9230682849884033,True
+107008,docs,Document the curses module variables LINES and COLS,2023-07-22 12:10:39,docs,0.9821488261222839,True
+94763,type-bug,Python 3.11.0b4 str(enum) giving integer value and not name,2022-07-11 22:49:25,type-bug,0.9973002076148987,True
+106831,type-bug,Unreachable code in `Modules/_ssl.c`,2023-07-17 18:42:27,type-bug,0.9301689863204956,True
+105293,type-bug,Incorrect call to `SSL_CTX_set_session_id_context` on client side SSL context,2023-06-04 22:27:25,type-bug,0.8810722827911377,True
+96747,docs,Improved replacement functionality for deprecated crypt module,2022-09-11 05:07:03,docs,0.9611875414848328,True
+106236,type-bug,`_DummyThread`s can be joined in `-OO` mode,2023-06-29 12:03:02,type-bug,0.9111953973770142,True
+106602,type-bug,[Enum] add __deepcopy__ method to Enum,2023-07-10 18:02:33,type-feature,0.9670699238777161,False
+106057,type-bug,Memory leak in AST parsing (OSS-Fuzz #60074),2023-06-24 14:21:27,type-bug,0.9958752989768982,True
+106396,type-bug,"`f'""{var:}""'` adds redundant empty string literal in AST in 3.12",2023-07-04 03:48:01,type-bug,0.8276221752166748,True
+106406,type-bug,"New warning: ""'_Py_IsInterpreterFinalizing' undefined; assuming extern returning in""",2023-07-04 10:50:45,type-bug,0.9845962524414062,True
+106194,type-bug,`test_curses` has duplicated tests,2023-06-28 10:58:00,type-bug,0.9523732662200928,True
+105486,type-bug,Inconsistent `repr` of `types.GenericAlias` with `ParamSpec`,2023-06-08 05:24:41,type-bug,0.7715526223182678,True
+106200,type-bug,Multiple unused imports in the source code,2023-06-28 11:18:50,type-bug,0.9892083406448364,True
+103475,docs,"Document that cache() and lru_cache() do not have a ""call once"" guarantee",2023-04-12 13:46:12,docs,0.693501353263855,True
+106145,type-bug,AST nodes for PEP 695 type param syntax do not require `end_lineno` nor `end_col_offset`,2023-06-27 14:54:52,type-bug,0.5944111347198486,True
+106135,type-bug,Add more cases to `test_patma`,2023-06-27 10:35:45,type-feature,0.4097197949886322,False
+106197,type-bug,`test_multiple_inheritance_buffer_last` is duplicated in `test_buffer`,2023-06-28 11:07:00,type-bug,0.9058347344398499,True
+99388,type-feature,Add `loop_factory` parameter to `asyncio.run`,2022-11-11 18:03:13,type-feature,0.987775444984436,True
+98517,type-bug,[CVE-2022-37454] Buffer overflow in the _sha3 module in python versions <= 3.10,2022-10-21 12:51:55,type-bug,0.9953973293304443,True
+99518,type-bug,Buildbot failure: unhandled warning in `test_enum.py`,2022-11-15 23:19:17,type-bug,0.9853506088256836,True
+92647,type-bug,[Enum] call syntax error message is confusing,2022-05-10 22:48:22,type-bug,0.5620457530021667,True
+97514,type-bug,Linux specific local privilege escalation via the multiprocessing forkserver start method - CVE-2022-42919,2022-09-23 19:24:04,type-bug,0.9919931888580322,True
+99482,type-bug,Remove compatibility Jython code,2022-11-14 16:29:06,type-bug,0.932669460773468,True
+103763,type-feature,Implement PEP 695,2023-04-24 15:31:03,type-feature,0.8198882341384888,True
+105915,type-bug,SyntaxWarnings in `test_fstring`,2023-06-19 15:49:59,type-bug,0.9797119498252869,True
+105162,type-bug,generator throw delivered to incorrect generator under trace,2023-05-31 17:32:45,type-bug,0.8723490238189697,True
+105214,type-feature,Use named constants for MAKE_FUNCTION oparg,2023-06-02 02:04:11,type-bug,0.4567166268825531,False
+105433,type-bug,PEP 695 is not tested to be `pickle`able,2023-06-07 09:22:37,docs,0.6034740209579468,False
+105820,type-bug,`patchcheck.py` raises `SystemError` on `main`,2023-06-15 10:02:12,type-bug,0.9838535189628601,True
+104799,type-bug,PEP-695: Potentially breaking changes made to `__match_args__` attributes of AST nodes,2023-05-23 14:36:24,type-bug,0.9291539192199707,True
+105375,type-bug,Incorrect error handling for APIs that can raise exceptions,2023-06-06 13:31:33,type-bug,0.9766010046005249,True
+105745,type-bug,`webbrowsers.Konqueror` is broken,2023-06-13 20:18:46,type-bug,0.9957153797149658,True
+105687,type-feature,"Remove deprecated `re.template`, `re.T`, `re.TEMPLATE`",2023-06-12 12:13:35,type-bug,0.863269567489624,False
+104812,type-bug,Subinterpreter Pending Calls Never Run ,2023-05-23 19:47:57,type-bug,0.9808332324028015,True
+105713,type-bug,3.12+: tokenize of mixed tabs and spaces now produces an error,2023-06-12 23:13:10,type-bug,0.9528515338897705,True
+105673,type-bug,New warning: `‘value’ may be used uninitialized in this function [-Wmaybe-uninitialized]`,2023-06-12 06:12:16,type-bug,0.9957669973373413,True
+105557,type-bug,test_sqlite3.test_userfunctions redefines test_func_return_too_large_int() method,2023-06-09 12:23:45,type-bug,0.9406611323356628,True
+98963,type-bug,`property` assumes that its subclasses have __dict__,2022-11-01 14:43:16,type-bug,0.866718590259552,True
+104310,type-feature,Add importlib.util.allowing_all_extensions(),2023-05-08 21:47:48,type-feature,0.9450422525405884,True
+105545,type-feature,Remove deprecated `MacOSXOSAScript._name` attribute,2023-06-09 05:35:11,type-bug,0.5341309905052185,False
+105549,type-bug,`generate_tokens` starts to give `SyntaxError`,2023-06-09 08:58:07,type-bug,0.9795387983322144,True
+105332,type-bug,enum.IntFlag (un)pickles incorrectly on Python 3.12 (and differently on Python 3.11),2023-06-05 17:27:05,type-bug,0.9865720272064209,True
+105390,type-bug,(3.12+) tokenize exception type is wrong,2023-06-06 14:44:19,type-bug,0.9569211602210999,True
+105431,type-bug,`test_typing.NewTypeTests` can be improved,2023-06-07 09:10:03,type-bug,0.6002363562583923,True
+105450,docs,"Documentation for 3.11.4 release missing on the ""FTP""",2023-06-07 13:39:49,docs,0.9703516960144043,True
+97797,docs,typing.Annotated should document the __metadata__ field,2022-10-03 21:17:28,docs,0.8268731832504272,True
+105437,type-bug,PEP 695: not all name collisions are tested,2023-06-07 10:25:42,docs,0.9131907820701599,False
+105430,type-bug,`typing._Immutable` is not used anymore,2023-06-07 08:57:52,type-bug,0.8054702281951904,True
+105194,type-bug,Backslash in f-string format specifier gets escape,2023-06-01 13:07:09,type-bug,0.87326979637146,True
+105017,type-bug,Tokenizer produces different output on Windows on py312 for ends of files,2023-05-27 13:14:10,type-bug,0.6234192252159119,True
+102818,type-bug,Duplicate frame in traceback of exception raised inside trace function,2023-03-18 18:28:29,type-bug,0.9663050174713135,True
+103921,docs,Document PEP 695,2023-04-27 12:14:01,docs,0.9704791307449341,True
+102204,type-bug,AIX build with XLC compiler fails with main branch,2023-02-24 06:53:38,type-bug,0.9682407975196838,True
+105013,type-bug,Possible regression in Python3.12 tokenizer,2023-05-27 09:09:47,type-bug,0.989224910736084,True
+104935,type-bug,Runtime-checkable protocols are broken on py312 (the sequel),2023-05-25 15:20:50,type-bug,0.9893184304237366,True
+92248,type-bug,"argparse.BooleanOptionalAction accepts and silently discards choices, metavar, and type arguments",2022-05-03 18:25:57,type-bug,0.8606235384941101,True
+104955,type-bug,Signature for `__release_buffer__` is incorrect,2023-05-26 04:39:11,docs,0.9720979332923889,False
+104372,type-bug,subprocess can block all Python threads when using `vfork()` until the child process `exec()` succeeds or fails.,2023-05-10 23:41:38,type-bug,0.9885965585708618,True
+104839,type-bug,test_venv spams our AddressSanitizer CI with 5mb of test logs,2023-05-24 07:51:34,type-bug,0.993445098400116,True
+104879,type-bug,TypeAliasType.__module__ can segfault,2023-05-24 17:11:42,type-bug,0.9801897406578064,True
+104797,type-bug,Cannot use multiple inheritance with `collections.abc.Buffer` and `typing.Protocol`,2023-05-23 14:18:02,type-bug,0.9554309248924255,True
+104837,type-bug,CI blocked: threading causing random tests to alter the execution environment and fail,2023-05-24 07:29:45,type-bug,0.9957886934280396,True
+104820,type-bug,Strange import errors with Python 3.12 on Windows,2023-05-23 20:57:24,type-bug,0.9968154430389404,True
+104764,type-bug,test_enum tests fail because of the version bump to 3.13.0a0,2023-05-22 22:53:41,type-bug,0.9955289363861084,True
+104536,type-bug,"multiprocessing.process._children is not multithread-safe, BaseProcess.close() function would cause AttributeError",2023-05-16 09:43:26,type-bug,0.9899080395698547,True
+104271,type-bug,Enum works in python 3.10 breaks in 3.11,2023-05-07 18:28:30,type-bug,0.9917916059494019,True
+104741,type-bug,tokenize.generate_tokens no longer reports lineno for indentation errors,2023-05-22 10:10:57,type-bug,0.9850029945373535,True
+99379,type-bug,Type substitution in generic aliases does not work if ParamSpec is followed by TypeVarTuple,2022-11-11 15:18:06,type-bug,0.8682880997657776,True
+104640,type-bug,Walrus in comprehension can leak into PEP 695 scope,2023-05-19 02:50:21,type-bug,0.9391951560974121,True
+104616,type-bug,PEP 695 syntax doesn't work for generic NamedTuples,2023-05-18 16:20:14,type-bug,0.8808122277259827,True
+104659,docs,Plural vs Singular in enum documentation,2023-05-19 15:42:24,docs,0.9600425362586975,True
+102997,type-feature,Update Windows and MacOS installers to SQLite 3.41.2+.,2023-03-24 10:20:39,type-bug,0.7672562003135681,False
+104572,type-bug,Error message for walrus etc. in PEP 695 contexts could be improved,2023-05-17 02:11:28,type-bug,0.8519952893257141,True
+104549,type-bug,TypeAliasType should have a __module__,2023-05-16 14:10:29,type-feature,0.9456309676170349,False
+104555,type-bug,Typing: runtime-checkable protocols are broken on `main`,2023-05-16 15:22:30,type-bug,0.9722190499305725,True
+104510,type-bug,Ref leaks introduced by _io isolation (gh-101948),2023-05-15 16:59:59,type-bug,0.9951863884925842,True
+98539,type-bug,`_SSLProtocolTransport` keeps reference to protocol after close,2022-10-22 07:04:50,type-bug,0.9902632236480713,True
+103204,type-bug,`http.server` parses HTTP version numbers too permissively.,2023-04-03 02:55:06,docs,0.7003741264343262,False
+102500,type-feature,Implement PEP 688: Making the buffer protocol accessible in Python,2023-03-07 15:49:49,type-bug,0.5400615930557251,False
+104239,type-bug,"PEP 669: for loop fires LINE multiple times for body, but only one for `for`",2023-05-06 16:34:00,type-bug,0.6189131140708923,True
+104415,type-bug,`test_typing` fails refleak tests,2023-05-12 07:00:50,type-bug,0.989939272403717,True
+104389,type-feature,Make it possible to mark Argument Clinic args as unused,2023-05-11 12:47:49,type-feature,0.9911835193634033,True
+103471,type-bug,On current main (after applying PEP 669) the tracing behavior changed and can notify about the same line more than once.,2023-04-12 12:07:36,type-bug,0.9842348098754883,True
+104371,type-bug,PEP 688: Crash if `__release_buffer__` is called while an exception is active,2023-05-10 21:56:23,type-bug,0.9918444752693176,True
+104233,type-bug,New warning: unused variable ‘main_interp’ ,2023-05-06 12:21:59,type-bug,0.940645694732666,True
+100370,type-bug,sqlite3.Connection.blobopen() can fail with OverflowError on large rowids ,2022-12-20 14:27:07,type-bug,0.9899672269821167,True
+103509,type-feature,PEP 697 -- Limited C API for Extending Opaque Types,2023-04-13 12:12:31,docs,0.5799282193183899,False
+104109,type-feature,Expose Py_NewInterpreterFromConfig() and PyInterpreterConfig in the Public C-API,2023-05-02 23:55:00,type-bug,0.4652886688709259,False
+103845,type-bug,Ref tests failure on test_monitoring,2023-04-25 17:27:41,type-bug,0.9212307333946228,True
+101659,type-feature,Isolate the Default Object Allocator between Interpreters,2023-02-07 18:56:25,type-bug,0.4403897523880005,False
+104015,type-bug,Running test_dataclasses file directly fails,2023-04-30 16:05:20,type-bug,0.9723912477493286,True
+102628,type-bug,Prompt text in sqlite3 CLI (new in 3.12) is Linux oriented and doesn't apply to Windows,2023-03-12 17:34:44,type-bug,0.896266520023346,True
+103489,type-feature,Expose `sqlite3_db_config` and verbs (or equivalent),2023-04-12 21:49:33,type-feature,0.775705099105835,True
+101517,type-bug,Bug in linecache when raising exceptiongroup that contains `ZeroDivisionError` + other exception.,2023-02-02 16:09:03,type-bug,0.9853094816207886,True
+103880,type-bug,Broken test in test_genericalias,2023-04-26 14:08:13,type-bug,0.9953592419624329,True
+103015,type-feature,"Enhancement request: Add ""entrypoint"" as an option to `sqlite3.load_extension()`",2023-03-24 20:34:18,type-feature,0.9862464666366577,True
+103801,type-feature,Adjust `Tools/wasm` linting and formatting issues found by `ruff`,2023-04-24 22:00:32,type-bug,0.9938887357711792,False
+103746,type-bug,`types.UnionType` + `Literal` types are not tested together,2023-04-24 08:31:26,type-bug,0.63224196434021,True
+103673,type-feature,socketserver: Add missing ForkingUnixStreamServer and ForkingUnixDatagramServer servers,2023-04-22 01:40:42,type-feature,0.7464579343795776,True
+103449,type-bug,"[dataclasses] Exception on `__doc__` generation, when object signature cannot be fetched",2023-04-11 18:01:58,type-bug,0.9357371926307678,True
+103556,type-bug,Incorrect `inspect.Signature` can be created: pos-only with a default followed by pos-or-kw without one,2023-04-15 09:16:59,type-bug,0.9698935747146606,True
+103415,docs,Document `itertools.batched` in What's new in Python 3.12,2023-04-10 15:51:07,docs,0.9806923866271973,True
+101914,type-bug,pylint is broken with CPython main,2023-02-14 20:30:40,type-bug,0.9951092600822449,True
+103553,type-bug,Improve `test_inspect`,2023-04-15 08:00:17,type-bug,0.7076845765113831,True
+103596,type-bug,[Enum] attributes of mixed-in classes can be shadowed by other members,2023-04-17 21:38:45,type-bug,0.8450000286102295,True
+103527,type-bug,Make: multibyte codecs lack dependencies,2023-04-13 22:02:23,type-bug,0.9483857750892639,True
+103617,type-bug,Compiler warnings in _iomodule.c,2023-04-18 23:45:57,type-bug,0.9960435032844543,True
+103582,docs,Dangling references to argparse.REMAINDER,2023-04-16 19:09:23,docs,0.7523489594459534,True
+103488,type-bug,Python 3.12.0a7 can fail to catch exceptions when an iterator is involved,2023-04-12 21:32:02,type-bug,0.9656124114990234,True
+103176,type-feature,sys._current_exceptions() should return exceptions rather than exc_info tuples,2023-04-01 21:50:59,type-bug,0.5560702085494995,False
+103406,type-bug,Modernize `test_inspect` by adding real pos-only parameters,2023-04-10 08:14:08,type-feature,0.5976421236991882,False
+103479,docs,Unexpected behavior change in subclassing `Enum` class as of 3.11,2023-04-12 18:27:52,docs,0.9519203901290894,True
+103462,type-bug,Calling SelectorSocketTransport.writelines with a very large payload doesn't get completely written to the socket,2023-04-12 02:00:44,type-bug,0.9813238382339478,True
+103365,type-bug,enum.CONFORM behavior breaks backwards compatibility,2023-04-08 05:26:27,type-bug,0.9917857050895691,True
+103334,type-bug,`Tools/c-analyzer/cpython/_parser.py` should be ignored from indentation check in `patchcheck`,2023-04-07 07:02:19,type-bug,0.8843201398849487,True
+103395,type-bug,Improve `typing._GenericAlias.__dir__` coverage,2023-04-09 07:53:06,type-bug,0.5747325420379639,True
+103256,type-bug,hmac algorithm fallback is broken,2023-04-04 21:43:55,type-bug,0.993044376373291,True
+103167,type-bug,`-Wstrict-prototypes` warnings on macOS,2023-04-01 09:42:09,type-bug,0.9821005463600159,True
+96017,type-bug,Compiler warnings in main / 3.11,2022-08-16 06:24:42,type-bug,0.9928839206695557,True
+98298,docs,"Document new 3.11 enum APIs (ReprEnum, global_* and/or show_flag_values)",2022-10-15 20:43:31,docs,0.9814236760139465,True
+103115,docs,Enum states Boundaries incorrectly (In docs and source code),2023-03-29 16:16:39,docs,0.869421124458313,True
+103056,type-bug,Enum._generate_next_value_ should be static,2023-03-27 17:51:33,type-bug,0.6298509240150452,True
+102126,type-bug,Possible deadlock at shutdown while recursively acquiring head lock,2023-02-21 19:31:57,type-bug,0.9953770637512207,True
+102941,type-bug,"New warning: ""‘subobj’ may be used uninitialized in this function"" in `Objects/bytes_methods.c`",2023-03-23 09:09:55,type-bug,0.9837633371353149,True
+102558,type-bug,AttributeError in 3.11 on repr() of enum member if the enum has a non-Enum EnumType parent,2023-03-09 13:56:38,type-bug,0.9756893515586853,True
+100131,type-feature,Allow `delete=False` for tempfile.TemporaryDirectory(),2022-12-09 10:15:04,type-feature,0.7014767527580261,True
+102737,type-bug,C-analyzer tool cannot parse `#line` directives,2023-03-15 17:25:19,type-bug,0.9654830098152161,True
+102833,docs,Documentation for `bisect` with keys,2023-03-19 18:42:28,docs,0.9439898133277893,True
+101758,type-feature,Isolate PyModuleDef to Each Interpreter for Extension/Builtin Modules,2023-02-09 20:54:48,type-bug,0.8301032781600952,False
+103054,type-bug,Improve test cases for type substitution of a list of types after initial ParamSpec substitution,2023-03-27 08:12:13,type-bug,0.642397940158844,True
+102701,type-bug,dict() resize failure,2023-03-14 21:33:43,type-bug,0.9811612367630005,True
+100989,docs,"Accommodate Sphinx option by changing docstring return type of ""integer"" to ""int"".",2023-01-12 15:12:48,docs,0.5091718435287476,True
+102939,type-bug,"New warnings in `bltnsmodule.c`: ""conversion from 'Py_ssize_t' to 'long'""",2023-03-23 07:16:52,type-bug,0.9914659261703491,True
+101947,type-bug,test_sqlite3 failure with SQLite 3.40.1,2023-02-16 10:30:12,type-bug,0.9777576327323914,True
+102860,type-bug,test.compile.test_stack_overflow is very slow,2023-03-21 01:21:42,type-bug,0.9858852028846741,True
+102876,docs,Redundant parens in itertools.batched recipe,2023-03-21 16:25:02,type-bug,0.7850366830825806,False
+102598,type-bug,Remove special-casing from `FORMAT_VALUE` opcode,2023-03-11 10:03:28,type-bug,0.40552467107772827,True
+99952,type-bug,"""a foreign function that will call a COM method"" generated by `ctypes.WINFUNCTYPE` works in Python3.7, does not work as same in newer Python",2022-12-02 13:13:59,type-bug,0.93197101354599,True
+102103,type-bug,Classes and instances produced by `dataclasses.make_dataclass` are not pickleable,2023-02-21 08:55:15,type-bug,0.9293399453163147,True
+102721,type-bug,Improve coverage of `_collections_abc._CallableGenericAlias`,2023-03-15 10:17:19,type-bug,0.8649244904518127,True
+102653,docs,`random_combination_with_replacement` recipe has misleading docstring,2023-03-13 19:27:42,docs,0.987001895904541,True
+102519,type-feature,Add `os.listdrives` on Windows,2023-03-08 00:27:53,type-feature,0.9847184419631958,True
+94851,type-bug,Check for ref counting bugs in debug mode caused by immortal objects.,2022-07-14 10:19:12,type-bug,0.995643138885498,True
+102069,type-bug,Unexpected behavior with dataclasses and weakref,2023-02-20 12:23:54,type-bug,0.9877992272377014,True
+101739,docs,enum.Flag: default for boundary is incorrect,2023-02-09 11:40:03,type-bug,0.5089901089668274,False
+101821,type-bug,`ast.main` is not covered,2023-02-11 09:16:09,docs,0.6568328142166138,False
+102493,type-bug,gh-101607 causes regression in third-party psutil package on macOS,2023-03-07 09:56:33,type-bug,0.9933988451957703,True
+101111,docs,`optparse` -> information about `store_const` is a bit vague,2023-01-17 21:04:39,docs,0.7936726212501526,True
+102627,docs,Some supposedly invalid addresses in the documentation point toward malicious websites,2023-03-12 17:19:26,docs,0.7435228824615479,True
+101726,type-bug,OpenSSL used in binary builds needs updating for CVE-2023-0286,2023-02-09 05:55:52,type-bug,0.9930051565170288,True
+101759,type-feature,Bump to SQLite 3.40.1 in macOS and Windows installers,2023-02-09 21:06:46,type-feature,0.9005580544471741,True
+102324,type-bug,Improve tests of `typing.override` ,2023-02-28 13:09:27,type-feature,0.5302092432975769,False
+102088,docs,Optimize `iter_index` itertools recipe,2023-02-20 18:23:09,type-bug,0.512568473815918,False
+102105,docs,Predicates in itertools and filter,2023-02-21 10:09:06,docs,0.6817615628242493,True
+101818,docs,Improve Enum `__new__` error messages,2023-02-11 03:08:20,type-bug,0.9474234580993652,False
+95971,type-bug,test_importlib.util.writes_bytecode_files decorator make false success instead of skipped when -B given,2022-08-13 21:47:36,type-bug,0.972775399684906,True
+99138,type-feature,Port zoneinfo module to use module state,2022-11-05 18:34:32,type-feature,0.928799569606781,True
+101693,type-feature,sqlite3: issue a warning if a sequence of params are used with named placeholders in queries,2023-02-08 14:47:59,type-bug,0.7377153038978577,False
+101696,type-bug,`_PyStaticType_Dealloc` does not invalidate type version tag,2023-02-08 17:08:34,type-bug,0.9869598150253296,True
+101857,type-bug,`posixmodule.c` doesn't detect xattr support on Linux with non-glibc (e.g. musl),2023-02-12 22:36:30,type-bug,0.9755136370658875,True
+101797,type-bug,Allocate PyExpat_CAPI capsule on heap,2023-02-10 17:04:20,type-feature,0.5227828025817871,False
+100933,type-bug,Remove `check_string` and `check_mapping` from `test_xml_etree`,2023-01-11 09:59:32,type-bug,0.6999155282974243,True
+101277,type-feature,Isolate the itertools extension module,2023-01-24 08:08:49,type-bug,0.8321693539619446,False
+101747,type-bug,Refleak after new `OrderedDict` repr,2023-02-09 17:02:53,type-bug,0.992219865322113,True
+101334,type-bug,tarfile cannot handle high UIDs such as 734_380_696 (or at least the test fails),2023-01-26 00:53:26,type-bug,0.9804679751396179,True
+101409,type-feature,Argument clinic: improve generated code for self converter type checks,2023-01-29 22:42:07,type-bug,0.5146656036376953,False
+101400,type-bug,Negative line number in stacktrace exception,2023-01-29 01:43:10,type-bug,0.9917408227920532,True
+99955,type-feature,error handling in the compiler is inconsistent,2022-12-02 16:58:40,type-bug,0.9897342324256897,False
+100357,type-feature,Convert more functions in `bltinsmodule.c` to Argument Clinic,2022-12-20 06:56:04,type-feature,0.8410590887069702,True
+100518,type-bug,`ast.NodeTransformer` is not tested,2022-12-24 21:08:06,docs,0.4963817298412323,False
+100892,type-bug,Possible race condition between `threading.local()` and GIL acquisition on Linux,2023-01-09 17:22:45,type-bug,0.9702287912368774,True
+101195,type-bug,collections.abc.MutableSet __iand__ method does not work for some user defined classes inherited from MutableSet,2023-01-20 18:00:46,type-bug,0.823901355266571,True
+101261,type-feature,Add test for function with > 255 args,2023-01-23 19:31:52,type-bug,0.597263514995575,False
+101097,docs,Typo in python random.random documentation,2023-01-17 10:10:20,docs,0.9784132838249207,True
+100171,type-bug,regression with latest Python 3.11.1 and _socket not found,2022-12-11 12:57:10,type-bug,0.9974132776260376,True
+100712,type-feature,Make it possible to disable specialization (for debugging).,2023-01-03 14:29:33,type-feature,0.9530017375946045,True
+100247,type-bug,py.exe launcher ignores [commands] from py.ini,2022-12-14 15:20:35,type-bug,0.9830945730209351,True
+93421,type-bug,SQLite rowcount is corrupted when combining UPDATE RETURNING w/ table that is dropped and recreated ,2022-06-01 22:50:28,type-bug,0.9848989844322205,True
+101181,type-bug,"New warning on GitHub: ""unused variable ‘runtime’ in `pystate.c`""",2023-01-20 07:59:45,type-bug,0.9714892506599426,True
+100668,docs,Clarify how sqlite3 maps parameters onto placeholders,2023-01-01 22:22:17,docs,0.5927299857139587,True
+100931,type-bug,Improve `pickle` protocols coverage in `test_slice` ,2023-01-11 08:29:43,type-feature,0.46930134296417236,False
+100871,type-bug,Improve tests of `copy` module,2023-01-09 07:18:33,type-bug,0.8471454977989197,True
+100882,type-bug,Improve `test_pickling` in `test_ast`,2023-01-09 13:42:43,type-bug,0.5346602201461792,True
+100805,type-bug,random.choice fails on numpy arrays,2023-01-06 16:10:38,type-bug,0.996140718460083,True
+100758,type-feature,Refactor initialisation of frame headers into a single function,2023-01-04 22:38:27,type-bug,0.8110750317573547,False
+100815,type-bug,Normalize `types` module usage in `copy` module,2023-01-07 09:22:28,type-bug,0.8608100414276123,True
+100792,type-feature,Make `email.message.Message.__contains__` faster,2023-01-06 11:04:05,type-bug,0.9389703869819641,False
+100720,type-feature,Add _PyFrame_NumSlotsForCodeObject(),2023-01-03 16:38:55,type-bug,0.8365693688392639,False
+100747,type-bug,Some compiler macros use c instead of C to access the compiler,2023-01-04 12:13:37,type-bug,0.913881242275238,True
+100600,type-bug,"Test `test_bpo_45813_2` in `test_coroutines` generates a ""coroutine was never awaited"" warning",2022-12-29 07:28:42,type-bug,0.9875160455703735,True
+100577,type-bug,Replace `assert(0)` with `Py_UNREACHABLE` in `Python/symtable.c`,2022-12-28 11:14:04,type-bug,0.49879541993141174,True
+100553,type-bug,Improve `test_sqlite3.test_sqlite_row_iter`,2022-12-27 11:44:35,type-bug,0.816508412361145,True
+93179,docs,Document the thread safety of `functools.lru_cache`,2022-05-24 18:03:30,docs,0.9862990975379944,True
+100342,type-bug,Missing NULL check in AC *args tuple parsing ,2022-12-19 10:04:43,type-bug,0.9719756841659546,True
+100133,type-bug,asyncio subprocess stdout occasionally lost (3.11.0 → 3.11.1 regression),2022-12-09 11:48:20,type-bug,0.9922891855239868,True
+99240,type-bug,Double-free in Argument Clinic `str_converter` generated code,2022-11-08 07:39:40,type-bug,0.9943475723266602,True
+100098,type-bug,3.11.1 Regression: namedtuple Enum values are cast to tuple,2022-12-08 03:21:12,type-bug,0.9867593050003052,True
+98363,type-feature,Add itertools.batched(),2022-10-17 17:46:39,type-feature,0.9551166296005249,True
+100039,type-feature,[Enum] `__text_signature__` of `EnumType.__call__` and derivatives,2022-12-05 22:02:08,type-feature,0.8627853989601135,True
+100174,docs,Enum Docs does MultiplesOfThree instead of PowersOfThree,2022-12-11 19:28:05,docs,0.9679611325263977,True
+98790,type-bug,Embedded Python 3.11 on windows warns about `<exec_prefix>`,2022-10-27 22:00:10,type-bug,0.9861165285110474,True
+92120,type-bug,The docstring of `enum.Enum` is invalid in reStructuredText since 3.11,2022-05-01 17:27:09,type-bug,0.827492892742157,True
+100077,type-feature,test_code.test_invalid_bytecode is a bit cryptic and flaky,2022-12-07 15:01:27,type-bug,0.9482699632644653,False
+94943,type-feature,[Enum] Enhance repr() when inheriting from dataclass,2022-07-18 01:07:27,type-bug,0.4349603056907654,False
+99741,type-feature,Implement Multi-Phase Init for _xxsubinterpreters,2022-11-24 01:29:37,docs,0.4847891330718994,False
+98680,type-feature,"PyMemoryView_FromMemory is part of stable ABI but the flag constants (PyBUF_READ, etc.) are not",2022-10-25 23:17:15,type-bug,0.7216718792915344,False
+100001,type-bug,`python -m http.server` log messages to stderr can emit raw data,2022-12-05 09:38:56,type-bug,0.9966483116149902,True
+99984,type-bug,"New warnings: `'function': conversion from 'int64_t' to 'int', possible loss of data`",2022-12-04 09:12:49,type-bug,0.9921453595161438,True
+93464,type-bug,Enum: auto() is not activated if combined with other values on assignment line,2022-06-03 12:01:52,type-bug,0.9963607788085938,True
+99344,type-bug,TypeVarTuple and ParamSpec don't work together,2022-11-10 19:06:24,type-bug,0.9874867796897888,True
+99051,type-bug,`test_weakref` contains two identical test cases,2022-11-03 08:30:05,docs,0.559922456741333,False
+99677,type-bug,`inspect._getmembers` duplicates self type in `mro` for no good reason,2022-11-22 08:59:24,type-bug,0.9664996862411499,True
+99662,docs,Possible typo in typing.TypeVarTuple docs,2022-11-21 19:39:44,docs,0.9927188158035278,True
+98930,docs,signal.strsignal(...) doesn't really return None if signal is not recognized,2022-10-31 22:19:43,docs,0.6064555048942566,True
+99325,type-bug,Audit and fix unused `NameError` handlers,2022-11-10 12:04:54,type-bug,0.8907902240753174,True
+99281,type-bug,`csv` assumes that there are builds without `complex`,2022-11-09 08:25:54,docs,0.8990061283111572,False
+99124,type-bug,Use more concrete exception types in `test_builtin`,2022-11-05 12:44:07,type-bug,0.5319129824638367,True
+99320,type-bug,`test_complex` contains tests for old-style classes,2022-11-10 10:20:34,type-bug,0.3863823413848877,True
+99181,type-bug,`TypeError` when `except*` catches an unhashable exception,2022-11-07 03:41:59,type-bug,0.9960756301879883,True
+99248,type-bug,[Enum] verify'ing a Flag class with negative values results in MemoryError,2022-11-08 14:48:57,type-bug,0.9933215975761414,True
+99155,type-bug,`statistics.NormalDist` fails to be pickled with `0` and `1` protocols,2022-11-06 09:43:23,type-bug,0.985120952129364,True
+93207,type-bug,Remove check for stdarg.h (HAVE_STDARG_PROTOTYPES) in configure.ac,2022-05-25 07:00:09,type-bug,0.6094452142715454,True
+98852,type-bug,Bug or new behavior of generics parameterization?,2022-10-29 16:39:09,type-bug,0.8421902656555176,True
+98978,type-bug,Potential use-after-free in Py_SetPythonHome and its siblings,2022-11-01 22:34:57,type-bug,0.9950142502784729,True
+99048,type-bug,Make sure `regen-cases` are in `regen-all`,2022-11-03 08:14:39,type-feature,0.9484171271324158,False
+98884,type-bug,`pathlib` assumes that `functools` might not have `lru_cache`,2022-10-30 20:53:17,docs,0.9035555124282837,False
+96997,docs,[C-API Docs] Clarify About When PyMem_SetAllocator() Can Be Called,2022-09-21 16:51:40,docs,0.9916022419929504,True
+96143,type-feature,Allow the linux perf profiler to see Python calls,2022-08-20 17:32:57,type-feature,0.9555337429046631,True
+98692,type-bug,py.exe launcher missing support for a shebang with a fully-qualified executable,2022-10-26 02:24:25,type-bug,0.7436156868934631,True
+98897,type-bug,Memory leak if `math.dist` raises exception,2022-10-31 11:57:38,type-bug,0.9805877208709717,True
+98610,type-feature,Adjust the Optional Restrictions of _Py_NewInterpreterFromConfig(),2022-10-24 17:45:02,type-feature,0.383516401052475,True
+98829,type-bug,`test_handling_bad_descriptor` fails on macos 10.14,2022-10-28 21:17:59,type-bug,0.9894132018089294,True
+98500,docs,Inconsistent documentation/superclasses of `typing.MappingView` and `typing.ItemsView` on several versions of CPython,2022-10-20 21:53:20,docs,0.8094563484191895,True
+98623,docs,Clean up `typing.rst` docs about `Generic` base classes,2022-10-24 21:18:30,docs,0.7930031418800354,True
+97937,docs,dis.get_instructions() adaptive argument is not documented,2022-10-05 22:15:40,docs,0.9030562043190002,True
+98407,type-bug,"AMD64 Ubuntu Shared 3.x: python processes killed with SIGKILL by Linux Out-of-Memory (OOM), maybe related to test_asyncio",2022-10-18 16:52:30,type-bug,0.991009533405304,True
+98713,type-bug,`typing` tests: `test_overload_on_compiled_functions()` may not work on alternative Python implementations,2022-10-26 11:42:56,type-bug,0.9828894138336182,True
+98727,type-bug,Remove old-style classes from `test_cmath`,2022-10-26 15:57:44,docs,0.87742018699646,False
+94399,type-bug,Python Launcher for Windows (`py.exe`) breaks on non-python shebang line,2022-06-29 01:21:11,type-bug,0.9964545965194702,True
+98660,type-bug,Links missing on Python 3.11.0 release page,2022-10-25 14:02:53,docs,0.9598016738891602,False
+98414,type-bug,test_filter_to_company() in test_launcher fails due to py.ini,2022-10-18 20:25:00,type-bug,0.9950465559959412,True
+98507,docs,"Rephrase: ""`Callable` now supports `[]`. See `PEP585` and  `types-genericalias`""",2022-10-21 06:00:27,docs,0.9177937507629395,True
+96096,docs,"SQLITE_OK, SQLITE_DENY and SQLITE_IGNORE not explicitly documented",2022-08-19 00:50:17,docs,0.6054033637046814,True
+98398,type-bug,Source locations in 'assert' bytecode are incorrect,2022-10-18 14:52:54,type-bug,0.6400892734527588,True
+96005,type-bug,"[WASI] getpath.py does not handle ""Capabilities insufficient"" (ENOTCAPABLE)",2022-08-15 18:58:47,type-bug,0.9896451830863953,True
+98250,docs,`Enum.__str__` change could be improved in What's New,2022-10-13 20:41:22,type-bug,0.7134459018707275,False
+98390,type-bug,Source locations of boolean sub-expressions are too wide,2022-10-18 12:15:19,type-bug,0.9311878681182861,True
+98461,type-bug,Source locations of comprehension bytecode are incorrect,2022-10-19 18:47:46,docs,0.5103231072425842,False
+96035,type-bug,"urlparse does not correctly handle signs, underscores, and whitespace in port numbers",2022-08-16 20:45:48,type-bug,0.9292234778404236,True
+97956,docs,"""Argument Clinic How-To"" misses `generate_global_objects` step",2022-10-06 10:33:23,docs,0.7754594087600708,True
+94601,type-bug,3.11 unexpected multiple inheritance method lookup difference?,2022-07-06 10:39:05,type-bug,0.9948277473449707,True
+98251,type-bug,venv does not respect `PYTHONDONTWRITEBYTECODE` setting,2022-10-13 21:44:20,type-bug,0.9232600927352905,True
+97982,type-feature,Unify `PyUncode_Count` and `unicode_count`,2022-10-06 18:06:05,type-bug,0.459561288356781,False
+95041,type-bug,syslog issues,2022-07-20 07:12:55,type-bug,0.9930450916290283,True
+96073,type-bug,Lib/inspect.py: Avoid wild replacement in formatannotation,2022-08-18 14:13:21,type-bug,0.7997921109199524,True
+96385,type-bug,`TypeVarTuple.__typing_prepare_subst__` does not work as intented,2022-08-29 12:20:44,type-bug,0.9857162237167358,True
+98083,docs,Broken links in `README.rst`,2022-10-08 04:03:58,docs,0.5885515809059143,True
+98023,type-feature,Change default child watcher to `PidfdChildWatcher` on supported Linux versions,2022-10-07 09:28:52,type-bug,0.7253133058547974,False
+96415,type-bug,"`types._cell_factory` is exposed, unlike other helpers",2022-08-30 09:30:31,type-bug,0.5864830613136292,True
+98038,docs,Improve the Descriptor HowTo Guide,2022-10-07 17:43:20,docs,0.9177744388580322,True
+97654,docs,Tutorial's claim about default exception chaining misleading,2022-09-29 22:03:32,docs,0.9680135846138,True
+97955,type-feature,Migrate `zoneinfo` to argument clinic,2022-10-06 10:01:49,type-feature,0.8413798213005066,True
+96587,type-bug,Inconsistent `ast.parse` result for `python<3.11` and PEP654,2022-09-05 16:18:34,type-bug,0.9296784400939941,True
+94844,type-bug,shutil.make_archive now fails with pathlib.Path object in Python 3.11.0b4,2022-07-14 06:55:46,type-bug,0.995253324508667,True
+96704,type-bug,asyncio exception handler called with incorrect context,2022-09-09 11:44:58,type-bug,0.9911238551139832,True
+96512,type-feature,main branch code cleanups for int_max_str_digits non-backportable TODOs,2022-09-02 16:43:14,type-bug,0.7767050862312317,False
+95205,docs,Wasm build instructions are confusing to this wasm newbie,2022-07-24 13:01:31,docs,0.9872661232948303,True
+96052,type-bug,codeop: inconsistent handling of invalid escapes,2022-08-17 17:30:47,type-bug,0.9855278134346008,True
+95463,type-bug,zipfile regression in 3.11 beta: ignores utf8 flag and removes it from existing entries,2022-07-30 12:48:37,type-bug,0.9952938556671143,True
+97567,docs,sqlite3.connect parameter `cached_statements` default value is incorrect,2022-09-26 14:18:14,docs,0.6850242018699646,True
+96851,docs,docs: clarify using lru_cache on class method keeps a reference to the instance,2022-09-15 18:28:38,docs,0.9619236588478088,True
+96810,docs,sqlite3 docs: clarify transaction control for SELECT,2022-09-13 22:46:37,docs,0.9610002636909485,True
+96696,type-bug,ResourceWarning: unclosed file on buildbots from test_frame,2022-09-08 21:49:55,type-bug,0.9665517210960388,True
+96754,type-bug,Signal handlers don't skip incomplete frames,2022-09-11 14:50:55,type-bug,0.9820741415023804,True
+96751,type-bug,Dead code in `CALL_FUNCTION_EX` opcode handler,2022-09-11 09:43:09,type-bug,0.9780795574188232,True
+96702,docs,sqlite3 docs: Connection methods and attribute order,2022-09-09 07:50:59,docs,0.8392740488052368,True
+96646,type-bug,Inconsistent `__module__` names in `_functools` objects,2022-09-07 11:14:16,docs,0.5884460806846619,False
+95818,type-bug,Weird test failures related to tracebacks,2022-08-09 09:37:26,type-bug,0.972145676612854,True
+95238,type-feature,Lazily compute lineno of tracebacks for efficient exception handling ,2022-07-25 10:44:00,type-bug,0.8983508944511414,False
+96710,type-bug,appx test failure on windows: `test_denial_of_service_prevented_str_to_int`,2022-09-09 13:17:24,type-bug,0.9933386445045471,True
+96612,type-bug,Tracemalloc should skip incomplete frames when creating traceback.,2022-09-06 11:58:10,type-bug,0.919900119304657,True
+96684,type-bug,"Windows CI new failures: ""Security must be initialized before any interfaces are marshalled""",2022-09-08 13:06:29,type-bug,0.9221493601799011,True
+96582,type-bug,Possible NULL pointer dereference in _PyThread_CurrentFrames,2022-09-05 14:57:05,type-bug,0.995341956615448,True
+96577,type-bug,stack buffer overflow of Record Object in msilib,2022-09-05 07:19:26,type-bug,0.9954444169998169,True
+96653,type-bug,BINARY_SUBSCR_GETITEM has duplicate CALL_STAT_INC(inlined_py_calls),2022-09-07 16:33:32,type-bug,0.9691580533981323,True
+96068,docs,"Document object layout, particularly the managed dictionary.",2022-08-18 11:58:27,docs,0.982944905757904,True
+96559,type-bug,Py.exe not working after 3.11rc1 install,2022-09-04 13:30:45,type-bug,0.9647356867790222,True
+96458,type-bug,_PyStaticUnicode_Dealloc should not exist.,2022-08-31 10:53:36,type-bug,0.7824344635009766,True
+93678,type-feature,Direct unit tests for compiler optimisations,2022-06-10 10:49:46,type-feature,0.7336036562919617,True
+94938,type-bug,Custom str subclass as keyword argument leads to System Error,2022-07-17 22:07:51,type-bug,0.9908270835876465,True
+96276,type-bug,test_compile emits a SyntaxWarning,2022-08-25 17:54:09,type-bug,0.9722157120704651,True
+96179,docs,Minor error in bisect documentation,2022-08-22 16:00:27,docs,0.9298474192619324,True
+94635,docs,Restructure the sqlite3 docs table-of-contents,2022-07-06 23:36:55,docs,0.9616460204124451,True
+96071,type-bug,Deadlock when calling PyGILState_Ensure() from a fresh C thread,2022-08-18 12:29:00,type-bug,0.9883193969726562,True
+95271,docs,Improve the sqlite3 tutorial,2022-07-26 09:16:03,docs,0.7576184868812561,True
+96039,docs,Itertools tee doc wording mistake,2022-08-17 07:06:02,docs,0.9335705041885376,True
+95880,docs,io.StringIO constructor info is misleading,2022-08-11 08:50:53,docs,0.8694252967834473,True
+95273,docs,Improve the sqlite3 reference,2022-07-26 10:38:24,docs,0.9591065049171448,True
+96121,docs,Merge sqlite3.Row (reference) example with the Row How-to Guide,2022-08-19 11:48:49,docs,0.9778417348861694,True
+95957,docs,_tkinter build issue on Centos7 due changing TK/TCL detection by configure script.,2022-08-13 15:31:27,type-bug,0.9916564226150513,False
+95736,type-bug,"`IsolatedAsyncioTestCase` does not call `asyncio.set_event_loop` before `setUp` anymore, `asyncio.Runner`+`PidFdChildWatcher` leaves zombie processes",2022-08-06 08:50:06,type-bug,0.9415931701660156,True
+95822,docs,Inaccurate emulation of _PyType_Lookup() in the Descriptor HOWTO,2022-08-09 13:42:25,type-bug,0.9110151529312134,False
+95909,type-feature,[subinterpreters] Improve Interpreter Isolation for Uses of PyArg_Parser,2022-08-11 22:57:47,type-bug,0.6668310761451721,False
+95899,type-bug,asyncio.Runner+PidfdChildWatcher leaves zombie processes,2022-08-11 18:48:31,type-bug,0.9896436333656311,True
+95876,type-bug,_PyPegen_raise_error_known_location() uses wrong build format,2022-08-11 07:16:59,type-bug,0.9927960634231567,True
+94791,docs,What's new in 3.11 doesn’t mention enum improvements,2022-07-12 21:27:47,docs,0.9372037649154663,True
+93274,type-feature,Receiving vector calls in the Py_LIMITED_API,2022-05-26 22:28:45,type-feature,0.8566765189170837,True
+95781,type-feature,More strict format checks in PyUnicode_FromFormat(),2022-08-08 11:33:16,type-bug,0.9359330534934998,False
+93167,type-bug,Combination of @classmethod @property and @abc.abstractmethod,2022-05-24 12:03:13,type-bug,0.997897207736969,True
+95783,type-bug,"Some C-API tests use `assert`, so they don't run in non-debug mode",2022-08-08 12:01:22,type-bug,0.9647151827812195,True
+95388,type-feature,Deprecate creating immutable types with mutable bases,2022-07-28 16:01:33,type-bug,0.9245323538780212,False
+95587,type-bug,Installer Suggests Wrong Folder When Upgrading on Windows on ARM,2022-08-03 06:20:29,type-bug,0.9009162187576294,True
+95289,type-bug,asyncio.TaskGroup corrupts uncancel() stack when the parent task replaces the cancelled error,2022-07-26 16:53:35,type-bug,0.9864094257354736,True
+95656,type-bug,Enable sqlite extensions in the Windows build,2022-08-04 14:57:35,type-feature,0.8802597522735596,False
+94382,type-feature,_multiprocessing leaks references when initialised multiple times,2022-06-28 12:37:32,type-bug,0.7816352844238281,False
+95285,type-bug,"Python 3.11 launcher fails with ""Unable to create process""",2022-07-26 14:47:05,type-bug,0.9835495948791504,True
+95445,type-bug,python-3.11.0b5-amd64.exe doesn't uninstall itself well,2022-07-29 18:29:03,type-bug,0.9550944566726685,True
+95132,type-bug,Python3.11: sqlite3.connect passes more arguments to factory(),2022-07-22 15:49:38,type-bug,0.9942957162857056,True
+94630,docs,Update sqlite3 docs with positional-only and keyword-only symbols,2022-07-06 23:01:13,docs,0.8896423578262329,True
+94329,type-bug,SystemError: excessive stack use when compiling a large function,2022-06-27 12:40:18,type-bug,0.9969941973686218,True
+93899,type-bug,./configure eventfd support does not also check for existence of flags,2022-06-16 11:19:03,type-bug,0.9953780174255371,True
+94801,type-bug,configure: non pkg-config fallback ignores custom CFLAGS and LIBS,2022-07-13 08:08:33,type-bug,0.9937936067581177,True
+95235,docs,Document all parameters of all sqlite3 functions/methods,2022-07-25 10:11:22,docs,0.9900431632995605,True
+95105,type-bug,wsgiref.types.InputStream.__iter__ should return Iterator,2022-07-21 19:52:07,type-bug,0.5762481689453125,True
+94979,type-bug,"test_sys_settrace leaked [6604, 6602, 6604] on main branch ",2022-07-18 17:33:11,type-bug,0.9937422871589661,True
+95060,type-bug,PyCode_Addr2Location bogus assert(?) or invalid branch?,2022-07-20 16:43:10,type-bug,0.9935004711151123,True
+94998,type-bug,Make 3.10 sqlite3 tests run,2022-07-19 06:56:31,type-bug,0.963324785232544,True
+94961,docs,Python 3.11: YIELD_FROM is still listed in dis module,2022-07-18 14:15:50,docs,0.8011437654495239,True
+94857,type-bug,"test_io leaked [2, 2, 2] references, sum=6 on main branch",2022-07-14 16:40:20,type-bug,0.9973815679550171,True
+94869,type-bug,ast gets the wrong column information for interpolated code in multiline f-strings,2022-07-15 00:08:27,type-bug,0.9967402815818787,True
+94731,type-bug,_PyObject_CAST breaks code which assumed a static/dynamic casting,2022-07-11 05:29:45,type-bug,0.9907627701759338,True
+94622,docs,sqlite3/doc: Use `:ref:sqlite3-types` instead of spelling the types every time,2022-07-06 21:49:18,docs,0.6773853898048401,True
+94216,type-feature,Add virtual opcodes to the dis/opcodes modules,2022-06-24 12:21:36,type-feature,0.9622524976730347,True
+94607,type-bug,TypeError: Some type variables (+T) are not listed in Generic[~T],2022-07-06 14:07:45,type-bug,0.950884222984314,True
+94321,docs,Document sqlite3.PrepareProtocol,2022-06-27 09:27:20,docs,0.9926300644874573,True
+92228,type-bug,Cannot perform frame jump after handled exception,2022-05-03 12:39:02,type-bug,0.981365978717804,True
+93432,type-bug,Iterating over ChainMap.values() and ChainMap.items() updates underlying defaultdicts,2022-06-02 09:10:59,type-bug,0.9944648146629333,True
+94644,type-bug,test_curses reference leak in the Python main branch,2022-07-07 07:30:14,type-bug,0.9159536957740784,True
+94485,type-bug,frame.f_lineno can be None,2022-07-01 13:07:53,type-bug,0.9979625344276428,True
+94254,type-bug,"_struct.Struct should be immutable, missing Py_TPFLAGS_IMMUTABLETYPE flag",2022-06-25 08:18:21,type-bug,0.9418725371360779,True
+93976,type-bug,3.11 creates doctests for Enum subclasses brittle against `globs` and overridden `__repr__`,2022-06-18 01:25:42,type-bug,0.859308123588562,True
+93021,type-bug,__text_signature__ for __get__ methods is wrong,2022-05-20 15:36:40,type-bug,0.5689393281936646,True
+93820,type-bug,AttributeError when copying flags in the `re` module.,2022-06-14 18:01:26,type-bug,0.9981623888015747,True
+93210,type-bug,IntFlag iteration behaviour is inconsistent between versions,2022-05-25 08:46:02,type-bug,0.8373621702194214,True
+94028,type-bug,Sqlite cursor garbage-collection issue with Python 3.11.0b3,2022-06-20 13:54:33,type-bug,0.9991051554679871,True
+93925,docs,Improve docs/docstrings of sqlite3 commit()/rollback() and close(),2022-06-17 07:22:39,docs,0.7794684767723083,True
+93990,type-bug,refcounting bug in add_subclass in typeobject.c,2022-06-18 17:12:30,type-bug,0.9933263659477234,True
+93847,type-bug,Enum does not work if member is an instance of types.GenericAlias,2022-06-15 10:54:30,type-bug,0.9846495985984802,True
+93795,type-bug,Use TESTFN iso. hard-coded test file paths in sqlite3 tests,2022-06-14 08:33:18,type-bug,0.4585086405277252,True
+93814,type-bug,`test_itertools.py` does not test infinite iterable for `itertools.chain.from_iterable`,2022-06-14 15:30:00,type-bug,0.9903143644332886,True
+93850,type-bug,"[easy][asyncio] test_asyncio logs traceback with ""NotImplementedError""",2022-06-15 11:09:12,type-bug,0.9768109321594238,True
+93466,type-bug,PyType_FromSpec may leak memory with repeated slot IDs,2022-06-03 12:35:03,type-bug,0.7390778660774231,True
+93621,type-feature,Reorder instructions in with/async-with exception handler to reduce the size of the exception table.,2022-06-08 23:05:46,type-bug,0.5609949231147766,False
+92434,type-bug,Possible loss of data warnings when building 32bit executable since 3.11,2022-05-07 23:54:58,type-bug,0.9944709539413452,True
+93481,type-bug,Deprecation warning in test_pyclbr,2022-06-03 21:54:11,type-bug,0.9717862606048584,True
+93363,type-bug,`str.format()` output for `enum.Enum` with `str` mixin changed in 3.11.0b1,2022-05-30 20:46:23,type-bug,0.9888303279876709,True
+93278,type-bug,Counter.__iadd__ can mutate the collection even if it throws,2022-05-27 06:54:11,type-bug,0.996648371219635,True
+93008,type-feature,Refactor compiler so that the low level code generation functions operate on a basicblock*,2022-05-20 11:04:15,type-bug,0.7452634572982788,False
+92728,type-bug,3.11.0b1 regression: re.template removed without a deprecation period,2022-05-12 14:39:18,type-bug,0.996257483959198,True
+93250,type-bug,Default enum.FlagBoundary should be KEEP?,2022-05-26 09:31:56,docs,0.4969916343688965,False
+93035,type-bug,IntFlag crashes with no single bit members,2022-05-21 00:54:11,type-bug,0.9987713098526001,True
+93100,type-bug,enum.global_enum: `cls_name` undefined in `global_str`,2022-05-23 10:18:45,type-bug,0.9971636533737183,True
+93118,type-bug,"`enum`: Member names accidentally removed from ""invalid enum member name(s)"" message",2022-05-23 14:40:48,type-bug,0.9764547348022461,True
+92817,type-bug,Python Launcher for Windows (py.exe) seems to ignore virtual environment in recent beta 3.11.0b1,2022-05-15 11:19:14,type-bug,0.9717705249786377,True
+92782,type-feature,Unify the style of CFG traversal algorithms in the compiler,2022-05-13 16:18:50,type-feature,0.8383485674858093,True
+92256,type-bug,Argument Clinic generates weird error messages for incorrectly formatted clinic code,2022-05-03 19:26:45,type-bug,0.944802463054657,True
+92530,type-bug,Issues when Condition.notify() is interrupted,2022-05-09 06:18:07,type-bug,0.9782781600952148,True
+92804,type-bug,Memory leak in memoryview iterator ,2022-05-14 13:15:03,type-bug,0.9967742562294006,True
+92550,type-bug,"pathlib.Path.rglob("""") raises IndexError in Python 3.11b1",2022-05-09 10:11:29,type-bug,0.9970070719718933,True
+92619,type-bug,finally blocks are duplicated by the compiler unnecessarily,2022-05-10 11:24:04,type-bug,0.9863371849060059,True
+92478,type-bug,python 3.11 branch was force pushed ?,2022-05-08 14:42:39,type-bug,0.9940807223320007,True
+92305,type-feature,Improve error message for list.remove,2022-05-04 13:28:30,type-bug,0.9472054839134216,False
+92197,type-feature,Porting use of argclinic lru_cache_new from Cinder.,2022-05-02 22:32:34,type-feature,0.4756755828857422,True
+92190,type-bug,heappush creating diffrent heap than heapify,2022-05-02 20:26:46,type-bug,0.9910222291946411,True

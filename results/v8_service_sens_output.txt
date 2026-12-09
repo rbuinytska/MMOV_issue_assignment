@@ -1,0 +1,30 @@
+Service distribution: cell; runs 540 in 320 s
+
+cap 1.0 (47 slots)
+  history  levels: mean flow 14.8 d (service 13.5), median 5.2 d, overdue 26.7%, urgent overdue 22.9%
+  S-DABT   levels: mean flow 41.5 d (service 10.8), median 30.6 d, overdue 60.7%, urgent overdue 60.7%
+  E=0 zero-shot   vs S-DABT: urgent -17.0 ±4.5 pp, normal -9.0 ±2.6 pp, value -0.0122 ±0.0024  (level urgent overdue 43.7%)
+  E=0 trained     vs S-DABT: urgent -20.5 ±5.4 pp, normal -8.0 ±2.4 pp, value -0.0122 ±0.0024  (level urgent overdue 40.2%)
+  E=0 perfect     vs S-DABT: urgent -44.3 ±7.5 pp, normal -8.2 ±2.6 pp, value -0.0139 ±0.0032  (level urgent overdue 16.3%)
+  E=2 perfect     vs S-DABT: urgent -35.8 ±7.9 pp, normal -5.0 ±2.1 pp, value -0.0103 ±0.0025  (level urgent overdue 24.8%)
+
+cap 0.75 (41 slots)
+  history  levels: mean flow 14.7 d (service 13.2), median 5.4 d, overdue 26.7%, urgent overdue 20.5%
+  S-DABT   levels: mean flow 64.7 d (service 10.9), median 54.8 d, overdue 74.9%, urgent overdue 79.6%
+  E=0 zero-shot   vs S-DABT: urgent -14.5 ±3.6 pp, normal -3.4 ±1.7 pp, value -0.0063 ±0.0066  (level urgent overdue 65.1%)
+  E=0 trained     vs S-DABT: urgent -27.4 ±3.9 pp, normal -2.9 ±1.8 pp, value -0.0053 ±0.0066  (level urgent overdue 52.2%)
+  E=0 perfect     vs S-DABT: urgent -67.1 ±4.4 pp, normal -0.3 ±1.7 pp, value -0.0098 ±0.0065  (level urgent overdue 12.6%)
+  E=2 perfect     vs S-DABT: urgent -61.4 ±4.5 pp, normal -0.2 ±1.4 pp, value -0.0093 ±0.0066  (level urgent overdue 18.2%)
+
+cap 0.65 (27 slots)
+  history  levels: mean flow 25.2 d (service 13.3), median 9.6 d, overdue 38.6%, urgent overdue 34.6%
+  S-DABT   levels: mean flow 68.7 d (service 10.9), median 58.7 d, overdue 79.1%, urgent overdue 82.4%
+  E=0 zero-shot   vs S-DABT: urgent -17.0 ±3.9 pp, normal -4.3 ±1.3 pp, value -0.0023 ±0.0064  (level urgent overdue 65.4%)
+  E=0 trained     vs S-DABT: urgent -26.4 ±3.9 pp, normal -3.5 ±1.4 pp, value +0.0010 ±0.0071  (level urgent overdue 56.1%)
+  E=0 perfect     vs S-DABT: urgent -69.5 ±3.3 pp, normal +0.2 ±1.2 pp, value -0.0039 ±0.0063  (level urgent overdue 12.9%)
+  E=2 perfect     vs S-DABT: urgent -60.0 ±3.1 pp, normal -0.1 ±1.3 pp, value -0.0042 ±0.0059  (level urgent overdue 22.4%)
+
+Share of the perfect-label reduction of urgent overdue kept (E = 0):
+  cap 1.0: trained 46%, zero-shot 38%
+  cap 0.75: trained 41%, zero-shot 22%
+  cap 0.65: trained 38%, zero-shot 24%
