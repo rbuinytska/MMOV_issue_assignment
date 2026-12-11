@@ -26,6 +26,7 @@ python analysis_v8/analyze_main8.py         # výsledky -> results/v8_main_*.csv
 python analysis_v8/sens_final8.py 30        # citlivosť na presnosť klasifikátora -> results/v8_sens_final_*
 python analysis_v8/sens_lognormal8.py 30    # citlivosť na rozdelenie časov -> results/v8_sens_lognormal_*
 python tools/make_figures_main8.py          # obrázky -> results/figures/obr1_kompromis, obr2_miesta
+python tools/build_docx_v8.py              # Word a PDF článku -> docs/clanok_v8_SK.docx, .pdf
 ```
 
 Ak `.venv/bin/python` nefunguje (odkaz na Python z Xcode), spúšťať `PYTHONPATH=.venv/lib/python3.9/site-packages /usr/bin/python3 …`.
